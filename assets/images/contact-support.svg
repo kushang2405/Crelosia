@@ -1,0 +1,53 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Crelosia clinic onboarding and live demo support illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="36" y="40" width="90" height="90" fill="url(#dotGridPattern)" />
+        <rect x="394" y="242" width="100" height="90" fill="url(#hatchPattern)" />
+
+        <!-- Support Browser Frame -->
+        <rect x="116" y="54" width="320" height="236" rx="20" class="svg-fill-surface svg-stroke-ink" stroke-width="2.4" />
+        <rect x="138" y="76" width="276" height="28" rx="8" fill="rgb(var(--c-lilac) / 0.6)" />
+
+        <!-- Chat & Calendar Slots inside Frame -->
+        <rect x="138" y="120" width="130" height="72" rx="12" class="svg-fill-tint svg-stroke-primary" stroke-width="1.8" />
+        <path d="M156 144 H244 M156 160 H226 M156 174 H210" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+
+        <rect x="282" y="120" width="132" height="72" rx="12" class="svg-fill-canvas svg-stroke-ink" stroke-width="1.8" />
+        <rect x="298" y="136" width="44" height="18" rx="6" class="svg-fill-primary" />
+        <rect x="350" y="136" width="48" height="18" rx="6" class="svg-fill-coral" />
+        <rect x="298" y="162" width="100" height="16" rx="6" class="svg-fill-tint" />
+
+        <rect x="138" y="206" width="276" height="60" rx="12" class="svg-fill-canvas svg-stroke-ink" stroke-width="1.8" />
+        <circle cx="168" cy="236" r="14" class="svg-fill-primary" />
+        <path d="M162 236 L166 240 L175 231" stroke="rgb(var(--c-white))" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M194 230 H376 M194 244 H322" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+
+        <!-- Floating Live Chat Bubble -->
+        <g class="anim-float">
+          <rect x="372" y="132" width="128" height="86" rx="18" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <circle cx="412" cy="175" r="5" class="svg-fill-primary" />
+          <circle cx="436" cy="175" r="5" class="svg-fill-accent" />
+          <circle cx="460" cy="175" r="5" class="svg-fill-coral" />
+        </g>
+
+        <!-- Specialist Avatar Card -->
+        <g class="anim-float-rev">
+          <rect x="44" y="196" width="138" height="122" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+          <circle cx="113" cy="242" r="24" fill="url(#brandGrad)" opacity="0.18" />
+          <circle cx="113" cy="242" r="16" class="svg-fill-surface svg-stroke-ink" stroke-width="2" />
+          <path d="M95 242 C95 228 131 228 131 242" class="svg-stroke-primary" stroke-width="3" fill="none" />
+          <circle cx="94" cy="244" r="4" class="svg-fill-coral" />
+          <circle cx="132" cy="244" r="4" class="svg-fill-coral" />
+          <path d="M78 282 H148 M90 296 H136" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+        </g>
+      </svg>

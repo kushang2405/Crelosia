@@ -1,0 +1,51 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Crelosia veterinary and clinic team illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="34" y="34" width="472" height="312" rx="28" fill="rgb(var(--c-lilac) / 0.5)" />
+        <rect x="52" y="54" width="86" height="86" fill="url(#dotGridPattern)" />
+
+        <!-- Shared Cloud Board -->
+        <rect x="108" y="64" width="324" height="176" rx="20" class="svg-fill-surface svg-stroke-ink" stroke-width="2.4" />
+        <!-- Crelosia Shield Mark Center -->
+        <g transform="translate(230, 92)">
+          <rect x="0" y="0" width="80" height="80" rx="20" fill="url(#brandGrad)" />
+          <path d="M55 26 L40 17 L20 28.5 L20 51.5 L40 63 L55 54" stroke="rgb(var(--c-white))" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M31 40 H37 L41 31 L46 49 L49 40 H60" class="svg-stroke-coral anim-pulse-svg" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <path d="M164 196 H376 M198 214 H342" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" opacity="0.45" />
+
+        <!-- 3 Team Member Cards -->
+        <g class="anim-float">
+          <rect x="64" y="218" width="124" height="106" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+          <circle cx="126" cy="256" r="20" class="svg-fill-tint svg-stroke-primary" stroke-width="2" />
+          <circle cx="126" cy="250" r="7" class="svg-fill-primary" />
+          <path d="M112 269 C116 261 136 261 140 269" class="svg-fill-primary" />
+          <path d="M92 294 H160" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+
+        <g class="anim-float-rev">
+          <rect x="208" y="232" width="124" height="106" rx="18" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <circle cx="270" cy="270" r="20" fill="rgb(var(--c-coral) / 0.2)" stroke="rgb(var(--c-coral))" stroke-width="2" />
+          <circle cx="270" cy="264" r="7" class="svg-fill-coral" />
+          <path d="M256 283 C260 275 280 275 284 283" class="svg-fill-coral" />
+          <path d="M236 308 H304" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+
+        <g class="anim-float">
+          <rect x="352" y="218" width="124" height="106" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+          <circle cx="414" cy="256" r="20" class="svg-fill-tint svg-stroke-accent" stroke-width="2" />
+          <circle cx="414" cy="250" r="7" class="svg-fill-accent" />
+          <path d="M400 269 C404 261 424 261 428 269" class="svg-fill-accent" />
+          <path d="M380 294 H448" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+      </svg>

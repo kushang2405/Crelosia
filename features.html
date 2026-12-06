@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Features &amp; 18+ Clinic Modules — Crelosia Platform</title>
+  <meta name="description" content="Complete single-page overview of Crelosia's 18+ clinical and operational modules: Pet EMR, OPD Appointments, Digital RX, Vaccinations, Surgery OT, Lab OCR, Pharmacy, Boarding, Grooming, Billing, and WhatsApp Reminders." />
+  <meta name="keywords" content="veterinary EMR features, pet clinic software modules, lab OCR parser, veterinary pharmacy inventory, pet boarding software, Crelosia features" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://crelosia.com/features.html" />
+  <meta property="og:title" content="All Features &amp; 18+ Clinic Modules — Crelosia" />
+  <meta property="og:description" content="Explore every clinical, diagnostic, pharmacy, hospitality, billing, and HR module inside Crelosia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://crelosia.com/features.html" />
+  <meta property="og:site_name" content="Crelosia" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/crelosia-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crelosia.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://crelosia.com/features.html" }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/features.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <!-- ==================== COMMON HEADER ==================== -->
+  <header class="site-header">
+    <div class="container-shell site-header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Crelosia Home">
+        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--color-primary)" />
+              <stop offset="100%" stop-color="var(--color-accent)" />
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#hdr-logo-grad)" />
+          <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div>
+          <div class="brand-title">Crelosia</div>
+          <div class="brand-sub">Clinic Platform</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link is-active">Features</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="book-demo.html" class="nav-link">Book Demo</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="book-demo.html" class="btn-primary btn-sm header-desktop-cta">
+          Book Demo
+          <svg class="w-4 h-4 hv-slide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="offcanvas-backdrop" class="offcanvas-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="offcanvas-header">
+        <a href="index.html" class="brand-lockup" aria-label="Crelosia Home">
+          <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))" />
+            <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <div class="brand-title">Crelosia</div>
+            <div class="brand-sub">Clinic Platform</div>
+          </div>
+        </a>
+        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="offcanvas-nav mt-5" aria-label="Mobile Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link is-active">Features</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="book-demo.html" class="nav-link">Book Demo</a>
+      </nav>
+    </div>
+    <div class="offcanvas-footer">
+      <a href="tel:+919023918382" class="text-xs font-bold text-muted">+91 90239 18382</a>
+      <a href="book-demo.html" class="btn-primary w-full">Book Live Demo</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==================== SECTION 1: FEATURES HERO ==================== -->
+    <section class="features-hero section-pad">
+      <div class="container-shell">
+        <div class="text-center max-w-3xl mx-auto space-y-5" data-reveal>
+          <span class="section-eyebrow">Single-Page Complete Module Directory</span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-ink">
+            Every clinical &amp; operational tool, <span class="brand-gradient-text">built into one unified system.</span>
+          </h1>
+          <p class="section-subtitle">
+            Explore all 18+ PetCare Pro modules on one page—designed so reception, veterinarians, surgeons, laboratory technicians, pharmacists, groomers, and clinic owners share one source of truth.
+          </p>
+          <div class="flex flex-wrap justify-center gap-2 pt-2">
+            <a href="#emr" class="module-jump-pill">EMR &amp; OPD</a>
+            <a href="#diagnostics" class="module-jump-pill">Surgery &amp; Lab OCR</a>
+            <a href="#pharmacy" class="module-jump-pill">Pharmacy &amp; Stock</a>
+            <a href="#boarding" class="module-jump-pill">Grooming &amp; Boarding</a>
+            <a href="#billing" class="module-jump-pill">Document Prefixes</a>
+            <a href="#whatsapp" class="module-jump-pill">WhatsApp Cloud</a>
+            <a href="#analytics" class="module-jump-pill">HR &amp; Analytics</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: BENTO CLINICAL CORE (EMR + OPD + RX) ==================== -->
+    <section id="emr" class="section-pad">
+      <div class="container-shell">
+        <div class="max-w-2xl mb-10 space-y-3" data-reveal>
+          <span class="section-eyebrow">Core Clinical Suite</span>
+          <h2 class="section-title">Pet profiles, smart scheduling &amp; digital prescriptions working in lockstep.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <article class="lg:col-span-7 bento-hero-card p-8 flex flex-col justify-between" data-reveal>
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="feature-prefix-chip">EMR-PROFILE</span>
+                <span class="text-xs font-extrabold text-coral">Multi-Pet Household Linking</span>
+              </div>
+              <h3 class="text-2xl font-extrabold text-ink">Unified Pet &amp; Owner Medical Records</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Search any pet by name, owner phone, microchip ID, or breed in milliseconds. View chronological consultations, temperature/weight trends, allergy alerts, uploaded radiographs, and complete billing history on a single screen.
+              </p>
+              <div class="cards-grid-2 grid grid-cols-2 gap-3 pt-1">
+                <div class="p-3.5 rounded-xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Species &amp; Breed Catalog</div>
+                <div class="p-3.5 rounded-xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Chronic Condition Flags</div>
+              </div>
+            </div>
+            <div class="mt-6 illus-frame"><div data-illus="emr-records"></div></div>
+          </article>
+
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <article class="surface-card p-7 hv-lift flex-1" data-reveal data-delay="60">
+              <span class="feature-prefix-chip mb-3">OPD QUEUE</span>
+              <h3 class="text-xl font-extrabold text-ink mb-2">Appointments &amp; Live Triage</h3>
+              <p class="text-sm text-muted leading-relaxed">Configure custom 15/20/30-minute consultation slots per veterinarian, track Waiting &rarr; In-Consult &rarr; Discharged states, and enable optional self check-in.</p>
+            </article>
+
+            <article class="surface-card p-7 hv-lift flex-1" data-reveal data-delay="120">
+              <span class="feature-prefix-chip mb-3">RX- PRESCRIPTION</span>
+              <h3 class="text-xl font-extrabold text-ink mb-2">Branded Digital Prescriptions</h3>
+              <p class="text-sm text-muted leading-relaxed">Issue structured dosage, frequency, and duration lines with clinic letterhead PDFs that sync automatically with your in-house pharmacy queue.</p>
+            </article>
+
+            <article class="surface-card p-7 hv-lift flex-1" data-reveal data-delay="180">
+              <span class="feature-prefix-chip mb-3">VAC- BOOSTER</span>
+              <h3 class="text-xl font-extrabold text-ink mb-2">Vaccination &amp; Booster Tracker</h3>
+              <p class="text-sm text-muted leading-relaxed">Record vaccine lot numbers, manufacturers, and automated booster due dates so front-desk teams send timely reminders before coverage lapses.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: INTERACTIVE CLINICAL & DIAGNOSTICS TAB DECK ==================== -->
+    <section id="diagnostics" class="section-pad bg-surface border-y border-line" data-tabs>
+      <div class="container-shell">
+        <div class="max-w-2xl mb-8 space-y-2" data-reveal>
+          <span class="section-eyebrow">Specialized Clinical Workflows</span>
+          <h2 class="section-title">Inspect Surgery OT, Pathology &amp; Immunization engines.</h2>
+        </div>
+
+        <div class="feature-tab-deck" data-reveal>
+          <div class="feature-tab-bar" role="tablist" aria-label="Clinical workflow tabs">
+            <button type="button" class="feature-pill-tab is-active" role="tab" aria-selected="true" data-tab-target="f-surgery">
+              <span class="w-2 h-2 rounded-full bg-current"></span>
+              Surgery &amp; OT
+            </button>
+            <button type="button" class="feature-pill-tab" role="tab" aria-selected="false" data-tab-target="f-lab">
+              <span class="w-2 h-2 rounded-full bg-coral"></span>
+              Lab &amp; Pathology
+            </button>
+            <button type="button" class="feature-pill-tab" role="tab" aria-selected="false" data-tab-target="f-cert">
+              <span class="w-2 h-2 rounded-full bg-iris"></span>
+              Certificates &amp; Letterheads
+            </button>
+          </div>
+          <!-- Pane 1 -->
+          <div class="feature-tab-pane is-active split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center" data-tab-panel="f-surgery">
+            <div class="lg:col-span-6 space-y-4">
+              <span class="feature-prefix-chip">SRG- SURGERY LOGS</span>
+              <h3 class="text-2xl font-extrabold text-ink">End-to-End Surgical OT &amp; ICU Recovery Tracking</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Keep Surgeons and Veterinary Nurses synchronized from pre-anesthetic clearance and owner consent checklists through intra-operative vitals and post-op ward monitoring.
+              </p>
+              <ul class="space-y-2 text-sm font-semibold text-ink/85">
+                <li>&#10003; Pre-op fasting &amp; bloodwork clearance gates</li>
+                <li>&#10003; Anesthesia protocol, surgeon &amp; OT room tracking</li>
+                <li>&#10003; Post-op discharge care instructions PDF</li>
+              </ul>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="illus-frame"><div data-illus="clinic-team"></div></div>
+            </div>
+          </div>
+
+          <!-- Pane 2 -->
+          <div class="feature-tab-pane hidden split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center" data-tab-panel="f-lab">
+            <div class="lg:col-span-6 space-y-4">
+              <span class="feature-prefix-chip">LAB- DIAGNOSTICS</span>
+              <h3 class="text-2xl font-extrabold text-ink">Complete Pathology Panels &amp; Reference Ranges</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Empower Laboratory Technicians with structured CBC, LFT, KFT, urinalysis, and skin-scraping templates featuring species-specific normal ranges and automatic abnormal value flags.
+              </p>
+              <ul class="space-y-2 text-sm font-semibold text-ink/85">
+                <li>&#10003; Custom hospital header banner &amp; pathologist sign-off</li>
+                <li>&#10003; Direct attachment to patient EMR timeline</li>
+                <li>&#10003; One-click PDF export &amp; WhatsApp delivery</li>
+              </ul>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="illus-frame"><div data-illus="lab-ocr"></div></div>
+            </div>
+          </div>
+
+          <!-- Pane 3 -->
+          <div class="feature-tab-pane hidden split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center" data-tab-panel="f-cert">
+            <div class="lg:col-span-6 space-y-4">
+              <span class="feature-prefix-chip">OFFICIAL LETTERHEAD</span>
+              <h3 class="text-2xl font-extrabold text-ink">Health, Fitness &amp; Travel Certificates</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Generate compliant vaccination, surgical recovery, and domestic/international travel fitness certificates automatically pre-filled with pet, owner, microchip, and clinic details.
+              </p>
+              <ul class="space-y-2 text-sm font-semibold text-ink/85">
+                <li>&#10003; Reusable clinic letterhead &amp; registration number</li>
+                <li>&#10003; Instant print &amp; digital archive per patient</li>
+                <li>&#10003; Per-hospital certificate toggle controls</li>
+              </ul>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="illus-frame"><div data-illus="hero-platform"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: CONTRAST BAND (AI OCR ENGINE) ==================== -->
+    <section class="contrast-band section-pad">
+      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="left">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 text-white text-xs font-extrabold uppercase tracking-wider border border-white/20">
+            AI Lab OCR Service
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+            Built-in optical parser eliminates manual lab data entry.
+          </h2>
+          <p class="text-white/80 text-base leading-relaxed">
+            Instead of typing 25+ CBC and biochemistry markers by hand, upload your analyzer printout or PDF directly into Crelosia. Our dedicated OCR service extracts test names, numeric values, units, and reference intervals cleanly.
+          </p>
+          <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="text-2xl font-extrabold text-coral">10x</div>
+              <div class="text-xs text-white/80 mt-1">Faster report turnaround</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="text-2xl font-extrabold text-white">Auto Flag</div>
+              <div class="text-xs text-white/80 mt-1">Highlights high/low markers</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+              <div class="text-2xl font-extrabold text-white">Branded PDF</div>
+              <div class="text-xs text-white/80 mt-1">Ready for pet parents</div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5" data-reveal="right">
+          <div class="illus-frame shadow-card"><div data-illus="lab-ocr"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: STICKY PHARMACY & INVENTORY DEEP-DIVE ==================== -->
+    <section id="pharmacy" class="section-pad">
+      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 sticky-panel space-y-5" data-reveal="left">
+          <span class="section-eyebrow">Pharmacy &amp; Warehouse</span>
+          <h2 class="section-title">Automated dispensing &amp; real-time stock control.</h2>
+          <p class="section-subtitle">
+            Connect every prescribed tablet, syrup, vaccine vial, and surgical consumable directly to live inventory counts.
+          </p>
+          <div class="illus-frame"><div data-illus="pharmacy-billing"></div></div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <article class="surface-card p-7 hv-lift space-y-4" data-reveal>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-extrabold text-ink">1. Prescription-to-Dispense Sync</h3>
+              <span class="feature-prefix-chip">RX &rarr; STOCK</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">Pharmacists see pending prescriptions immediately after the veterinarian signs them—no misread handwriting or skipped items at the counter.</p>
+            <div class="metric-bar-track"><div class="metric-bar-fill" data-scroll-bar style="--bar-target: 96%;"></div></div>
+          </article>
+
+          <article class="surface-card p-7 hv-lift space-y-4" data-reveal>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-extrabold text-ink">2. Configurable Low-Stock Thresholds</h3>
+              <span class="feature-prefix-chip">ALERT AT 10</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">Set clinic-wide or SKU-level reorder thresholds (defaulting to 10 units) so Inventory Managers reorder high-demand antibiotics and vaccines before stockouts occur.</p>
+            <div class="metric-bar-track"><div class="metric-bar-fill" data-scroll-bar style="--bar-target: 88%;"></div></div>
+          </article>
+
+          <article class="surface-card p-7 hv-lift space-y-4" data-reveal>
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-extrabold text-ink">3. Batch, Expiry &amp; Supplier Ledger</h3>
+              <span class="feature-prefix-chip">FIFO READY</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">Track lot numbers, vendor bills, and upcoming expiry windows across branches to eliminate wastage and maintain audit-ready compliance.</p>
+            <div class="metric-bar-track"><div class="metric-bar-fill" data-scroll-bar style="--bar-target: 92%;"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: 3-COLUMN HOSPITALITY & CARE SPOTLIGHT ==================== -->
+    <section id="boarding" class="section-pad bg-surface border-y border-line">
+      <div class="container-shell">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3" data-reveal>
+          <span class="section-eyebrow">Pet Hospitality &amp; Preventive Care</span>
+          <h2 class="section-title">Grooming, Boarding &amp; Wellness connected to medical charts.</h2>
+        </div>
+
+        <div class="bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="surface-card p-7 hv-lift flex flex-col justify-between" data-reveal>
+            <div class="space-y-3">
+              <span class="feature-prefix-chip">GRM- STUDIO</span>
+              <h3 class="text-xl font-extrabold text-ink">Pet Grooming Queue</h3>
+              <p class="text-sm text-muted leading-relaxed">Manage bath, medicated dip, nail trim, and coat-styling packages with dedicated Groomer schedules, skin-allergy warnings from EMR, and instant pickup alerts.</p>
+            </div>
+            <ul class="mt-5 pt-4 border-t border-line space-y-1.5 text-xs font-semibold text-ink/80">
+              <li>&#10003; Coat &amp; temperament notes</li>
+              <li>&#10003; Package &amp; add-on billing</li>
+            </ul>
+          </article>
+
+          <article class="surface-card p-7 hv-lift flex flex-col justify-between" data-reveal data-delay="90">
+            <div class="space-y-3">
+              <span class="feature-prefix-chip">BRD- SUITES</span>
+              <h3 class="text-xl font-extrabold text-ink">Overnight Boarding Suites</h3>
+              <p class="text-sm text-muted leading-relaxed">Track kennel/suite occupancy, daily feeding rations, scheduled walks, and ongoing oral/injectable medications for Boarding Staff and Nurses.</p>
+            </div>
+            <ul class="mt-5 pt-4 border-t border-line space-y-1.5 text-xs font-semibold text-ink/80">
+              <li>&#10003; Suite check-in &amp; check-out calendar</li>
+              <li>&#10003; Vaccination clearance check</li>
+            </ul>
+          </article>
+
+          <article class="surface-card p-7 hv-lift flex flex-col justify-between" data-reveal data-delay="180">
+            <div class="space-y-3">
+              <span class="feature-prefix-chip">WARD MONITOR</span>
+              <h3 class="text-xl font-extrabold text-ink">Inpatient &amp; ICU Care</h3>
+              <p class="text-sm text-muted leading-relaxed">Log hourly vitals, IV fluid administration, and nursing observations for hospitalized pets before seamless discharge invoicing.</p>
+            </div>
+            <ul class="mt-5 pt-4 border-t border-line space-y-1.5 text-xs font-semibold text-ink/80">
+              <li>&#10003; Shift-to-shift nurse handoff notes</li>
+              <li>&#10003; Automatic bed/stay line items</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: DOCUMENT PREFIX & BILLING SPECIFICATION TABLE ==================== -->
+    <section id="billing" class="section-pad">
+      <div class="container-shell">
+        <div class="max-w-2xl mb-8 space-y-2" data-reveal>
+          <span class="section-eyebrow">Billing &amp; Document Engine</span>
+          <h2 class="section-title">Configurable numbering prefixes &amp; automated financial documents.</h2>
+          <p class="section-subtitle">Customize every prefix, currency symbol (INR &#8377;, USD $, EUR &euro;, GBP &pound;), and inclusive/exclusive tax rate inside Clinic Settings.</p>
+        </div>
+
+        <div class="surface-card overflow-hidden table-scroll-wrap" data-reveal>
+          <table class="module-spec-table">
+            <thead>
+              <tr>
+                <th>Document Kind</th>
+                <th>Default Prefix</th>
+                <th>Generated By</th>
+                <th>Key Automation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-bold text-ink">Invoices</td>
+                <td><span class="feature-prefix-chip">INV-</span></td>
+                <td>Reception / Accountant</td>
+                <td>Auto-compiled from consults, meds, labs &amp; boarding</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-ink">Treatment Estimates</td>
+                <td><span class="feature-prefix-chip">EST-</span></td>
+                <td>Doctor / Front Desk</td>
+                <td>Pre-surgery cost breakdown convertible to invoice in 1 click</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-ink">Payment Receipts</td>
+                <td><span class="feature-prefix-chip">RCP-</span></td>
+                <td>Reception / Cashier</td>
+                <td>Printable &amp; WhatsApp-ready proof of UPI, card, or cash settlement</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-ink">Prescriptions &amp; Labs</td>
+                <td><span class="feature-prefix-chip">RX-</span> / <span class="feature-prefix-chip">LAB-</span></td>
+                <td>Doctor / Lab Tech</td>
+                <td>Hospital letterhead PDFs with OCR parameter tables</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-ink">Surgery, Boarding &amp; Grooming</td>
+                <td><span class="feature-prefix-chip">SRG-</span> / <span class="feature-prefix-chip">BRD-</span> / <span class="feature-prefix-chip">GRM-</span></td>
+                <td>Surgeon / Hospitality Staff</td>
+                <td>Departmental tracking linked to final patient bill</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 8: WHATSAPP CLOUD RETENTION PIPELINE ==================== -->
+    <section id="whatsapp" class="section-pad bg-surface border-y border-line">
+      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5" data-reveal="left">
+          <div class="illus-frame"><div data-illus="whatsapp-reminders"></div></div>
+        </div>
+        <div class="lg:col-span-7 space-y-6" data-reveal="right">
+          <span class="section-eyebrow">Meta WhatsApp Cloud API</span>
+          <h2 class="section-title">Automated clinic communication that keeps schedules full.</h2>
+          <p class="section-subtitle">Reduce manual reminder calls while building trust with pet parents at every milestone.</p>
+          <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-canvas border border-line">
+              <div class="font-extrabold text-plum text-sm">Appointment Confirmations</div>
+              <p class="text-xs text-muted mt-1">Instant booking alerts with clinic address &amp; doctor slot time.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-canvas border border-line">
+              <div class="font-extrabold text-coral text-sm">Vaccination Due Alerts</div>
+              <p class="text-xs text-muted mt-1">Automated reminders ahead of annual rabies &amp; booster dates.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-canvas border border-line">
+              <div class="font-extrabold text-plum text-sm">Lab &amp; Grooming Ready</div>
+              <p class="text-xs text-muted mt-1">Ping owners as soon as lab reports publish or pets finish grooming.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-canvas border border-line">
+              <div class="font-extrabold text-plum text-sm">Hospital Toggle Control</div>
+              <p class="text-xs text-muted mt-1">Enable or configure WhatsApp templates per clinic branch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 9: HR, ATTENDANCE, LEAVES & ANALYTICS ==================== -->
+    <section id="analytics" class="section-pad">
+      <div class="container-shell">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10" data-reveal>
+          <div class="max-w-2xl space-y-2">
+            <span class="section-eyebrow">Back-Office &amp; Intelligence</span>
+            <h2 class="section-title">Staff Attendance, Leave Approvals &amp; Multi-Branch Analytics.</h2>
+          </div>
+          <a href="solutions.html" class="btn-secondary btn-sm">See Role Matrix &rarr;</a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-5" data-reveal="left">
+            <div class="surface-card p-6 hv-lift">
+              <h3 class="font-extrabold text-ink text-lg mb-2">Staff Attendance</h3>
+              <p class="text-xs text-muted leading-relaxed">Daily check-in/out logs for doctors, nurses, and support staff across every hospital branch.</p>
+            </div>
+            <div class="surface-card p-6 hv-lift">
+              <h3 class="font-extrabold text-ink text-lg mb-2">Leave Workflows</h3>
+              <p class="text-xs text-muted leading-relaxed">Staff request leaves in-app while Branch Managers and Owners approve with full shift coverage visibility.</p>
+            </div>
+            <div class="surface-card p-6 hv-lift">
+              <h3 class="font-extrabold text-ink text-lg mb-2">Revenue Analytics</h3>
+              <p class="text-xs text-muted leading-relaxed">Compare OPD, surgery, lab, pharmacy, and boarding revenue trends across branches and date ranges.</p>
+            </div>
+            <div class="surface-card p-6 hv-lift">
+              <h3 class="font-extrabold text-ink text-lg mb-2">Super Admin &amp; Branches</h3>
+              <p class="text-xs text-muted leading-relaxed">Manage branch limits, clinic profiles, and module permissions cleanly from Settings.</p>
+            </div>
+          </div>
+          <div class="lg:col-span-6" data-reveal="right">
+            <div class="illus-frame shadow-card"><div data-illus="analytics-growth"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 10: BOOK DEMO CTA ==================== -->
+    <section class="section-pad pt-4">
+      <div class="container-shell">
+        <div class="brand-gradient-bg rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-card" data-reveal="scale">
+          <div class="space-y-2 max-w-2xl">
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Want a live walkthrough of these 18+ modules?</h2>
+            <p class="text-white/85 text-sm sm:text-base">Book a personalized demo and we will walk through your exact clinic workflow.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="book-demo.html" class="px-6 py-3.5 rounded-xl bg-white text-plum font-extrabold text-sm hover:scale-[1.02] transition">Book Live Demo &rarr;</a>
+            <a href="solutions.html" class="px-6 py-3.5 rounded-xl bg-white/15 text-white border border-white/25 font-bold text-sm hover:bg-white/25 transition">Explore Solutions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== COMMON FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container-shell">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-lockup mb-4">
+            <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="ftr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="var(--color-primary)" />
+                  <stop offset="100%" stop-color="var(--color-accent)" />
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#ftr-logo-grad)" />
+              <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <div class="brand-title">Crelosia</div>
+              <div class="brand-sub">Clinic Platform</div>
+            </div>
+          </a>
+          <p class="text-sm text-muted leading-relaxed max-w-xs">
+            Unified cloud clinic management software for veterinary hospitals, multi-branch care centers, and modern medical practices.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Platform</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home Overview</a></li>
+            <li><a href="features.html" class="footer-link">All Features</a></li>
+            <li><a href="solutions.html" class="footer-link">Practice Solutions</a></li>
+            <li><a href="book-demo.html" class="footer-link">Book a Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Crelosia</a></li>
+            <li><a href="about.html#story" class="footer-link">Our Story</a></li>
+            <li><a href="book-demo.html#faq" class="footer-link">Technical FAQ</a></li>
+            <li><a href="sitemap.xml" class="footer-link">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col-contact">
+          <h3 class="footer-heading">Flagship Clinic Desk</h3>
+          <ul class="footer-links">
+            <li class="text-sm text-muted">Surat Central &amp; Vesu Hub, Gujarat</li>
+            <li><a href="tel:+919023918382" class="footer-link">+91 90239 18382</a></li>
+            <li><a href="mailto:kushang24.official@gmail.com" class="footer-link">kushang24.official@gmail.com</a></li>
+          </ul>
+          <div class="flex items-center gap-2.5 mt-4">
+            <a href="book-demo.html" class="social-pill" aria-label="Book Demo">DM</a>
+            <a href="about.html" class="social-pill" aria-label="About Team">IN</a>
+            <a href="features.html" class="social-pill" aria-label="Features">DOC</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-xs text-muted">
+        <span>&copy; 2026 Crelosia Clinic Platform. All rights reserved.</span>
+        <span>Built for PetCare Pro &bull; Veterinary &amp; Clinic OS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/illustrations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Live Demo — Crelosia Clinic Platform</title>
+  <meta name="description" content="Book a personalized 20-minute live demo of Crelosia (PetCare Pro) for your veterinary clinic or multi-branch hospital. Inquiries delivered straight to our onboarding desk." />
+  <meta name="keywords" content="book Crelosia demo, veterinary software demo, PetCare Pro trial, clinic onboarding" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://crelosia.com/book-demo.html" />
+  <meta property="og:title" content="Book Live Demo — Crelosia Clinic Platform" />
+  <meta property="og:description" content="Reserve a guided 20-minute Crelosia walkthrough for your clinic." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://crelosia.com/book-demo.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/crelosia-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crelosia.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Book Demo", "item": "https://crelosia.com/book-demo.html" }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/book-demo.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <!-- ==================== COMMON HEADER ==================== -->
+  <header class="site-header">
+    <div class="container-shell site-header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Crelosia Home">
+        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--color-primary)" />
+              <stop offset="100%" stop-color="var(--color-accent)" />
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#hdr-logo-grad)" />
+          <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div>
+          <div class="brand-title">Crelosia</div>
+          <div class="brand-sub">Clinic Platform</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="book-demo.html" class="nav-link is-active">Book Demo</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#demo-form" class="btn-primary btn-sm header-desktop-cta">
+          Book Demo
+          <svg class="w-4 h-4 hv-slide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="offcanvas-backdrop" class="offcanvas-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="offcanvas-header">
+        <a href="index.html" class="brand-lockup" aria-label="Crelosia Home">
+          <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))" />
+            <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <div class="brand-title">Crelosia</div>
+            <div class="brand-sub">Clinic Platform</div>
+          </div>
+        </a>
+        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="offcanvas-nav mt-5" aria-label="Mobile Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="book-demo.html" class="nav-link is-active">Book Demo</a>
+      </nav>
+    </div>
+    <div class="offcanvas-footer">
+      <a href="tel:+919023918382" class="text-xs font-bold text-muted">+91 90239 18382</a>
+      <a href="#demo-form" class="btn-primary w-full">Book Live Demo</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==================== SECTION 1: BOOK DEMO HERO ==================== -->
+    <section class="demo-hero section-pad">
+      <div class="container-shell split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-5" data-reveal>
+          <span class="section-eyebrow">Personalized 20-Min Walkthrough</span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-ink">
+            Book your live <span class="brand-gradient-text">Crelosia clinic demo.</span>
+          </h1>
+          <p class="section-subtitle">
+            Submit your clinic details below to schedule a tailored walkthrough of PetCare Pro—covering EMR, digital RX, Lab OCR, Pharmacy, Boarding, Grooming, and WhatsApp Reminders. Every query routes directly to <strong class="text-ink">kushang24.official@gmail.com</strong>.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#demo-form" class="btn-primary">Fill Demo Request Form</a>
+            <a href="features.html" class="btn-secondary">Preview All Modules</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6" data-reveal="right">
+          <div class="illus-frame shadow-card"><div data-illus="contact-support"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: DEMO AGENDA & INQUIRY FORM ==================== -->
+    <section id="demo-form" class="section-pad">
+      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Sticky Demo Agenda & Direct Info -->
+        <div class="lg:col-span-5 sticky-panel space-y-6" data-reveal="left">
+          <div class="surface-card p-7 space-y-4">
+            <span class="section-eyebrow">Live Walkthrough</span>
+            <h2 class="text-2xl font-extrabold text-ink">What we cover in your 20-minute demo.</h2>
+            <ul class="space-y-2.5 text-sm text-ink/85 font-medium">
+              <li>&#10003; Live Pet &amp; Owner EMR + OPD queue demo</li>
+              <li>&#10003; Uploading a sample lab sheet to OCR Parser</li>
+              <li>&#10003; Generating RX, INV- &amp; Certificate PDFs</li>
+              <li>&#10003; Setting up multi-branch &amp; 20+ staff roles</li>
+            </ul>
+            <p class="text-xs text-muted pt-2 border-t border-line leading-relaxed">
+              Submit your inquiry and we will personally coordinate and confirm the best walkthrough timing via email or WhatsApp.
+            </p>
+          </div>
+
+          <div class="surface-card p-7 space-y-3">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-coral">Direct Contact</div>
+            <div class="text-lg font-extrabold text-ink">+91 90239 18382</div>
+            <div class="text-sm font-bold text-plum break-all">kushang24.official@gmail.com</div>
+          </div>
+        </div>
+
+        <!-- Form sending directly to kushang24.official@gmail.com -->
+        <div class="lg:col-span-7 surface-card p-7 sm:p-10" data-reveal="right">
+          <div class="mb-7 space-y-2">
+            <span class="section-eyebrow">Book Demo Inquiry</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Send your clinic details.</h2>
+            <p class="text-sm text-muted">Queries are delivered directly to <span class="font-bold text-plum">kushang24.official@gmail.com</span>.</p>
+          </div>
+
+          <form id="crelosia-demo-form" class="space-y-5">
+            <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="fullName">Full Name *</label>
+                <input id="fullName" name="fullName" type="text" required placeholder="Dr. Aarav Mehta" class="contact-input" />
+              </div>
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="clinicName">Clinic / Hospital Name *</label>
+                <input id="clinicName" name="clinicName" type="text" required placeholder="New Life Pet Hospital" class="contact-input" />
+              </div>
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="email">Work Email *</label>
+                <input id="email" name="email" type="email" required placeholder="doctor@clinic.com" class="contact-input" />
+              </div>
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="phone">Phone / WhatsApp *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+91 90239 18382" class="contact-input" />
+              </div>
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="clinicType">Clinic Type</label>
+                <select id="clinicType" name="clinicType" class="contact-input">
+                  <option value="Veterinary Hospital / Clinic">Veterinary Hospital / Clinic</option>
+                  <option value="Pet Boarding &amp; Grooming Center">Pet Boarding &amp; Grooming Center</option>
+                  <option value="Human OPD / Specialty Clinic">Human OPD / Specialty Clinic</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="branches">Number of Branches</label>
+                <select id="branches" name="branches" class="contact-input">
+                  <option value="1 Branch">1 Branch</option>
+                  <option value="2 - 3 Branches">2 - 3 Branches</option>
+                  <option value="4+ Branches">4+ Branches</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="notes">Modules &amp; Questions</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your team size, EMR, Lab OCR, Pharmacy, Boarding, or custom requirements..." class="contact-input"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <button id="demo-submit-btn" type="submit" class="btn-primary">Send Demo Query</button>
+              <span class="text-xs text-muted font-medium">Average reply: under 2 business hours</span>
+            </div>
+          </form>
+
+          <div id="demo-form-success" class="hidden mt-6 p-5 rounded-2xl bg-lilac text-plum text-sm border border-plum/20 space-y-2">
+            <div class="font-extrabold">Demo Query Submitted!</div>
+            <p class="text-xs text-ink/80">Your inquiry has been routed to <strong>kushang24.official@gmail.com</strong>. Need to send via your desktop email app as well? <a id="demo-mailto-fallback" href="mailto:kushang24.official@gmail.com" class="underline font-bold text-plum">Open Email Draft</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: DIRECT CONTACT CHANNELS ==================== -->
+    <section class="section-pad bg-surface border-y border-line">
+      <div class="container-shell bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="surface-card p-6 hv-lift" data-reveal>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-plum">Direct Email Desk</div>
+          <div class="text-lg font-extrabold text-ink mt-2 break-all">kushang24.official@gmail.com</div>
+          <p class="text-xs text-muted mt-1">All Book Demo queries, custom quotes &amp; onboarding inquiries</p>
+        </div>
+        <div class="surface-card p-6 hv-lift" data-reveal data-delay="80">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-coral">Phone &amp; WhatsApp</div>
+          <div class="text-xl font-extrabold text-ink mt-2">+91 90239 18382</div>
+          <p class="text-xs text-muted mt-1">Mon - Sat &bull; 9:00 AM to 8:00 PM IST</p>
+        </div>
+        <div class="surface-card p-6 hv-lift" data-reveal data-delay="160">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-plum">Flagship Clinic Network</div>
+          <div class="text-xl font-extrabold text-ink mt-2">Surat Central &amp; Vesu</div>
+          <p class="text-xs text-muted mt-1">Live reference veterinary multi-branch deployment</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: CONTRAST BAND (WHAT HAPPENS NEXT) ==================== -->
+    <section class="contrast-band section-pad">
+      <div class="container-shell">
+        <div class="max-w-2xl mb-10 space-y-2" data-reveal>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 text-white text-xs font-extrabold uppercase tracking-wider border border-white/20">
+            After You Submit
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">From demo query to live clinic sandbox in 3 clear steps.</h2>
+        </div>
+        <div class="bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-white/10 border border-white/15" data-reveal>
+            <div class="text-2xl font-extrabold text-coral mb-2">01 &bull; Instant Confirmation</div>
+            <p class="text-sm text-white/80">Your clinic profile &amp; preferred time slot arrive directly at kushang24.official@gmail.com.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/10 border border-white/15" data-reveal data-delay="80">
+            <div class="text-2xl font-extrabold text-white mb-2">02 &bull; Tailored Walkthrough</div>
+            <p class="text-sm text-white/80">We demo only the modules your practice needs—OPD, OCR labs, pharmacy, boarding, or multi-branch.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/10 border border-white/15" data-reveal data-delay="160">
+            <div class="text-2xl font-extrabold text-white mb-2">03 &bull; 48h Clinic Launch</div>
+            <p class="text-sm text-white/80">Get your Clinic Owner workspace branded, staffed, and running smoothly in 48 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: REFERENCE BRANCH HUB SHOWCASE ==================== -->
+    <section class="section-pad">
+      <div class="container-shell split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-4" data-reveal="left">
+          <span class="section-eyebrow">Reference Flagship Hub</span>
+          <h2 class="section-title">Surat Central &amp; Vesu Branch Showcase.</h2>
+          <p class="section-subtitle">
+            Explore how Crelosia connects multi-branch veterinary operations across Surat Central (Una Pani Road, Near Railway Station) and Vesu Main Road, Gujarat.
+          </p>
+        </div>
+        <div class="lg:col-span-6" data-reveal="right">
+          <div class="contact-map-card p-7 space-y-4 shadow-soft">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-lilac text-plum text-xs font-extrabold">2 Active Hubs</span>
+              <span class="text-xs font-bold text-coral">Live Multi-Branch Sync</span>
+            </div>
+            <div class="p-4 rounded-xl bg-canvas border border-line">
+              <div class="font-extrabold text-ink text-sm">Surat Central Flagship</div>
+              <div class="text-xs text-muted mt-1">Una Pani Road, Between Delhigate &amp; Lal Darwaja, Surat, Gujarat</div>
+            </div>
+            <div class="p-4 rounded-xl bg-canvas border border-line">
+              <div class="font-extrabold text-ink text-sm">Vesu Branch</div>
+              <div class="text-xs text-muted mt-1">Vesu Main Road, Surat, Gujarat</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: SUPPORT SLA TIERS WITH SCROLL BARS ==================== -->
+    <section class="section-pad bg-surface border-y border-line">
+      <div class="container-shell">
+        <div class="max-w-2xl mb-10 space-y-2" data-reveal>
+          <span class="section-eyebrow">Support &amp; SLA</span>
+          <h2 class="section-title">Fast, human clinical support when your OPD is busy.</h2>
+        </div>
+        <div class="bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="surface-card p-6 space-y-3" data-reveal>
+            <div class="text-2xl font-extrabold text-plum">&lt; 15 min</div>
+            <div class="font-bold text-ink">Critical OPD Support</div>
+            <p class="text-xs text-muted">Rapid response during active consultation &amp; billing hours.</p>
+            <div class="h-2 rounded-full bg-lilac overflow-hidden"><div class="h-full bg-plum rounded-full" data-scroll-bar style="--bar-target: 98%;"></div></div>
+          </div>
+          <div class="surface-card p-6 space-y-3" data-reveal data-delay="80">
+            <div class="text-2xl font-extrabold text-coral">&lt; 2 hrs</div>
+            <div class="font-bold text-ink">Onboarding &amp; Setup</div>
+            <p class="text-xs text-muted">Fast assistance with letterheads, printers, and WhatsApp templates.</p>
+            <div class="h-2 rounded-full bg-lilac overflow-hidden"><div class="h-full bg-coral rounded-full" data-scroll-bar style="--bar-target: 92%;"></div></div>
+          </div>
+          <div class="surface-card p-6 space-y-3" data-reveal data-delay="160">
+            <div class="text-2xl font-extrabold text-plum">48 hrs</div>
+            <div class="font-bold text-ink">Full Clinic Launch</div>
+            <p class="text-xs text-muted">Go from walkthrough to active multi-branch production smoothly.</p>
+            <div class="h-2 rounded-full bg-lilac overflow-hidden"><div class="h-full bg-iris rounded-full" data-scroll-bar style="--bar-target: 100%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: ONBOARDING PREPARATION CHECKLIST ==================== -->
+    <section class="section-pad">
+      <div class="container-shell max-w-4xl">
+        <div class="mb-8 space-y-2" data-reveal>
+          <span class="section-eyebrow">Before Your Demo</span>
+          <h2 class="section-title">4 items to keep handy for an instant clinic sandbox.</h2>
+        </div>
+        <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-4" data-reveal>
+          <div class="surface-card p-5 font-semibold text-sm text-ink">1. High-res clinic logo &amp; report header banner</div>
+          <div class="surface-card p-5 font-semibold text-sm text-ink">2. Branch addresses, phone numbers &amp; GST/Tax ID</div>
+          <div class="surface-card p-5 font-semibold text-sm text-ink">3. Staff roster &amp; roles (Doctors, Nurses, Lab, Groomers)</div>
+          <div class="surface-card p-5 font-semibold text-sm text-ink">4. Preferred prefixes (INV-, RX-, LAB-, SRG-, BRD-, GRM-)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 8: TECHNICAL & PRE-SALES FAQ ==================== -->
+    <section id="faq" class="section-pad bg-surface border-t border-line">
+      <div class="container-shell max-w-4xl">
+        <div class="text-center space-y-2 mb-10" data-reveal>
+          <span class="section-eyebrow">Technical FAQ</span>
+          <h2 class="section-title">Deployment &amp; integration questions.</h2>
+        </div>
+        <div class="space-y-3" data-accordion data-reveal>
+          <div class="accordion-item is-open">
+            <button type="button" class="accordion-trigger">
+              <span>Can we host Crelosia on our own cloud or local clinic server?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner text-sm text-muted">Yes! Alongside managed cloud hosting, clinics can run Crelosia on their own Node.js + MongoDB server or Netlify deployment.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>Does the OCR lab service require special analyzer hardware?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner text-sm text-muted">No extra hardware is required. Upload standard lab PDFs or smartphone photos directly inside the Lab Reports module.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger">
+              <span>Do we own all of our patient, prescription &amp; billing records?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner text-sm text-muted">100%. Your hospital owns all pet charts, PDFs, invoices, and owner records with full export support anytime.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 9: ROLE GUIDES & RESOURCES ==================== -->
+    <section class="section-pad">
+      <div class="container-shell bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a href="features.html#emr" class="surface-card p-6 hv-lift block no-underline">
+          <div class="font-extrabold text-plum">Doctor &amp; Nurse Guide &rarr;</div>
+          <p class="text-xs text-muted mt-1">Explore EMR, digital RX, surgery logs &amp; vaccination workflows.</p>
+        </a>
+        <a href="features.html#diagnostics" class="surface-card p-6 hv-lift block no-underline">
+          <div class="font-extrabold text-coral">Lab &amp; Pharmacy Guide &rarr;</div>
+          <p class="text-xs text-muted mt-1">See OCR report parsing and low-stock inventory controls.</p>
+        </a>
+        <a href="solutions.html#roles-matrix" class="surface-card p-6 hv-lift block no-underline">
+          <div class="font-extrabold text-plum">Clinic Owner Guide &rarr;</div>
+          <p class="text-xs text-muted mt-1">Review multi-branch permissions, billing &amp; analytics.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 10: QUICK-START CTA ==================== -->
+    <section class="section-pad pt-2">
+      <div class="container-shell">
+        <div class="brand-gradient-bg rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-card" data-reveal="scale">
+          <div class="space-y-2">
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Want to inspect all 18+ features before our call?</h2>
+            <p class="text-white/85 text-sm sm:text-base">Browse our single-page feature directory or practice blueprints anytime.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="features.html" class="px-6 py-3.5 rounded-xl bg-white text-plum font-extrabold text-sm">Browse All Features</a>
+            <a href="solutions.html" class="px-6 py-3.5 rounded-xl bg-white/15 text-white border border-white/25 font-bold text-sm">Explore Solutions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== COMMON FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container-shell">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-lockup mb-4">
+            <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="ftr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="var(--color-primary)" />
+                  <stop offset="100%" stop-color="var(--color-accent)" />
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#ftr-logo-grad)" />
+              <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <div class="brand-title">Crelosia</div>
+              <div class="brand-sub">Clinic Platform</div>
+            </div>
+          </a>
+          <p class="text-sm text-muted leading-relaxed max-w-xs">
+            Unified cloud clinic management software for veterinary hospitals, multi-branch care centers, and modern medical practices.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Platform</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home Overview</a></li>
+            <li><a href="features.html" class="footer-link">All Features</a></li>
+            <li><a href="solutions.html" class="footer-link">Practice Solutions</a></li>
+            <li><a href="book-demo.html" class="footer-link">Book a Demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Crelosia</a></li>
+            <li><a href="about.html#story" class="footer-link">Our Story</a></li>
+            <li><a href="book-demo.html#faq" class="footer-link">Technical FAQ</a></li>
+            <li><a href="sitemap.xml" class="footer-link">Sitemap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col-contact">
+          <h3 class="footer-heading">Flagship Clinic Desk</h3>
+          <ul class="footer-links">
+            <li class="text-sm text-muted">Surat Central &amp; Vesu Hub, Gujarat</li>
+            <li><a href="tel:+919023918382" class="footer-link">+91 90239 18382</a></li>
+            <li><a href="mailto:kushang24.official@gmail.com" class="footer-link">kushang24.official@gmail.com</a></li>
+          </ul>
+          <div class="flex items-center gap-2.5 mt-4">
+            <a href="book-demo.html" class="social-pill" aria-label="Book Demo">DM</a>
+            <a href="about.html" class="social-pill" aria-label="About Team">IN</a>
+            <a href="features.html" class="social-pill" aria-label="Features">DOC</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-xs text-muted">
+        <span>&copy; 2026 Crelosia Clinic Platform. All rights reserved.</span>
+        <span>Built for PetCare Pro &bull; Veterinary &amp; Clinic OS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/illustrations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

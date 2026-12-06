@@ -1,0 +1,43 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Pet grooming and boarding suites illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="36" y="42" width="468" height="296" rx="28" fill="rgb(var(--c-lilac) / 0.45)" />
+        <rect x="58" y="64" width="90" height="90" fill="url(#dotGridPattern)" />
+
+        <!-- Boarding Suite House Card -->
+        <rect x="96" y="88" width="210" height="214" rx="20" class="svg-fill-surface svg-stroke-ink" stroke-width="2.4" />
+        <path d="M132 174 L201 120 L270 174" class="svg-stroke-primary" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="148" y="170" width="106" height="94" rx="12" class="svg-fill-tint svg-stroke-ink" stroke-width="2" />
+        <path d="M180 264 V224 C180 212 222 212 222 224 V264" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+        <circle cx="201" cy="192" r="9" class="svg-fill-coral" />
+
+        <!-- Floating Grooming Card -->
+        <g class="anim-float">
+          <rect x="278" y="64" width="204" height="122" rx="18" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <circle cx="322" cy="112" r="22" fill="url(#brandGrad)" opacity="0.18" />
+          <!-- Stylized Spark / Bubbles -->
+          <circle cx="316" cy="116" r="10" class="svg-stroke-primary" stroke-width="2.4" />
+          <circle cx="332" cy="102" r="6" class="svg-fill-coral" />
+          <path d="M362 102 H456 M362 120 H434 M362 138 H446" class="svg-stroke-ink" stroke-width="2.6" stroke-linecap="round" />
+          <rect x="304" y="152" width="152" height="16" rx="8" class="svg-fill-tint" />
+        </g>
+
+        <!-- Floating Calendar Status Card -->
+        <g class="anim-float-rev">
+          <rect x="290" y="212" width="184" height="106" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+          <rect x="312" y="232" width="140" height="20" rx="6" class="svg-fill-primary" />
+          <circle cx="332" cy="280" r="12" class="svg-fill-tint svg-stroke-primary" stroke-width="2" />
+          <path d="M327 280 L331 284 L338 276" class="svg-stroke-primary" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M356 274 H444 M356 288 H420" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+        </g>
+      </svg>

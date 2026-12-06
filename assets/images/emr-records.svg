@@ -1,0 +1,55 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Pet and owner electronic medical records illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="340" y="30" width="140" height="140" fill="url(#dotGridPattern)" />
+        <rect x="62" y="42" width="380" height="270" rx="22" fill="rgb(var(--c-lilac) / 0.52)" stroke="rgb(var(--c-plum) / 0.2)" stroke-width="1.5" />
+
+        <!-- Main EMR Card -->
+        <rect x="92" y="64" width="320" height="226" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <rect x="114" y="86" width="82" height="82" rx="16" fill="url(#brandGrad)" opacity="0.16" />
+        <!-- Paw Icon -->
+        <g class="svg-fill-primary" transform="translate(155, 130)">
+          <ellipse cx="0" cy="8" rx="14" ry="11" />
+          <circle cx="-15" cy="-7" r="5.5" />
+          <circle cx="-5" cy="-14" r="5.5" />
+          <circle cx="7" cy="-14" r="5.5" />
+          <circle cx="16" cy="-6" r="5.5" />
+        </g>
+
+        <rect x="214" y="90" width="130" height="14" rx="7" class="svg-fill-ink" opacity="0.85" />
+        <rect x="214" y="114" width="94" height="10" rx="5" fill="rgb(var(--c-muted) / 0.55)" />
+        <rect x="214" y="136" width="64" height="22" rx="11" class="svg-fill-tint svg-stroke-primary" stroke-width="1.5" />
+        <rect x="288" y="136" width="76" height="22" rx="11" fill="rgb(var(--c-coral) / 0.18)" stroke="rgb(var(--c-coral))" stroke-width="1.5" />
+
+        <!-- Vitals Wave Card inside EMR -->
+        <rect x="114" y="186" width="276" height="78" rx="14" class="svg-fill-canvas svg-stroke-ink" stroke-width="1.8" />
+        <path d="M132 228 H172 L184 202 L198 250 L210 218 L220 228 H372" class="svg-stroke-coral anim-pulse-svg" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Floating Vaccination Badge -->
+        <g class="anim-float">
+          <rect x="364" y="210" width="140" height="86" rx="16" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <circle cx="394" cy="242" r="14" class="svg-fill-primary" />
+          <path d="M388 242 L392 246 L401 237" stroke="rgb(var(--c-white))" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M418 236 H482 M418 250 H466" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+          <rect x="380" y="268" width="108" height="12" rx="6" class="svg-fill-tint" />
+        </g>
+
+        <!-- Floating Owner Badge -->
+        <g class="anim-float-rev">
+          <rect x="32" y="220" width="132" height="74" rx="14" class="svg-fill-surface svg-stroke-ink" stroke-width="2" />
+          <circle cx="62" cy="257" r="16" class="svg-fill-tint svg-stroke-primary" stroke-width="2" />
+          <circle cx="62" cy="252" r="5" class="svg-fill-primary" />
+          <path d="M52 267 C54 261 70 261 72 267" class="svg-fill-primary" />
+          <path d="M88 248 H144 M88 264 H130" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+        </g>
+      </svg>

@@ -1,0 +1,159 @@
+/* ==========================================================================
+   Crelosia — Single-Page Features Architecture (features.css)
+   10 distinct, non-repetitive section styles using :root dynamic tokens.
+   ========================================================================== */
+
+.features-hero {
+  background:
+    radial-gradient(850px circle at 85% 15%, rgb(var(--c-lilac) / 0.9), transparent 55%),
+    radial-gradient(600px circle at 10% 80%, rgb(var(--c-coral) / 0.12), transparent 55%),
+    var(--color-canvas);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.module-jump-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-line);
+  color: var(--color-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 180ms var(--ease-soft), border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.module-jump-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  background-color: rgb(var(--c-lilac) / 0.6);
+  color: var(--color-primary);
+}
+
+.feature-prefix-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.55rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background-color: rgb(var(--c-lilac) / 0.85);
+  color: var(--color-primary);
+  border: 1px solid rgb(var(--c-plum) / 0.18);
+}
+
+/* Bento Featured Span */
+.bento-hero-card {
+  background: linear-gradient(155deg, var(--color-surface) 0%, rgb(var(--c-lilac) / 0.45) 100%);
+  border: 1px solid rgb(var(--c-plum) / 0.22);
+  border-radius: 1.75rem;
+  box-shadow: var(--shadow-card);
+}
+
+/* Unified Segmented Tab Deck */
+.feature-tab-deck {
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-line);
+  border-radius: 1.75rem;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.feature-tab-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem;
+  background-color: rgb(var(--c-lilac) / 0.45);
+  border-bottom: 1px solid var(--color-line);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.feature-tab-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.feature-pill-tab {
+  flex: 1 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+  padding: 0.85rem 1.35rem;
+  border-radius: 1rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  background-color: transparent;
+  color: var(--color-muted);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 220ms var(--ease-soft);
+}
+
+.feature-pill-tab:hover {
+  color: var(--color-primary);
+  background-color: rgb(var(--c-surface) / 0.65);
+}
+
+.feature-pill-tab.is-active {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: rgb(var(--c-white));
+  box-shadow: var(--shadow-lift-sm);
+}
+
+.feature-tab-pane {
+  padding: 2.25rem;
+  animation: fadeSlideUp 300ms var(--ease-soft);
+}
+
+.feature-tab-pane:not(.is-active) {
+  display: none !important;
+}
+
+.feature-tab-pane.is-active {
+  display: grid;
+}
+
+/* Scroll Progress Track Bar */
+.metric-bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background-color: rgb(var(--c-lilac) / 0.9);
+  overflow: hidden;
+}
+
+.metric-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-coral));
+}
+
+/* Comparison / Spec Table */
+.module-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.module-spec-table th,
+.module-spec-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.module-spec-table thead th {
+  background-color: rgb(var(--c-lilac) / 0.55);
+  color: var(--color-ink);
+  font-weight: 800;
+}
+
+.module-spec-table tbody tr:hover {
+  background-color: rgb(var(--c-lilac) / 0.2);
+}

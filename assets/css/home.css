@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Crelosia — Home Page Styles (home.css)
+   All colors resolve through :root dynamic CSS variables.
+   ========================================================================== */
+
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(900px circle at 12% 10%, rgb(var(--c-lilac) / 0.85), transparent 55%),
+    radial-gradient(750px circle at 90% 25%, rgb(var(--c-iris) / 0.14), transparent 55%),
+    var(--color-canvas);
+}
+
+.home-hero-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--color-coral);
+  box-shadow: 0 0 0 5px rgb(var(--c-coral) / 0.22);
+}
+
+.home-stat-strip {
+  background-color: var(--color-surface);
+  border-block: 1px solid var(--color-line);
+}
+
+.home-stat-card {
+  border-right: 1px solid var(--color-line);
+}
+
+.home-stat-card:last-child {
+  border-right: 0;
+}
+
+/* Unified Tabbed Showcase Shell (Live Workflow Preview) */
+.workflow-tab-shell {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 1.75rem;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.workflow-tab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.25rem 0;
+  background: linear-gradient(180deg, rgb(var(--c-lilac) / 0.55) 0%, rgb(var(--c-lilac) / 0.22) 100%);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.workflow-tab-list {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.workflow-tab-list::-webkit-scrollbar {
+  display: none;
+}
+
+.home-tab-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 0.85rem 1.3rem;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  cursor: pointer;
+  transition: color 200ms ease, background-color 200ms ease, transform 200ms var(--ease-soft);
+}
+
+.home-tab-btn:hover {
+  color: var(--color-primary);
+  background-color: rgb(var(--c-surface) / 0.55);
+}
+
+.home-tab-btn.is-active {
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+  border-color: var(--color-line);
+  margin-bottom: -1px;
+  padding-bottom: calc(0.85rem + 1px);
+  box-shadow: 0 -4px 12px rgb(var(--c-plum) / 0.06);
+}
+
+.home-tab-btn.is-active::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 14px;
+  right: 14px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-coral));
+}
+
+.home-tab-panel {
+  padding: 2.25rem;
+  animation: fadeSlideUp 320ms var(--ease-soft);
+}
+
+.home-tab-panel:not(.is-active) {
+  display: none !important;
+}
+
+.home-tab-panel.is-active {
+  display: grid;
+}
+
+/* Connected Horizontal Workflow Rail */
+.workflow-rail-line {
+  position: relative;
+}
+
+.workflow-rail-track {
+  height: 4px;
+  background-color: rgb(var(--c-line));
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.workflow-rail-progress {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent), var(--color-coral));
+}
+
+.home-cta-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 52%, var(--color-accent) 100%);
+  color: rgb(var(--c-white));
+  box-shadow: var(--shadow-card);
+}

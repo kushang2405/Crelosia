@@ -1,0 +1,113 @@
+<svg viewBox="0 0 560 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Crelosia unified clinic dashboard illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <!-- Decorative geometric background layers -->
+        <rect x="30" y="34" width="90" height="90" rx="14" fill="url(#dotGridPattern)" />
+        <rect x="155" y="28" width="320" height="240" rx="14" fill="rgb(var(--c-lilac) / 0.65)" stroke="rgb(var(--c-plum) / 0.2)" stroke-width="1.5" />
+
+        <!-- Main Browser Window -->
+        <rect x="132" y="48" width="318" height="236" rx="16" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <rect x="150" y="66" width="282" height="24" rx="7" fill="rgb(var(--c-lilac) / 0.55)" stroke="rgb(var(--c-line))" stroke-width="1.4" />
+        <circle cx="400" cy="78" r="3.5" fill="rgb(var(--c-plum) / 0.25)" />
+        <circle cx="412" cy="78" r="3.5" fill="rgb(var(--c-plum) / 0.45)" />
+        <circle cx="424" cy="78" r="3.5" class="svg-fill-coral" />
+
+        <!-- Dashboard Grid Cards inside Browser -->
+        <rect x="150" y="102" width="84" height="62" rx="10" class="svg-fill-tint" />
+        <path d="M162 148 L180 124 L196 142 L208 130 L224 148" class="svg-stroke-surface svg-stroke-primary" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="216" cy="116" r="5" class="svg-fill-surface" />
+
+        <rect x="246" y="102" width="84" height="62" rx="10" class="svg-fill-tint" />
+        <path d="M262 134 H312 M262 145 H298" class="svg-stroke-primary" stroke-width="2.6" stroke-linecap="round" />
+        <circle cx="272" cy="118" r="6" class="svg-fill-coral" />
+        <rect x="284" y="114" width="30" height="8" rx="4" class="svg-fill-surface" />
+
+        <!-- Wireframe drop-slot -->
+        <rect x="342" y="102" width="88" height="62" rx="10" class="svg-fill-canvas svg-stroke-ink" stroke-width="1.6" stroke-dasharray="5 4" />
+
+        <!-- Bottom data lines in browser -->
+        <rect x="150" y="176" width="84" height="86" rx="10" fill="rgb(var(--c-lilac) / 0.4)" />
+        <path d="M164 196 H220 M164 210 H212 M164 224 H204 M164 238 H216" stroke="rgb(var(--c-muted) / 0.55)" stroke-width="2.2" stroke-linecap="round" />
+
+        <rect x="246" y="176" width="84" height="86" rx="10" fill="rgb(var(--c-lilac) / 0.4)" />
+        <path d="M260 196 H316 M260 210 H305 M260 224 H312 M260 238 H292" stroke="rgb(var(--c-muted) / 0.55)" stroke-width="2.2" stroke-linecap="round" />
+
+        <!-- Floating Dragged Card + Cursor (Animated) -->
+        <g class="anim-float">
+          <rect x="352" y="128" width="118" height="80" rx="12" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <rect x="364" y="142" width="94" height="40" rx="8" fill="url(#brandGrad)" opacity="0.16" />
+          <path d="M374 166 L388 166 L394 152 L402 174 L408 162 L446 162" class="svg-stroke-coral anim-pulse-svg" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M366 194 H438" stroke="rgb(var(--c-ink) / 0.35)" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+        <g class="anim-cursor">
+          <path d="M396 206 L406 238 L414 226 L427 224 Z" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" stroke-linejoin="round" />
+        </g>
+
+        <!-- Spinning Gears (Right) -->
+        <g class="anim-spin" transform="translate(466, 286)">
+          <circle cx="0" cy="0" r="24" class="svg-fill-primary" />
+          <circle cx="0" cy="0" r="9" class="svg-fill-surface" />
+          <g class="svg-fill-primary">
+            <rect x="-5" y="-31" width="10" height="9" rx="2" />
+            <rect x="-5" y="22" width="10" height="9" rx="2" />
+            <rect x="-31" y="-5" width="9" height="10" rx="2" />
+            <rect x="22" y="-5" width="9" height="10" rx="2" />
+            <rect x="-5" y="-31" width="10" height="9" rx="2" transform="rotate(45)" />
+            <rect x="-5" y="-31" width="10" height="9" rx="2" transform="rotate(135)" />
+            <rect x="-5" y="-31" width="10" height="9" rx="2" transform="rotate(225)" />
+            <rect x="-5" y="-31" width="10" height="9" rx="2" transform="rotate(315)" />
+          </g>
+        </g>
+        <g class="anim-spin-rev" transform="translate(508, 240)">
+          <circle cx="0" cy="0" r="15" class="svg-fill-tint svg-stroke-primary" stroke-width="2" />
+          <circle cx="0" cy="0" r="5" class="svg-fill-surface svg-stroke-primary" stroke-width="1.5" />
+          <g class="svg-fill-primary">
+            <rect x="-3" y="-20" width="6" height="6" rx="1.5" />
+            <rect x="-3" y="14" width="6" height="6" rx="1.5" />
+            <rect x="-20" y="-3" width="6" height="6" rx="1.5" />
+            <rect x="14" y="-3" width="6" height="6" rx="1.5" />
+          </g>
+        </g>
+
+        <!-- Character: Clinic Coordinator at Laptop -->
+        <!-- Hair back -->
+        <path d="M108 178 C84 176 70 202 74 226 C77 242 54 252 50 272 C46 292 64 304 82 298 L124 222 Z" class="svg-fill-ink" />
+        <!-- Torso Sweater -->
+        <path d="M88 242 C72 262 66 304 68 342 H178 C178 302 164 254 142 238 Z" fill="url(#brandGrad)" />
+        <!-- Collar -->
+        <path d="M108 238 L122 252 L136 236 L124 228 Z" class="svg-fill-surface svg-stroke-ink" stroke-width="1.8" stroke-linejoin="round" />
+        <!-- Head & Neck -->
+        <rect x="116" y="218" width="14" height="18" rx="6" class="svg-fill-surface svg-stroke-ink" stroke-width="1.8" />
+        <circle cx="122" cy="198" r="22" class="svg-fill-surface svg-stroke-ink" stroke-width="2" />
+        <path d="M100 194 C104 176 130 172 142 186 C132 192 120 186 112 196 C108 202 102 200 100 194 Z" class="svg-fill-ink" />
+        <!-- Left Raised Presenting Arm -->
+        <path d="M148 258 C172 258 192 246 210 226" stroke="var(--color-primary)" stroke-width="18" stroke-linecap="round" />
+        <path d="M206 226 C214 218 228 214 236 216 C238 222 224 232 214 234 Z" class="svg-fill-surface svg-stroke-ink" stroke-width="1.8" />
+        <!-- Right Typing Arm -->
+        <path d="M92 276 C96 294 110 302 128 298" stroke="var(--color-accent)" stroke-width="16" stroke-linecap="round" />
+        <circle cx="132" cy="296" r="7" class="svg-fill-surface svg-stroke-ink" stroke-width="1.8" />
+
+        <!-- Laptop -->
+        <path d="M148 342 L170 282 H244 L222 342 Z" class="svg-fill-ink" />
+        <rect x="118" y="336" width="108" height="7" rx="3.5" class="svg-fill-ink" />
+
+        <!-- Coffee Cup & Books on Desk -->
+        <path d="M276 312 H316 C316 330 306 338 296 338 C286 338 276 330 276 312 Z" class="svg-fill-surface svg-stroke-ink" stroke-width="2" />
+        <path d="M268 340 H324" class="svg-stroke-ink" stroke-width="2.2" stroke-linecap="round" />
+
+        <rect x="374" y="324" width="66" height="10" rx="3" class="svg-fill-surface svg-stroke-ink" stroke-width="1.8" />
+        <rect x="380" y="312" width="58" height="10" rx="3" class="svg-fill-tint svg-stroke-ink" stroke-width="1.8" />
+
+        <!-- Desk Baseline -->
+        <line x1="36" y1="344" x2="524" y2="344" class="svg-stroke-ink" stroke-width="2.2" stroke-linecap="round" />
+      </svg>

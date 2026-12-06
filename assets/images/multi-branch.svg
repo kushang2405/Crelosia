@@ -1,0 +1,45 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Multi-branch clinic management network illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="38" y="32" width="464" height="316" rx="28" fill="rgb(var(--c-lilac) / 0.42)" />
+        <rect x="404" y="48" width="76" height="76" fill="url(#dotGridPattern)" />
+
+        <!-- Connecting Dashed Curves -->
+        <path d="M270 144 C200 164 156 188 130 226" class="svg-stroke-primary anim-dash" stroke-width="2.4" fill="none" />
+        <path d="M270 144 V224" class="svg-stroke-primary anim-dash" stroke-width="2.4" fill="none" />
+        <path d="M270 144 C340 164 384 188 410 226" class="svg-stroke-primary anim-dash" stroke-width="2.4" fill="none" />
+
+        <!-- Central Hub Card -->
+        <g class="anim-float">
+          <rect x="176" y="48" width="188" height="96" rx="20" class="svg-fill-surface svg-stroke-primary" stroke-width="2.4" />
+          <rect x="196" y="68" width="46" height="46" rx="12" fill="url(#brandGrad)" />
+          <path d="M208 91 H230 M219 80 V102" stroke="rgb(var(--c-white))" stroke-width="4" stroke-linecap="round" />
+          <path d="M256 80 H338 M256 96 H316 M256 112 H328" class="svg-stroke-ink" stroke-width="2.6" stroke-linecap="round" />
+        </g>
+
+        <!-- Branch Cards (3) -->
+        <rect x="52" y="224" width="134" height="104" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <rect x="70" y="244" width="98" height="16" rx="8" class="svg-fill-tint" />
+        <circle cx="84" cy="284" r="10" class="svg-fill-primary" />
+        <path d="M104 280 H164 M104 294 H146" class="svg-stroke-ink" stroke-width="2.3" stroke-linecap="round" />
+
+        <rect x="203" y="224" width="134" height="104" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <rect x="221" y="244" width="98" height="16" rx="8" fill="rgb(var(--c-coral) / 0.22)" />
+        <circle cx="235" cy="284" r="10" class="svg-fill-coral" />
+        <path d="M255 280 H315 M255 294 H296" class="svg-stroke-ink" stroke-width="2.3" stroke-linecap="round" />
+
+        <rect x="354" y="224" width="134" height="104" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <rect x="372" y="244" width="98" height="16" rx="8" class="svg-fill-tint" />
+        <circle cx="386" cy="284" r="10" class="svg-fill-accent" />
+        <path d="M406 280 H466 M406 294 H448" class="svg-stroke-ink" stroke-width="2.3" stroke-linecap="round" />
+      </svg>

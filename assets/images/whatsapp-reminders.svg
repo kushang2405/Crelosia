@@ -1,0 +1,51 @@
+<svg viewBox="0 0 540 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Automated WhatsApp clinic reminders illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <rect x="320" y="34" width="140" height="140" fill="url(#dotGridPattern)" />
+        <path d="M88 260 C120 120 260 60 440 130" class="svg-stroke-primary anim-dash" stroke-width="2.5" fill="none" />
+
+        <!-- Smartphone Frame -->
+        <rect x="176" y="38" width="188" height="306" rx="28" class="svg-fill-surface svg-stroke-ink" stroke-width="2.6" />
+        <rect x="242" y="52" width="56" height="7" rx="3.5" class="svg-fill-ink" opacity="0.3" />
+
+        <!-- Header Bar -->
+        <rect x="192" y="74" width="156" height="44" rx="12" fill="url(#brandGrad)" />
+        <circle cx="216" cy="96" r="11" class="svg-fill-surface" />
+        <rect x="236" y="88" width="84" height="7" rx="3.5" class="svg-fill-surface" />
+        <rect x="236" y="100" width="54" height="5" rx="2.5" class="svg-fill-surface" opacity="0.7" />
+
+        <!-- Chat Bubbles -->
+        <rect x="194" y="134" width="124" height="48" rx="12" class="svg-fill-tint svg-stroke-primary" stroke-width="1.6" />
+        <path d="M210 152 H296 M210 166 H274" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+
+        <rect x="220" y="196" width="126" height="46" rx="12" fill="rgb(var(--c-coral) / 0.16)" stroke="rgb(var(--c-coral))" stroke-width="1.6" />
+        <path d="M236 214 H326 M236 228 H302" class="svg-stroke-ink" stroke-width="2.4" stroke-linecap="round" />
+
+        <rect x="194" y="256" width="132" height="54" rx="12" class="svg-fill-canvas svg-stroke-ink" stroke-width="1.8" />
+        <circle cx="216" cy="283" r="10" class="svg-fill-primary" />
+        <path d="M212 283 L215 286 L221 280" stroke="rgb(var(--c-white))" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M234 277 H306 M234 291 H284" class="svg-stroke-ink" stroke-width="2.2" stroke-linecap="round" />
+
+        <!-- Floating Bell & Pulse Badges -->
+        <g class="anim-float">
+          <rect x="52" y="114" width="106" height="86" rx="18" class="svg-fill-surface svg-stroke-primary" stroke-width="2.2" />
+          <circle cx="105" cy="146" r="18" class="svg-fill-coral" />
+          <path d="M98 148 C98 140 112 140 112 148 L115 154 H95 Z" class="svg-fill-surface" />
+          <path d="M74 180 H136" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+
+        <g class="anim-float-rev">
+          <rect x="388" y="206" width="114" height="82" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+          <path d="M406 248 H426 L432 232 L440 264 L446 244 H484" class="svg-stroke-coral anim-pulse-svg" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+      </svg>

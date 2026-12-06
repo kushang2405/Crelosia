@@ -1,0 +1,73 @@
+<svg viewBox="0 0 540 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="illus-svg" role="img" aria-label="Automated lab OCR and clinical insight illustration">
+        <style>:root{--c-plum:76 29 149;--c-grape:59 7 100;--c-iris:124 58 237;--c-lilac:237 233 254;--c-ink:26 13 46;--c-canvas:250 249 253;--c-line:232 227 243;--c-surface:255 255 255;--c-muted:110 100 132;--c-coral:241 127 101;--color-primary:rgb(var(--c-plum));--color-accent:rgb(var(--c-iris));--color-tint:rgb(var(--c-lilac));--color-ink:rgb(var(--c-ink));--color-canvas:rgb(var(--c-canvas));--color-surface:rgb(var(--c-surface));--color-coral:rgb(var(--c-coral));}.svg-stroke-ink{stroke:var(--color-ink)}.svg-stroke-primary{stroke:var(--color-primary)}.svg-stroke-accent{stroke:var(--color-accent)}.svg-stroke-coral{stroke:var(--color-coral)}.svg-fill-ink{fill:var(--color-ink)}.svg-fill-primary{fill:var(--color-primary)}.svg-fill-accent{fill:var(--color-accent)}.svg-fill-tint{fill:var(--color-tint)}.svg-fill-surface{fill:var(--color-surface)}.svg-fill-canvas{fill:var(--color-canvas)}.svg-fill-coral{fill:var(--color-coral)}</style><defs>
+    <pattern id="dotGridPattern" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="rgb(var(--c-plum) / 0.22)" />
+    </pattern>
+    <pattern id="hatchPattern" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="rgb(var(--c-plum) / 0.16)" stroke-width="2" />
+    </pattern>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="var(--color-primary)" />
+      <stop offset="100%" stop-color="var(--color-accent)" />
+    </linearGradient>
+  </defs>
+        <!-- Backdrop Accent Shape -->
+        <rect x="24" y="24" width="492" height="352" rx="28" fill="rgb(var(--c-lilac) / 0.55)" />
+        <rect x="36" y="48" width="56" height="120" fill="url(#dotGridPattern)" />
+        <rect x="390" y="245" width="110" height="110" fill="url(#hatchPattern)" />
+
+        <!-- Animated Dashed Flow Curve -->
+        <path d="M84 300 C95 210 175 180 212 220 C235 245 190 250 185 215 C180 175 270 86 435 126" class="svg-stroke-ink anim-dash" stroke-width="2.4" stroke-linecap="round" fill="none" />
+
+        <!-- Floating Chart Card (Center) -->
+        <g class="anim-float-rev">
+          <rect x="172" y="74" width="158" height="104" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.4" />
+          <polygon points="251,98 282,150 220,150" class="svg-fill-tint svg-stroke-primary" stroke-width="2.4" stroke-linejoin="round" />
+        </g>
+
+        <!-- Floating Landscape / Report Image Card (Right) -->
+        <g class="anim-float">
+          <rect x="318" y="156" width="166" height="116" rx="18" class="svg-fill-surface svg-stroke-ink" stroke-width="2.4" />
+          <circle cx="442" cy="192" r="14" class="svg-fill-coral" />
+          <path d="M320 242 C356 212 384 236 420 214 C446 198 466 218 482 226" class="svg-stroke-primary" stroke-width="2.5" stroke-linecap="round" fill="none" />
+        </g>
+
+        <!-- Glowing Lightbulb Held by Specialist -->
+        <g class="anim-glow">
+          <circle cx="130" cy="96" r="52" class="svg-fill-surface svg-stroke-ink" stroke-width="2.6" />
+          <path d="M108 100 C114 82 126 112 132 96 C138 82 146 108 154 96" class="svg-stroke-coral" stroke-width="3" stroke-linecap="round" />
+          <rect x="114" y="146" width="32" height="22" rx="6" class="svg-fill-tint svg-stroke-ink" stroke-width="2.4" />
+          <line x1="114" y1="154" x2="146" y2="154" class="svg-stroke-ink" stroke-width="2" />
+          <line x1="114" y1="162" x2="146" y2="162" class="svg-stroke-ink" stroke-width="2" />
+          <!-- Rays -->
+          <line x1="130" y1="28" x2="130" y2="38" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+          <line x1="68" y1="54" x2="84" y2="66" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+          <line x1="192" y1="54" x2="176" y2="66" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+          <line x1="56" y1="128" x2="76" y2="116" class="svg-stroke-ink" stroke-width="2.5" stroke-linecap="round" />
+        </g>
+
+        <!-- Character: Lab Specialist -->
+        <path d="M126 190 C130 232 162 268 232 266 L262 214 L302 222 C338 232 362 276 346 332 H214 C216 306 218 292 218 292 C142 292 106 244 102 192 Z" class="svg-fill-ink" />
+        <!-- Hand holding bulb -->
+        <path d="M104 190 C96 178 90 172 94 166 C100 162 110 172 114 176 L138 176 C144 178 144 186 136 190 Z" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <!-- Hair & Head with glasses -->
+        <path d="M250 154 C248 134 282 130 302 146 C318 160 308 182 320 198 C332 212 324 236 298 232 C276 228 262 208 262 184 Z" class="svg-fill-tint svg-stroke-ink" stroke-width="2.2" />
+        <circle cx="272" cy="176" r="22" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <circle cx="260" cy="175" r="10" fill="rgb(var(--c-lilac) / 0.85)" class="svg-stroke-ink" stroke-width="2" />
+        <circle cx="279" cy="175" r="10" fill="rgb(var(--c-lilac) / 0.85)" class="svg-stroke-ink" stroke-width="2" />
+        <path d="M266 190 C270 194 276 194 280 189" class="svg-stroke-ink" stroke-width="2" stroke-linecap="round" />
+        <!-- Coral Collar -->
+        <path d="M258 214 C250 222 256 232 268 228 C274 234 286 232 288 222 C286 214 272 212 258 214 Z" class="svg-fill-coral svg-stroke-ink" stroke-width="2" />
+
+        <!-- Bottom Document Card -->
+        <rect x="64" y="302" width="218" height="62" rx="10" class="svg-fill-surface svg-stroke-ink" stroke-width="2.2" />
+        <line x1="88" y1="320" x2="236" y2="320" class="svg-stroke-primary" stroke-width="2.5" stroke-linecap="round" />
+        <line x1="88" y1="334" x2="218" y2="334" stroke="rgb(var(--c-muted) / 0.65)" stroke-width="2.2" stroke-linecap="round" />
+        <line x1="88" y1="348" x2="196" y2="348" stroke="rgb(var(--c-muted) / 0.65)" stroke-width="2.2" stroke-linecap="round" />
+
+        <!-- Geometric 3x3 Dots -->
+        <g class="svg-fill-ink">
+          <circle cx="432" cy="296" r="3" /><circle cx="452" cy="296" r="3" /><circle cx="472" cy="296" r="3" />
+          <circle cx="432" cy="316" r="3" /><circle cx="452" cy="316" r="3" /><circle cx="472" cy="316" r="3" />
+        </g>
+      </svg>
