@@ -4,9 +4,7 @@
    ========================================================================== */
 
 .demo-hero {
-  background:
-    radial-gradient(840px circle at 15% 20%, rgb(var(--c-lilac) / 0.9), transparent 55%),
-    var(--color-canvas);
+  background-color: var(--color-surface);
   border-bottom: 1px solid var(--color-line);
 }
 

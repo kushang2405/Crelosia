@@ -25,7 +25,7 @@
     }, 3600);
   }
 
-  /* ---------- Header, Scroll Progress & Mobile Offcanvas ---------- */
+  /* ---------- Header & Mobile Offcanvas ---------- */
   function initHeaderAndScroll() {
     const header = document.querySelector('.site-header');
     const toggleBtn = document.getElementById('mobile-menu-toggle');
@@ -33,19 +33,8 @@
     const drawer = document.getElementById('mobile-drawer');
     const backdrop = document.getElementById('offcanvas-backdrop');
 
-    let progressBar = document.querySelector('.scroll-progress-bar');
-    if (!progressBar) {
-      progressBar = document.createElement('div');
-      progressBar.className = 'scroll-progress-bar';
-      progressBar.setAttribute('aria-hidden', 'true');
-      document.body.prepend(progressBar);
-    }
-
     const onScroll = function () {
       if (header) header.classList.toggle('is-scrolled', window.scrollY > 14);
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
-      progressBar.style.width = pct.toFixed(1) + '%';
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
