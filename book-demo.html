@@ -229,8 +229,17 @@
             </form>
 
             <div id="demo-form-success" class="hidden mt-6 p-5 rounded-2xl bg-lilac text-plum text-sm border border-plum/20 space-y-2">
-              <div class="font-bold">Demo Query Submitted!</div>
-              <p class="text-xs text-ink/80">Your inquiry has been routed to <strong>kushang24.official@gmail.com</strong>. Need to send via your desktop email app as well? <a id="demo-mailto-fallback" href="mailto:kushang24.official@gmail.com" class="underline font-bold text-plum">Open Email Draft</a>.</p>
+              <div class="font-bold">Demo Query Sent!</div>
+              <p class="text-xs text-ink/80">Your inquiry has been delivered to <strong>kushang24.official@gmail.com</strong>. Need to send a copy via your email app too? <a id="demo-mailto-fallback" href="mailto:kushang24.official@gmail.com" class="underline font-bold text-plum">Open Email Draft</a>.</p>
+            </div>
+
+            <div id="demo-form-error" class="hidden mt-6 p-5 rounded-2xl bg-coral/12 text-ink text-sm border border-coral/30 space-y-3">
+              <div class="font-bold text-coral">Direct mail relay timed out or is temporarily unavailable.</div>
+              <p class="text-xs text-muted leading-relaxed">Your typed clinic details are saved above. Send immediately in 1 click using either option below:</p>
+              <div class="flex flex-wrap gap-2.5">
+                <a id="demo-error-whatsapp" href="https://wa.me/919023918382" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-emerald text-white text-xs font-semibold">Send via WhatsApp (+91 90239 18382)</a>
+                <a id="demo-error-mailto" href="mailto:kushang24.official@gmail.com" class="px-4 py-2 rounded-full bg-surface border border-line text-ink text-xs font-semibold">Open Email App</a>
+              </div>
             </div>
           </div>
         </div>

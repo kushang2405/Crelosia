@@ -7,6 +7,11 @@
  */
 (function () {
   const DEMO_RECEIVER_EMAIL = 'kushang24.official@gmail.com';
+  const DEMO_WHATSAPP_NUMBER = '919023918382';
+  // Web3Forms access key for fast (<2s) delivery to kushang24.official@gmail.com
+  const WEB3FORMS_ACCESS_KEY = '4a2ea231-ff57-4353-8462-266b59a9a5ea';
+  const CUSTOM_DEMO_API_URL = '';
+  const DEMO_TIMEOUT_MS = 8500;
   const reducedMotionQuery = window.matchMedia
     ? window.matchMedia('(prefers-reduced-motion: reduce)')
     : null;
@@ -657,17 +662,54 @@
     });
   }
 
-  /* ---------- Book Demo Email Submission ---------- */
+  /* ---------- Book Demo Email Submission (Strict <=8.5s Timeout + Reliable Fallback) ---------- */
+  async function postJsonWithTimeout(url, body, timeoutMs) {
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = controller
+      ? setTimeout(function () {
+          controller.abort();
+        }, timeoutMs)
+      : null;
+
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(body),
+        signal: controller ? controller.signal : undefined,
+      });
+      if (!res.ok) return false;
+      const data = await res.json().catch(function () {
+        return null;
+      });
+      if (data && (data.success === false || data.success === 'false')) return false;
+      return true;
+    } catch (_) {
+      return false;
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
   function initBookDemo() {
     const form = document.getElementById('crelosia-demo-form');
     const submitBtn = document.getElementById('demo-submit-btn');
     const successBox = document.getElementById('demo-form-success');
+    const errorBox = document.getElementById('demo-form-error');
     const mailtoFallback = document.getElementById('demo-mailto-fallback');
+    const errorMailto = document.getElementById('demo-error-mailto');
+    const errorWhatsapp = document.getElementById('demo-error-whatsapp');
 
     if (!form) return;
 
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
+      if (form.dataset.submitting === '1') return;
+      form.dataset.submitting = '1';
+
       const formData = new FormData(form);
       const payload = {
         fullName: String(formData.get('fullName') || ''),
@@ -701,9 +743,18 @@
         '&body=' +
         encodeURIComponent(mailBody);
 
-      if (mailtoFallback) {
-        mailtoFallback.setAttribute('href', mailtoHref);
-      }
+      const whatsappHref =
+        'https://wa.me/' +
+        DEMO_WHATSAPP_NUMBER +
+        '?text=' +
+        encodeURIComponent(payload._subject + '\n\n' + mailBody);
+
+      if (mailtoFallback) mailtoFallback.setAttribute('href', mailtoHref);
+      if (errorMailto) errorMailto.setAttribute('href', mailtoHref);
+      if (errorWhatsapp) errorWhatsapp.setAttribute('href', whatsappHref);
+
+      if (successBox) successBox.classList.add('hidden');
+      if (errorBox) errorBox.classList.add('hidden');
 
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -712,42 +763,49 @@
 
       let sentViaApi = false;
       if (window.location.protocol.startsWith('http')) {
-        try {
-          const res = await fetch('https://formsubmit.co/ajax/' + DEMO_RECEIVER_EMAIL, {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              Accept: 'application/json',
+        if (CUSTOM_DEMO_API_URL) {
+          sentViaApi = await postJsonWithTimeout(CUSTOM_DEMO_API_URL, payload, DEMO_TIMEOUT_MS);
+        } else if (WEB3FORMS_ACCESS_KEY) {
+          sentViaApi = await postJsonWithTimeout(
+            'https://api.web3forms.com/submit',
+            {
+              access_key: WEB3FORMS_ACCESS_KEY,
+              subject: payload._subject,
+              from_name: 'Crelosia Book Demo',
+              name: payload.fullName,
+              email: payload.email,
+              replyto: payload.email,
+              clinic_name: payload.clinicName,
+              phone: payload.phone,
+              clinic_type: payload.clinicType,
+              branches: payload.branches,
+              notes: payload.notes || 'N/A',
             },
-            body: JSON.stringify(payload),
-          });
-          if (res.ok) {
-            sentViaApi = true;
-          }
-        } catch (err) {
-          sentViaApi = false;
+            DEMO_TIMEOUT_MS
+          );
+        } else {
+          sentViaApi = await postJsonWithTimeout(
+            'https://formsubmit.co/ajax/' + DEMO_RECEIVER_EMAIL,
+            payload,
+            DEMO_TIMEOUT_MS
+          );
         }
       }
 
-      if (!sentViaApi) {
-        window.location.href = mailtoHref;
+      if (sentViaApi) {
+        if (successBox) successBox.classList.remove('hidden');
+        showToast('Demo request sent to ' + DEMO_RECEIVER_EMAIL + '!');
+        form.reset();
+      } else {
+        if (errorBox) errorBox.classList.remove('hidden');
+        showToast('Email relay timed out — send instantly via Email App or WhatsApp.');
       }
-
-      if (successBox) {
-        successBox.classList.remove('hidden');
-      }
-
-      showToast(
-        sentViaApi
-          ? 'Demo request sent to ' + DEMO_RECEIVER_EMAIL + '!'
-          : 'Opening email client to send your query to ' + DEMO_RECEIVER_EMAIL
-      );
 
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Send Demo Query';
       }
-      form.reset();
+      delete form.dataset.submitting;
     });
   }
 
