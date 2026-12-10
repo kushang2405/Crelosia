@@ -138,81 +138,100 @@
         <div class="lg:col-span-5 sticky-panel space-y-6" data-reveal="left">
           <div class="surface-card p-7 space-y-4">
             <span class="section-eyebrow">Live Walkthrough</span>
-            <h2 class="text-2xl font-extrabold text-ink">What we cover in your 20-minute demo.</h2>
-            <ul class="space-y-2.5 text-sm text-ink/85 font-medium">
-              <li>&#10003; Live Pet &amp; Owner SOAP EMR, Weight Trend Chart &amp; Day/Week/Month Scheduler</li>
-              <li>&#10003; Uploading a sample lab sheet to the AI Lab OCR Engine</li>
-              <li>&#10003; Allergy-safe e-Prescriptions, Split-Payment GST Invoices &amp; Full Medical History PDF</li>
-              <li>&#10003; Online Patient Portal (/portal), shareable /yourclinic/signup &amp; Multi-Tenant Super Admin</li>
-            </ul>
-            <p class="text-xs text-muted pt-2 border-t border-line leading-relaxed">
+            <h2 class="text-2xl font-bold tracking-[-0.025em] text-ink">What we cover in your 20-minute demo.</h2>
+            <div class="ios-list-card">
+              <div class="ios-list-row">
+                <span class="ios-icon-box bg-plum/12 text-plum">01</span>
+                <span class="text-xs font-semibold text-ink/90 flex-1">Live Pet &amp; Owner SOAP EMR, Weight Trend Chart &amp; Day/Week/Month Scheduler</span>
+              </div>
+              <div class="ios-list-row">
+                <span class="ios-icon-box bg-coral/15 text-coral">02</span>
+                <span class="text-xs font-semibold text-ink/90 flex-1">Uploading a sample lab sheet to the AI Lab OCR Engine</span>
+              </div>
+              <div class="ios-list-row">
+                <span class="ios-icon-box bg-iris/15 text-iris">03</span>
+                <span class="text-xs font-semibold text-ink/90 flex-1">Allergy-safe e-Prescriptions, Split-Payment GST Invoices &amp; Full Medical History PDF</span>
+              </div>
+              <div class="ios-list-row">
+                <span class="ios-icon-box bg-emerald/15 text-emerald">04</span>
+                <span class="text-xs font-semibold text-ink/90 flex-1">Online Patient Portal (/portal), shareable /yourclinic/signup &amp; Multi-Tenant Super Admin</span>
+              </div>
+            </div>
+            <p class="text-xs text-muted pt-1 leading-relaxed">
               Submit your inquiry and we will personally coordinate and confirm the best walkthrough timing via email or WhatsApp.
             </p>
           </div>
 
-          <div class="surface-card p-7 space-y-3">
-            <div class="text-xs font-extrabold uppercase tracking-wider text-coral">Direct Contact</div>
-            <div class="text-lg font-extrabold text-ink">+91 90239 18382</div>
-            <div class="text-sm font-bold text-plum break-all">kushang24.official@gmail.com</div>
+          <div class="apple-bento-dark p-7 space-y-2.5">
+            <div class="text-xs font-semibold uppercase tracking-wider text-coral">Direct Contact</div>
+            <div class="text-xl font-bold text-white">+91 90239 18382</div>
+            <div class="text-sm font-semibold text-white/85 break-all">kushang24.official@gmail.com</div>
           </div>
         </div>
 
-        <!-- Form sending directly to kushang24.official@gmail.com -->
-        <div class="lg:col-span-7 surface-card p-7 sm:p-10" data-reveal="right">
-          <div class="mb-7 space-y-2">
-            <span class="section-eyebrow">Book Demo Inquiry</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Send your clinic details.</h2>
-            <p class="text-sm text-muted">Queries are delivered directly to <span class="font-bold text-plum">kushang24.official@gmail.com</span>.</p>
+        <!-- macOS App Window Form sending directly to kushang24.official@gmail.com -->
+        <div class="lg:col-span-7 mac-app-shell" data-reveal="right">
+          <div class="mac-titlebar">
+            <div class="ui-window-dots"><span></span><span></span><span></span></div>
+            <span class="text-xs font-semibold text-ink">Crelosia &bull; Schedule Demo</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald/15 text-emerald text-[10px] font-bold">Direct Routing</span>
           </div>
+          <div class="p-7 sm:p-10 bg-surface">
+            <div class="mb-7 space-y-2">
+              <span class="section-eyebrow">Book Demo Inquiry</span>
+              <h2 class="text-2xl sm:text-3xl font-bold tracking-[-0.025em] text-ink">Send your clinic details.</h2>
+              <p class="text-sm text-muted">Queries are delivered directly to <span class="font-semibold text-plum">kushang24.official@gmail.com</span>.</p>
+            </div>
 
-          <form id="crelosia-demo-form" class="space-y-5">
-            <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="fullName">Full Name *</label>
-                <input id="fullName" name="fullName" type="text" required placeholder="Dr. Aarav Mehta" class="contact-input" />
+            <form id="crelosia-demo-form" class="space-y-5">
+              <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="fullName">Full Name *</label>
+                  <input id="fullName" name="fullName" type="text" required placeholder="Dr. Aarav Mehta" class="contact-input" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="clinicName">Clinic / Hospital Name *</label>
+                  <input id="clinicName" name="clinicName" type="text" required placeholder="Your Clinic or Hospital Name" class="contact-input" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="email">Work Email *</label>
+                  <input id="email" name="email" type="email" required placeholder="doctor@clinic.com" class="contact-input" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="phone">Phone / WhatsApp *</label>
+                  <input id="phone" name="phone" type="tel" required placeholder="+91 90239 18382" class="contact-input" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="clinicType">Clinic Type</label>
+                  <select id="clinicType" name="clinicType" class="contact-input">
+                    <option value="Veterinary Hospital / Clinic">Veterinary Hospital / Clinic</option>
+                    <option value="Pet Boarding &amp; Grooming Center">Pet Boarding &amp; Grooming Center</option>
+                    <option value="Human OPD / Specialty Clinic">Human OPD / Specialty Clinic</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="branches">Number of Branches</label>
+                  <select id="branches" name="branches" class="contact-input">
+                    <option value="1 Branch">1 Branch</option>
+                    <option value="2 - 3 Branches">2 - 3 Branches</option>
+                    <option value="4+ Branches">4+ Branches</option>
+                  </select>
+                </div>
               </div>
               <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="clinicName">Clinic / Hospital Name *</label>
-                <input id="clinicName" name="clinicName" type="text" required placeholder="Your Clinic or Hospital Name" class="contact-input" />
+                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-2" for="notes">Modules &amp; Questions</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your team size, EMR, Lab OCR, Pharmacy, Boarding, or custom requirements..." class="contact-input"></textarea>
               </div>
-              <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="email">Work Email *</label>
-                <input id="email" name="email" type="email" required placeholder="doctor@clinic.com" class="contact-input" />
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <button id="demo-submit-btn" type="submit" class="btn-primary">Send Demo Query</button>
+                <span class="text-xs text-muted font-medium">Average reply: under 2 business hours</span>
               </div>
-              <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="phone">Phone / WhatsApp *</label>
-                <input id="phone" name="phone" type="tel" required placeholder="+91 90239 18382" class="contact-input" />
-              </div>
-              <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="clinicType">Clinic Type</label>
-                <select id="clinicType" name="clinicType" class="contact-input">
-                  <option value="Veterinary Hospital / Clinic">Veterinary Hospital / Clinic</option>
-                  <option value="Pet Boarding &amp; Grooming Center">Pet Boarding &amp; Grooming Center</option>
-                  <option value="Human OPD / Specialty Clinic">Human OPD / Specialty Clinic</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="branches">Number of Branches</label>
-                <select id="branches" name="branches" class="contact-input">
-                  <option value="1 Branch">1 Branch</option>
-                  <option value="2 - 3 Branches">2 - 3 Branches</option>
-                  <option value="4+ Branches">4+ Branches</option>
-                </select>
-              </div>
-            </div>
-            <div>
-              <label class="block text-xs font-extrabold uppercase tracking-wider text-muted mb-2" for="notes">Modules &amp; Questions</label>
-              <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your team size, EMR, Lab OCR, Pharmacy, Boarding, or custom requirements..." class="contact-input"></textarea>
-            </div>
-            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
-              <button id="demo-submit-btn" type="submit" class="btn-primary">Send Demo Query</button>
-              <span class="text-xs text-muted font-medium">Average reply: under 2 business hours</span>
-            </div>
-          </form>
+            </form>
 
-          <div id="demo-form-success" class="hidden mt-6 p-5 rounded-2xl bg-lilac text-plum text-sm border border-plum/20 space-y-2">
-            <div class="font-extrabold">Demo Query Submitted!</div>
-            <p class="text-xs text-ink/80">Your inquiry has been routed to <strong>kushang24.official@gmail.com</strong>. Need to send via your desktop email app as well? <a id="demo-mailto-fallback" href="mailto:kushang24.official@gmail.com" class="underline font-bold text-plum">Open Email Draft</a>.</p>
+            <div id="demo-form-success" class="hidden mt-6 p-5 rounded-2xl bg-lilac text-plum text-sm border border-plum/20 space-y-2">
+              <div class="font-bold">Demo Query Submitted!</div>
+              <p class="text-xs text-ink/80">Your inquiry has been routed to <strong>kushang24.official@gmail.com</strong>. Need to send via your desktop email app as well? <a id="demo-mailto-fallback" href="mailto:kushang24.official@gmail.com" class="underline font-bold text-plum">Open Email Draft</a>.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -402,8 +421,8 @@
             <p class="text-white/85 text-sm sm:text-base">Browse our single-page feature directory or practice blueprints anytime.</p>
           </div>
           <div class="flex flex-wrap gap-3">
-            <a href="/features" class="px-6 py-3.5 rounded-xl bg-white text-plum font-extrabold text-sm">Browse All Features</a>
-            <a href="/solutions" class="px-6 py-3.5 rounded-xl bg-white/15 text-white border border-white/25 font-bold text-sm">Explore Solutions</a>
+            <a href="/features" class="px-6 py-3.5 rounded-full bg-white text-ink font-semibold text-sm shadow-soft hover:bg-canvas active:scale-[0.97] transition">Browse All Features</a>
+            <a href="/solutions" class="px-6 py-3.5 rounded-full bg-white/12 backdrop-blur-md text-white border border-white/25 font-semibold text-sm hover:bg-white/20 active:scale-[0.97] transition">Explore Solutions</a>
           </div>
         </div>
       </div>

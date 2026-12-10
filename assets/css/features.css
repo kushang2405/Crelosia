@@ -1,72 +1,84 @@
 /* ==========================================================================
-   Crelosia — Single-Page Features Architecture (features.css)
-   10 distinct, non-repetitive section styles using :root dynamic tokens.
+   Crelosia — Features Page Apple Design Styles (features.css)
+   All colors resolve through :root dynamic CSS variables.
    ========================================================================== */
 
 .features-hero {
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-line);
+  background:
+    radial-gradient(circle at 50% 0%, rgb(var(--c-lilac) / 0.45), transparent 60%),
+    var(--color-surface);
+  border-bottom: 1px solid rgb(var(--c-ink) / 0.08);
 }
 
 .module-jump-pill {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.48rem 0.95rem;
+  padding: 0.48rem 0.98rem;
   border-radius: var(--radius-pill);
   background-color: var(--color-surface);
-  border: 1px solid var(--color-line);
+  border: 1px solid rgb(var(--c-ink) / 0.09);
+  box-shadow: 0 1px 2px rgb(var(--c-ink) / 0.04);
   color: var(--color-ink);
-  font-size: 0.84rem;
-  font-weight: 600;
+  font-size: 0.83rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   text-decoration: none;
-  transition: transform 180ms var(--ease-soft), border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+  touch-action: manipulation;
+  transition: transform 110ms var(--ease-press), border-color 180ms ease, color 180ms ease, background-color 180ms ease;
 }
 
 .module-jump-pill:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-primary);
-  background-color: rgb(var(--c-lilac) / 0.6);
-  color: var(--color-primary);
+  transform: translateY(-1px);
+  border-color: rgb(var(--c-ink) / 0.2);
+  background-color: var(--color-canvas);
+}
+
+.module-jump-pill:active,
+.module-jump-pill.is-pressed {
+  transform: scale(0.96);
 }
 
 .feature-prefix-chip {
   display: inline-flex;
   align-items: center;
-  padding: 0.25rem 0.65rem;
-  border-radius: 0.55rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.78rem;
-  font-weight: 700;
-  background-color: rgb(var(--c-lilac) / 0.85);
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  background-color: rgb(var(--c-lilac) / 0.75);
   color: var(--color-primary);
-  border: 1px solid rgb(var(--c-plum) / 0.18);
+  border: 1px solid rgb(var(--c-plum) / 0.12);
 }
 
 /* Bento Featured Span */
 .bento-hero-card {
-  background: linear-gradient(155deg, var(--color-surface) 0%, rgb(var(--c-lilac) / 0.45) 100%);
-  border: 1px solid rgb(var(--c-plum) / 0.22);
+  background: linear-gradient(160deg, var(--color-surface) 0%, rgb(var(--c-canvas) / 0.75) 100%);
+  border: 1px solid rgb(var(--c-ink) / 0.08);
   border-radius: 1.75rem;
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgb(var(--c-white) / 0.95);
 }
 
 /* Unified Segmented Tab Deck */
 .feature-tab-deck {
-  background-color: var(--color-canvas);
-  border: 1px solid var(--color-line);
+  background-color: var(--color-surface);
+  border: 1px solid rgb(var(--c-ink) / 0.08);
   border-radius: 1.75rem;
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgb(var(--c-white) / 0.95);
   overflow: hidden;
 }
 
 .feature-tab-bar {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.65rem;
-  background-color: rgb(var(--c-lilac) / 0.45);
-  border-bottom: 1px solid var(--color-line);
+  gap: 0.28rem;
+  margin: 1rem 1.25rem 0;
+  padding: 0.3rem;
+  border-radius: var(--radius-pill);
+  background-color: rgb(var(--c-ink) / 0.055);
+  border: 1px solid rgb(var(--c-ink) / 0.05);
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -76,32 +88,43 @@
 }
 
 .feature-pill-tab {
+  position: relative;
+  z-index: 1;
   flex: 1 0 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
   white-space: nowrap;
-  padding: 0.85rem 1.35rem;
-  border-radius: 1rem;
-  font-size: 0.92rem;
-  font-weight: 700;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   background-color: transparent;
   color: var(--color-muted);
-  border: 1px solid transparent;
+  border: 0;
   cursor: pointer;
-  transition: all 220ms var(--ease-soft);
+  touch-action: manipulation;
+  transition: color 180ms ease, transform 90ms var(--ease-press);
 }
 
 .feature-pill-tab:hover {
-  color: var(--color-primary);
-  background-color: rgb(var(--c-surface) / 0.65);
+  color: var(--color-ink);
+}
+
+.feature-pill-tab:active,
+.feature-pill-tab.is-pressed {
+  transform: scale(0.96);
 }
 
 .feature-pill-tab.is-active {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
-  color: rgb(var(--c-white));
-  box-shadow: var(--shadow-lift-sm);
+  color: var(--color-ink);
+}
+
+.feature-tab-bar:not(.has-spring-pill) .feature-pill-tab.is-active {
+  background-color: var(--color-surface);
+  box-shadow: 0 2px 8px rgb(var(--c-ink) / 0.08);
 }
 
 .feature-tab-pane {
@@ -119,9 +142,9 @@
 
 /* Scroll Progress Track Bar */
 .metric-bar-track {
-  height: 10px;
+  height: 8px;
   border-radius: 999px;
-  background-color: rgb(var(--c-lilac) / 0.9);
+  background-color: rgb(var(--c-ink) / 0.07);
   overflow: hidden;
 }
 
@@ -131,7 +154,7 @@
   background: linear-gradient(90deg, var(--color-primary), var(--color-coral));
 }
 
-/* Comparison / Spec Table */
+/* Clean Hairline Spec Table */
 .module-spec-table {
   width: 100%;
   border-collapse: collapse;
@@ -140,17 +163,24 @@
 .module-spec-table th,
 .module-spec-table td {
   padding: 1rem 1.25rem;
-  border-bottom: 1px solid var(--color-line);
+  border-bottom: 1px solid rgb(var(--c-ink) / 0.07);
   text-align: left;
-  font-size: 0.92rem;
+  font-size: 0.91rem;
 }
 
 .module-spec-table thead th {
-  background-color: rgb(var(--c-lilac) / 0.55);
+  background-color: rgb(var(--c-canvas) / 0.85);
   color: var(--color-ink);
-  font-weight: 800;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.module-spec-table tbody tr {
+  transition: background-color 160ms ease;
 }
 
 .module-spec-table tbody tr:hover {
-  background-color: rgb(var(--c-lilac) / 0.2);
+  background-color: rgb(var(--c-canvas) / 0.65);
 }

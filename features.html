@@ -143,22 +143,44 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <article class="lg:col-span-7 bento-hero-card p-8 flex flex-col justify-between" data-reveal>
+          <article class="lg:col-span-7 bento-hero-card p-8 flex flex-col justify-between gap-6" data-reveal>
             <div class="space-y-4">
               <div class="flex items-center justify-between">
                 <span class="feature-prefix-chip">Patient 360 &amp; Full PDF</span>
-                <span class="text-xs font-extrabold text-coral">Veterinary &amp; Human OPD Modes</span>
+                <span class="text-xs font-bold text-coral">Veterinary &amp; Human OPD Modes</span>
               </div>
-              <h3 class="text-2xl font-extrabold text-ink">Unified Veterinary &amp; Human Electronic Medical Records</h3>
+              <h3 class="text-2xl font-bold tracking-[-0.025em] text-ink">Unified Veterinary &amp; Human Electronic Medical Records</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Search any pet or patient by name, UHID, phone number, or microchip ID in seconds. View structured SOAP clinical notes, OPD vitals, visual Weight &amp; Vitals Trend Charts, inline allergy editing, consultation follow-ups, and export a 1-click Full Pet Medical History PDF styled with your clinic theme and logo.
               </p>
               <div class="cards-grid-2 grid grid-cols-2 gap-3 pt-1">
-                <div class="p-3.5 rounded-xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Full Pet Medical History PDF</div>
-                <div class="p-3.5 rounded-xl bg-surface border border-line text-xs font-bold text-ink">&#10003; UHID &amp; ABHA ID Record Storage</div>
+                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Full Pet Medical History PDF</div>
+                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; UHID &amp; ABHA ID Record Storage</div>
               </div>
             </div>
-            <div class="mt-6 illus-frame"><div data-illus="emr-records"></div></div>
+            <!-- macOS EMR Mini Workspace Card -->
+            <div class="mac-app-shell">
+              <div class="mac-titlebar py-2.5">
+                <div class="ui-window-dots"><span></span><span></span><span></span></div>
+                <span class="text-[11px] font-semibold text-ink">Patient 360 &bull; Weight &amp; Vitals</span>
+                <button type="button" class="px-2.5 py-0.5 rounded-full bg-plum text-white text-[10px] font-semibold" data-app-toast="Exported Full Pet Medical History PDF">Export Full PDF</button>
+              </div>
+              <div class="p-4 bg-surface space-y-3">
+                <div class="flex items-center justify-between p-2.5 rounded-xl bg-coral/12 border border-coral/25 text-xs">
+                  <span class="font-bold text-ink"><span class="text-coral">Allergy Alert:</span> Amoxicillin Sensitivity</span>
+                  <span class="text-[10px] font-bold text-coral">Inline Editable</span>
+                </div>
+                <div class="p-3 rounded-xl bg-canvas border border-line">
+                  <div class="flex justify-between text-[11px] mb-1"><span class="font-bold text-ink">Weight Trend Chart</span><span class="text-emerald font-semibold">28.4 kg (+0.4 kg)</span></div>
+                  <svg viewBox="0 0 280 42" class="w-full h-9 overflow-visible" aria-hidden="true">
+                    <path d="M 8 32 C 62 30, 108 22, 160 19 C 206 16, 238 11, 272 8" fill="none" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" />
+                    <circle cx="8" cy="32" r="3" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2" />
+                    <circle cx="160" cy="19" r="3" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="2" />
+                    <circle cx="272" cy="8" r="3.5" fill="var(--color-coral)" />
+                  </svg>
+                </div>
+              </div>
+            </div>
           </article>
 
           <div class="lg:col-span-5 flex flex-col gap-6">
@@ -296,7 +318,33 @@
           </div>
         </div>
         <div class="lg:col-span-5" data-reveal="right">
-          <div class="illus-frame shadow-card"><div data-illus="lab-ocr"></div></div>
+          <div class="mac-app-shell">
+            <div class="mac-titlebar">
+              <div class="ui-window-dots"><span></span><span></span><span></span></div>
+              <span class="text-xs font-semibold text-ink">AI Lab OCR Extraction</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald/15 text-emerald text-[10px] font-bold">Auto Flagged</span>
+            </div>
+            <div class="p-4 bg-surface text-ink space-y-2.5 text-xs">
+              <div class="ios-list-card">
+                <div class="ios-list-row py-2">
+                  <span class="font-semibold">Hemoglobin</span>
+                  <span class="font-bold text-ink">13.8 g/dL <span class="text-emerald font-semibold ml-1">Normal</span></span>
+                </div>
+                <div class="ios-list-row py-2">
+                  <span class="font-semibold">WBC Count</span>
+                  <span class="font-bold text-coral">19.4 K/uL <span class="ml-1">High</span></span>
+                </div>
+                <div class="ios-list-row py-2">
+                  <span class="font-semibold">Platelets</span>
+                  <span class="font-bold text-ink">245 K/uL <span class="text-emerald font-semibold ml-1">Normal</span></span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-1">
+                <span class="text-[11px] text-muted">Synced to Patient 360 &amp; Portal</span>
+                <button type="button" class="px-3 py-1 rounded-full bg-ink text-white text-[11px] font-semibold" data-app-toast="Sent Branded Lab OCR PDF via WhatsApp">Send Lab PDF</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -452,7 +500,30 @@
     <section id="whatsapp" class="section-pad bg-surface border-y border-line">
       <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-5" data-reveal="left">
-          <div class="illus-frame"><div data-illus="whatsapp-reminders"></div></div>
+          <div class="iphone-bezel">
+            <div class="iphone-screen text-ink">
+              <div class="iphone-statusbar">
+                <span>9:41</span>
+                <span class="dynamic-island"></span>
+                <span>5G</span>
+              </div>
+              <div class="p-3.5 space-y-2 bg-canvas">
+                <div class="text-[11px] font-bold text-ink px-1">WhatsApp Cloud Notifications</div>
+                <div class="wa-notif-card p-2.5">
+                  <div class="text-[11px] font-bold text-ink">Appointment in 24 Hours</div>
+                  <div class="text-[10px] text-muted">Tomorrow 11:00 AM &bull; OPD Slot</div>
+                </div>
+                <div class="wa-notif-card p-2.5">
+                  <div class="text-[11px] font-bold text-ink">Grooming Ready for Pickup</div>
+                  <div class="text-[10px] text-coral font-semibold">Triggered from Grooming Day Table</div>
+                </div>
+                <div class="wa-notif-card p-2.5">
+                  <div class="text-[11px] font-bold text-ink">Diagnostic OCR &amp; Certificate PDF</div>
+                  <div class="text-[10px] text-plum font-semibold">2 PDFs delivered automatically</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
         <div class="lg:col-span-7 space-y-6" data-reveal="right">
           <span class="section-eyebrow">Meta WhatsApp Cloud API</span>
@@ -511,7 +582,33 @@
             </div>
           </div>
           <div class="lg:col-span-6" data-reveal="right">
-            <div class="illus-frame shadow-card"><div data-illus="analytics-growth"></div></div>
+            <div class="mac-app-shell">
+              <div class="mac-titlebar">
+                <div class="ui-window-dots"><span></span><span></span><span></span></div>
+                <span class="text-xs font-semibold text-ink">Super Admin Control Console</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-lilac text-plum text-[10px] font-bold">Multi-Tenant</span>
+              </div>
+              <div class="p-5 bg-surface space-y-4">
+                <div class="ios-list-card">
+                  <div class="ios-list-row">
+                    <div><div class="text-xs font-bold text-ink">Custom Clinic Theme &amp; Logo</div><div class="text-[11px] text-muted">Applies across portal, invoices &amp; Full History PDFs</div></div>
+                    <span class="ios-switch" data-interactive data-state="on" data-label="Custom Clinic Branding"></span>
+                  </div>
+                  <div class="ios-list-row">
+                    <div><div class="text-xs font-bold text-ink">Per-Clinic Meta WhatsApp Cloud Keys</div><div class="text-[11px] text-muted">Isolated credentials &amp; sender ID per hospital</div></div>
+                    <span class="ios-switch" data-interactive data-state="on" data-label="Meta WhatsApp Keys"></span>
+                  </div>
+                  <div class="ios-list-row">
+                    <div><div class="text-xs font-bold text-ink">Online Booking Slot Times &amp; Signup Link</div><div class="text-[11px] text-muted">/yourclinic/signup + /portal conflict guard</div></div>
+                    <span class="ios-switch" data-interactive data-state="on" data-label="Online Booking Slots"></span>
+                  </div>
+                  <div class="ios-list-row">
+                    <div><div class="text-xs font-bold text-ink">Branch Limits &amp; Module Permissions</div><div class="text-[11px] text-muted">Granular page access per clinic workspace</div></div>
+                    <span class="ios-switch" data-interactive data-state="on" data-label="Module Permissions"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -526,8 +623,8 @@
             <p class="text-white/85 text-sm sm:text-base">Book a personalized demo and we will walk through your exact clinic workflow.</p>
           </div>
           <div class="flex flex-wrap gap-3">
-            <a href="/book-demo" class="px-6 py-3.5 rounded-xl bg-white text-plum font-extrabold text-sm hover:scale-[1.02] transition">Book Live Demo &rarr;</a>
-            <a href="/solutions" class="px-6 py-3.5 rounded-xl bg-white/15 text-white border border-white/25 font-bold text-sm hover:bg-white/25 transition">Explore Solutions</a>
+            <a href="/book-demo" class="px-6 py-3.5 rounded-full bg-white text-ink font-semibold text-sm shadow-soft hover:bg-canvas active:scale-[0.97] transition">Book Live Demo &rarr;</a>
+            <a href="/solutions" class="px-6 py-3.5 rounded-full bg-white/12 backdrop-blur-md text-white border border-white/25 font-semibold text-sm hover:bg-white/20 active:scale-[0.97] transition">Explore Solutions</a>
           </div>
         </div>
       </div>

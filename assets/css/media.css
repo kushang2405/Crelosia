@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Crelosia — Clinic Platform (media.css)
-   Centralized responsive rules across all pages & breakpoints.
+   Crelosia — Responsive & Accessibility Rules (media.css)
+   Includes Apple reduced-motion, reduced-transparency, and high-contrast modes.
    ========================================================================== */
 
 /* Large Tablets & Small Desktops (<= 1120px) */
@@ -16,14 +16,14 @@
   .footer-col-contact {
     grid-column: 1 / -1;
     padding-top: 1.25rem;
-    border-top: 1px solid var(--color-line);
+    border-top: 1px solid rgb(var(--c-ink) / 0.08);
   }
 }
 
 /* Tablets & Mobile Navigation Switch (<= 960px) */
 @media (max-width: 960px) {
   :root {
-    --header-height: 70px;
+    --header-height: 64px;
   }
 
   .nav-links,
@@ -36,7 +36,7 @@
   }
 
   .section-pad {
-    padding-block: 3.75rem;
+    padding-block: 4rem;
   }
 
   .sticky-panel {
@@ -78,7 +78,7 @@
   }
 
   .section-pad {
-    padding-block: 3rem;
+    padding-block: 3.1rem;
   }
 
   .bento-grid-3,
@@ -86,6 +86,15 @@
   .cards-grid-2,
   .team-grid-4 {
     grid-template-columns: 1fr !important;
+  }
+
+  .home-stat-card {
+    border-right: 0;
+    border-bottom: 1px solid rgb(var(--c-ink) / 0.07);
+  }
+
+  .home-stat-card:last-child {
+    border-bottom: 0;
   }
 
   .hero-cta-row {
@@ -96,13 +105,15 @@
   .hero-cta-row > a,
   .hero-cta-row > button {
     width: 100%;
+    display: inline-flex;
+    justify-content: center;
+    text-align: center;
   }
 
   .tab-bar-scroll {
     overflow-x: auto;
     flex-wrap: nowrap !important;
     justify-content: flex-start !important;
-    padding-bottom: 0.35rem;
     scrollbar-width: none;
   }
 
@@ -113,6 +124,10 @@
   .tab-bar-scroll > button {
     white-space: nowrap;
     flex-shrink: 0;
+  }
+
+  .feature-tab-bar {
+    margin: 0.75rem 0.75rem 0;
   }
 
   .home-tab-panel,
@@ -139,13 +154,18 @@
     left: 1rem;
     right: 1rem;
     bottom: 1rem;
+    transform: translate3d(0, 24px, 0) scale(0.96);
+  }
+
+  .crelosia-toast.is-shown {
+    transform: translate3d(0, 0, 0) scale(1);
   }
 }
 
 /* Very Small Phones (<= 420px) */
 @media (max-width: 420px) {
   .brand-title {
-    font-size: 1.2rem;
+    font-size: 1.18rem;
   }
 
   .brand-sub {
@@ -153,7 +173,7 @@
   }
 
   .section-title {
-    font-size: 1.6rem;
+    font-size: 1.65rem;
   }
 
   .illus-frame {
@@ -162,7 +182,10 @@
   }
 }
 
-/* Reduced Motion Accessibility */
+/* ==========================================================================
+   Apple Accessibility Signals: Motion, Transparency, Contrast
+   ========================================================================== */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -173,7 +196,7 @@
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    transition-duration: 180ms !important;
   }
 
   [data-reveal] {
@@ -183,6 +206,46 @@
 
   [data-scroll-bar] {
     width: var(--bar-target, 80%) !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .site-header,
+  .site-header.is-scrolled,
+  .mobile-drawer,
+  .ui-window-bar,
+  .workflow-tab-header,
+  .crelosia-toast {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .site-header,
+  .site-header.is-scrolled,
+  .mobile-drawer,
+  .ui-window-bar,
+  .workflow-tab-header {
+    background-color: var(--color-surface) !important;
+  }
+
+  .crelosia-toast {
+    background-color: var(--color-ink) !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .surface-card,
+  .ui-window,
+  .bento-hero-card,
+  .workflow-tab-shell,
+  .feature-tab-deck,
+  .accordion-item,
+  .about-value-card,
+  .about-team-card,
+  .contact-input,
+  .btn-secondary,
+  .module-jump-pill {
+    border-color: rgb(var(--c-ink) / 0.35) !important;
   }
 }
 

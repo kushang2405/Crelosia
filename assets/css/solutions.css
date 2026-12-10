@@ -1,44 +1,77 @@
 /* ==========================================================================
-   Crelosia — Solutions Page Styles (solutions.css)
+   Crelosia — Solutions Page Apple Design Styles (solutions.css)
    All colors resolve through :root dynamic CSS variables.
    ========================================================================== */
 
 .solutions-hero {
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-line);
+  background:
+    radial-gradient(circle at 50% 0%, rgb(var(--c-lilac) / 0.42), transparent 60%),
+    var(--color-surface);
+  border-bottom: 1px solid rgb(var(--c-ink) / 0.08);
 }
 
 .solution-band-tint {
-  background: linear-gradient(180deg, rgb(var(--c-lilac) / 0.35), rgb(var(--c-canvas) / 0.95));
-  border-block: 1px solid var(--color-line);
+  background: linear-gradient(180deg, rgb(var(--c-surface)), rgb(var(--c-canvas)));
+  border-block: 1px solid rgb(var(--c-ink) / 0.08);
+}
+
+.role-filter-group {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-pill);
+  background-color: rgb(var(--c-ink) / 0.055);
+  border: 1px solid rgb(var(--c-ink) / 0.05);
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+}
+
+.role-filter-group::-webkit-scrollbar {
+  display: none;
 }
 
 .role-filter-btn {
-  padding: 0.58rem 1.05rem;
+  position: relative;
+  z-index: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 0.5rem 1.05rem;
   border-radius: var(--radius-pill);
   font-size: 0.85rem;
-  font-weight: 700;
-  background-color: var(--color-surface);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  background-color: transparent;
   color: var(--color-muted);
-  border: 1px solid var(--color-line);
+  border: 0;
   cursor: pointer;
-  transition: all 200ms var(--ease-soft);
+  touch-action: manipulation;
+  transition: color 180ms ease, transform 90ms var(--ease-press);
 }
 
 .role-filter-btn:hover {
-  color: var(--color-primary);
-  border-color: rgb(var(--c-plum) / 0.3);
+  color: var(--color-ink);
+}
+
+.role-filter-btn:active,
+.role-filter-btn.is-pressed {
+  transform: scale(0.96);
 }
 
 .role-filter-btn.is-active {
-  background-color: var(--color-primary);
-  color: rgb(var(--c-white));
-  border-color: var(--color-primary);
-  box-shadow: var(--shadow-lift-sm);
+  color: var(--color-ink);
+}
+
+.role-filter-group:not(.has-spring-pill) .role-filter-btn.is-active {
+  background-color: var(--color-surface);
+  box-shadow: 0 2px 8px rgb(var(--c-ink) / 0.08);
 }
 
 .role-card-item {
-  transition: opacity 220ms ease, transform 220ms var(--ease-soft);
+  transition: opacity 240ms var(--ease-soft), transform 260ms var(--ease-soft), box-shadow 260ms var(--ease-soft);
 }
 
 .role-card-item.is-hidden {
@@ -46,16 +79,16 @@
 }
 
 .timeline-step-badge {
-  width: 44px;
-  height: 44px;
-  border-radius: 1rem;
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  width: 42px;
+  height: 42px;
+  border-radius: 0.95rem;
+  background: linear-gradient(180deg, var(--color-accent) 0%, var(--color-primary) 100%);
   color: rgb(var(--c-white));
-  font-weight: 800;
+  font-weight: 700;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--shadow-lift-sm);
+  box-shadow: var(--shadow-lift-sm), inset 0 1px 0 rgb(var(--c-white) / 0.25);
 }
 
 .solution-compare-table {
@@ -65,14 +98,17 @@
 
 .solution-compare-table th,
 .solution-compare-table td {
-  padding: 0.95rem 1.15rem;
-  border-bottom: 1px solid var(--color-line);
+  padding: 0.95rem 1.2rem;
+  border-bottom: 1px solid rgb(var(--c-ink) / 0.07);
   text-align: left;
-  font-size: 0.92rem;
+  font-size: 0.91rem;
 }
 
 .solution-compare-table thead th {
-  background-color: rgb(var(--c-lilac) / 0.55);
+  background-color: rgb(var(--c-canvas) / 0.85);
   color: var(--color-ink);
-  font-weight: 800;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
