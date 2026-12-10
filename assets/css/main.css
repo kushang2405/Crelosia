@@ -23,11 +23,11 @@
   --c-muted: 110 110 115;     /* Secondary label */
   --c-white: 255 255 255;     /* Contrast white */
 
-  /* Semantic & Pulse Accents */
-  --c-coral: 241 127 101;
+  /* Semantic & Pulse Accents (WCAG AA >= 4.5:1 on light surfaces) */
+  --c-coral: 198 61 34;
   --c-teal: 20 184 166;
   --c-amber: 245 158 11;
-  --c-emerald: 16 185 129;
+  --c-emerald: 11 122 82;
 
   /* Derived Semantic Variables */
   --color-primary: rgb(var(--c-plum));
@@ -173,6 +173,8 @@ h1, h2, h3, h4 {
 }
 
 .brand-gradient-bg {
+  --c-coral: 255 150 124;
+  --c-emerald: 52 211 153;
   background: linear-gradient(145deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
 }
 
@@ -224,12 +226,27 @@ h1, h2, h3, h4 {
 
 /* Contrast Dark Band */
 .contrast-band {
+  --c-coral: 255 150 124;
+  --c-emerald: 52 211 153;
   position: relative;
   overflow: hidden;
   background:
     radial-gradient(circle at 82% 18%, rgb(var(--c-iris) / 0.26), transparent 48%),
     linear-gradient(155deg, rgb(var(--c-ink)) 0%, var(--color-primary-dark) 100%);
   color: rgb(var(--c-white));
+}
+
+.apple-bento-dark,
+.hero-glass-app {
+  --c-coral: 255 150 124;
+  --c-emerald: 52 211 153;
+}
+
+.contrast-band .mac-app-shell,
+.apple-bento-dark .iphone-screen,
+.contrast-band .iphone-screen {
+  --c-coral: 198 61 34;
+  --c-emerald: 11 122 82;
 }
 
 /* ==========================================================================
@@ -683,8 +700,9 @@ h1, h2, h3, h4 {
 }
 
 .social-pill {
-  width: 36px;
+  min-width: 36px;
   height: 36px;
+  padding-inline: 0.72rem;
   border-radius: var(--radius-pill);
   border: 1px solid rgb(var(--c-ink) / 0.1);
   background-color: var(--color-canvas);

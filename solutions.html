@@ -20,8 +20,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/crelosia-icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -41,8 +41,7 @@
       ]
     }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/tailwind.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="assets/css/solutions.css" />
   <link rel="stylesheet" href="assets/css/media.css" />
@@ -52,7 +51,7 @@
   <!-- COMMON HEADER -->
   <header class="site-header">
     <div class="container-shell site-header-inner">
-      <a href="/" class="brand-lockup" aria-label="Crelosia Home">
+      <a href="/" class="brand-lockup">
         <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
           aria-hidden="true">
           <defs>
@@ -102,7 +101,7 @@
   <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
     <div>
       <div class="offcanvas-header">
-        <a href="/" class="brand-lockup" aria-label="Crelosia Home">
+        <a href="/" class="brand-lockup">
           <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true">
             <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))" />
@@ -634,9 +633,9 @@
             <li><a href="mailto:kushang24.official@gmail.com" class="footer-link">kushang24.official@gmail.com</a></li>
           </ul>
           <div class="flex items-center gap-2.5 mt-4">
-            <a href="/book-demo" class="social-pill" aria-label="Book Demo">DM</a>
-            <a href="/about" class="social-pill" aria-label="About Team">IN</a>
-            <a href="/features" class="social-pill" aria-label="Features">DOC</a>
+            <a href="/book-demo" class="social-pill" aria-label="Demo: Book Live Demo">Demo</a>
+            <a href="/about" class="social-pill" aria-label="Team: About Crelosia">Team</a>
+            <a href="/features" class="social-pill" aria-label="Docs: All Features">Docs</a>
           </div>
         </div>
       </div>
@@ -647,8 +646,8 @@
     </div>
   </footer>
 
-  <script src="assets/js/illustrations.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/illustrations.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>
