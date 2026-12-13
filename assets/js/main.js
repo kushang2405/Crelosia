@@ -1,5 +1,5 @@
 /**
- * Crelosia — Apple-Crafted Fluid Interface Controller (main.js)
+ * Crelosia | Apple-Crafted Fluid Interface Controller (main.js)
  * Implements interruptible spring physics (response + dampingRatio),
  * 1:1 pointer tracking with velocity handoff & momentum projection,
  * rubber-banding, instant pointer-down feedback, segmented spring pills,
@@ -720,7 +720,7 @@
         branches: String(formData.get('branches') || ''),
         notes: String(formData.get('notes') || ''),
         _subject:
-          'New Crelosia Book Demo Request — ' + String(formData.get('clinicName') || 'Clinic Inquiry'),
+          'New Crelosia Book Demo Request - ' + String(formData.get('clinicName') || 'Clinic Inquiry'),
         _template: 'table',
         _captcha: 'false',
       };
@@ -798,7 +798,7 @@
         form.reset();
       } else {
         if (errorBox) errorBox.classList.remove('hidden');
-        showToast('Email relay timed out — send instantly via Email App or WhatsApp.');
+        showToast('Email relay timed out. Send instantly via Email App or WhatsApp.');
       }
 
       if (submitBtn) {

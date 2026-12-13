@@ -1,5 +1,5 @@
 /**
- * Crelosia — Tailwind CSS Runtime Configuration
+ * Crelosia | Tailwind CSS Runtime Configuration
  * All colors resolve dynamically via :root CSS custom properties.
  */
 tailwind.config = {

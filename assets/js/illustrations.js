@@ -1,5 +1,5 @@
 /**
- * Crelosia — Editorial Vector SVG Illustration Library
+ * Crelosia | Editorial Vector SVG Illustration Library
  * Styled after clean flat-vector & modern line-art editorial illustrations.
  * Every stroke and fill dynamically inherits :root CSS variables.
  */
