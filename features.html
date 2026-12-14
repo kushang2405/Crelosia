@@ -175,29 +175,29 @@
           <article class="lg:col-span-7 bento-hero-card p-8 flex flex-col justify-between gap-6" data-reveal>
             <div class="space-y-4">
               <div class="flex items-center justify-between">
-                <span class="feature-prefix-chip">Patient 360 &amp; Full PDF</span>
+                <span class="feature-prefix-chip">Patient 360 &amp; Visit Files</span>
                 <span class="text-xs font-bold text-coral">Veterinary &amp; Human OPD Modes</span>
               </div>
-              <h3 class="text-2xl font-bold tracking-[-0.025em] text-ink">Unified Veterinary &amp; Human Electronic
-                Medical Records</h3>
+              <h3 class="text-2xl font-bold tracking-[-0.025em] text-ink">Unified Visit Files, Multi-Vital Trends &amp;
+                Electronic Medical Records</h3>
               <p class="text-sm text-muted leading-relaxed">
-                Search any pet or patient by name, UHID, phone number, or microchip ID in seconds. View structured SOAP
-                clinical notes, OPD vitals, visual Weight &amp; Vitals Trend Charts, inline allergy editing,
-                consultation follow-ups, and export a 1-click Full Pet Medical History PDF styled with your clinic theme
-                and logo.
+                Search any pet or patient by name, UHID, phone number, or microchip ID in seconds. Log Chief Complaints,
+                Physical Exams, 7 vitals, expandable SOAP notes, and X-rays inside the Patient Visit Files timeline,
+                view Weight, Pulse, Temp, SpO2 &amp; BP trends, launch pre-filled e-Rx or Billing in 1 click, and export
+                a branded Full Medical History PDF.
               </p>
               <div class="cards-grid-2 grid grid-cols-2 gap-3 pt-1">
-                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Full
-                  Pet Medical History PDF</div>
-                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; UHID
-                  &amp; ABHA ID Record Storage</div>
+                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; Save
+                  &amp; Write Rx / Send to Billing Handoffs</div>
+                <div class="p-3.5 rounded-2xl bg-surface border border-line text-xs font-bold text-ink">&#10003; UHID,
+                  ABHA ID &amp; Multi-Vital Curves</div>
               </div>
             </div>
             <!-- macOS EMR Mini Workspace Card -->
             <div class="mac-app-shell">
               <div class="mac-titlebar py-2.5">
                 <div class="ui-window-dots"><span></span><span></span><span></span></div>
-                <span class="text-[11px] font-semibold text-ink">Patient 360 &bull; Weight &amp; Vitals</span>
+                <span class="text-[11px] font-semibold text-ink">Patient 360 &bull; Multi-Metric Vitals</span>
                 <button type="button" class="px-2.5 py-0.5 rounded-full bg-plum text-white text-[10px] font-semibold"
                   data-app-toast="Exported Full Pet Medical History PDF">Export Full PDF</button>
               </div>
@@ -209,8 +209,8 @@
                   <span class="text-[10px] font-bold text-coral">Inline Editable</span>
                 </div>
                 <div class="p-3 rounded-xl bg-canvas border border-line">
-                  <div class="flex justify-between text-[11px] mb-1"><span class="font-bold text-ink">Weight Trend
-                      Chart</span><span class="text-emerald font-semibold">28.4 kg (+0.4 kg)</span></div>
+                  <div class="flex justify-between text-[11px] mb-1"><span class="font-bold text-ink">Weight, Pulse,
+                      Temp, SpO2 &amp; BP Chart</span><span class="text-emerald font-semibold">28.4 kg (+0.4 kg)</span></div>
                   <svg viewBox="0 0 280 42" class="w-full h-9 overflow-visible" aria-hidden="true">
                     <path d="M 8 32 C 62 30, 108 22, 160 19 C 206 16, 238 11, 272 8" fill="none"
                       stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" />
@@ -304,17 +304,18 @@
           <div class="feature-tab-pane hidden split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
             data-tab-panel="f-lab">
             <div class="lg:col-span-6 space-y-4">
-              <span class="feature-prefix-chip">Lab Orders &amp; AI Lab OCR</span>
-              <h3 class="text-2xl font-extrabold text-ink">Structured Lab Orders, Custom Reference Ranges &amp; Built-In
-                AI Lab OCR</h3>
+              <span class="feature-prefix-chip">Lab Orders, AI OCR &amp; X-Ray Viewer</span>
+              <h3 class="text-2xl font-extrabold text-ink">Structured Lab Orders, AI Lab OCR &amp; Built-In X-Ray
+                Lightbox</h3>
               <p class="text-sm text-muted leading-relaxed">
-                Empower Laboratory Technicians with structured CBC, LFT, KFT, and diagnostic test panels featuring
-                custom human and veterinary reference ranges, automatic abnormal flags, and AI OCR parsing.
+                Empower Laboratory Technicians and Doctors with structured CBC, LFT, KFT, and imaging panels featuring
+                custom reference ranges, AI OCR extraction, and an interactive X-Ray / Ultrasound Lightbox (50% to 350%
+                zoom, negative/positive invert, contrast &amp; brightness controls).
               </p>
               <ul class="space-y-2 text-sm font-semibold text-ink/85">
-                <li>&#10003; Custom hospital header banner &amp; pathologist sign-off</li>
-                <li>&#10003; Direct attachment to Patient 360 &amp; Portal PDF downloads</li>
-                <li>&#10003; Instant Diagnostic Report PDF delivery via WhatsApp</li>
+                <li>&#10003; X-Ray &amp; Ultrasound Lightbox with zoom, invert &amp; contrast tools</li>
+                <li>&#10003; Custom hospital header &amp; Super Admin Doctor Qualification sign-off</li>
+                <li>&#10003; Instant Diagnostic Report PDF delivery via WhatsApp &amp; Portal</li>
               </ul>
             </div>
             <div class="lg:col-span-6">
@@ -332,7 +333,8 @@
               <h3 class="text-2xl font-extrabold text-ink">Medical Fitness, Vaccination &amp; Travel Certificates</h3>
               <p class="text-sm text-muted leading-relaxed">
                 Generate compliant vaccination, medical fitness, surgical recovery, and pet travel certificates
-                automatically pre-filled with patient, owner, doctor registration, and hospital details.
+                automatically pre-filled with dynamic Super Admin hospital details, doctor qualification credentials,
+                and patient/owner records.
               </p>
               <ul class="space-y-2 text-sm font-semibold text-ink/85">
                 <li>&#10003; Reusable clinic letterhead &amp; registration number</li>
@@ -550,7 +552,7 @@
               <tr>
                 <td class="font-bold text-ink">OPD &amp; Clinic Invoices</td>
                 <td>Reception / Billing Desk</td>
-                <td>Auto-compiled from consults, meds, labs, grooming &amp; boarding</td>
+                <td>Auto-compiled with Consultant, File, Dripper, Injection &amp; Surgery charges, meds, labs, grooming &amp; boarding</td>
                 <td>GST / Tax-Ready PDF</td>
               </tr>
               <tr>
@@ -673,8 +675,9 @@
             </div>
             <div class="surface-card p-6 hv-lift">
               <h3 class="font-extrabold text-ink text-lg mb-2">Multi-Tenant Super Admin</h3>
-              <p class="text-xs text-muted leading-relaxed">Control per-clinic theme/logo branding, branch limits, page
-                permissions, WhatsApp Cloud keys, shareable signup links &amp; online booking slots.</p>
+              <p class="text-xs text-muted leading-relaxed">Control per-clinic theme/logo branding, Doctor Qualification
+                letterheads, Visit Files &amp; X-Ray Viewer toggles, WhatsApp Cloud keys, signup links &amp; booking
+                slots.</p>
             </div>
           </div>
           <div class="lg:col-span-6" data-reveal="right">
@@ -688,11 +691,18 @@
                 <div class="ios-list-card">
                   <div class="ios-list-row">
                     <div>
-                      <div class="text-xs font-bold text-ink">Custom Clinic Theme &amp; Logo</div>
-                      <div class="text-[11px] text-muted">Applies across portal, invoices &amp; Full History PDFs</div>
+                      <div class="text-xs font-bold text-ink">Custom Clinic Branding &amp; Doctor Qualification</div>
+                      <div class="text-[11px] text-muted">Dynamic letterhead across reports, certificates &amp; PDFs</div>
                     </div>
                     <span class="ios-switch" data-interactive data-state="on"
                       data-label="Custom Clinic Branding"></span>
+                  </div>
+                  <div class="ios-list-row">
+                    <div>
+                      <div class="text-xs font-bold text-ink">Patient Visit Files &amp; X-Ray Viewer Toggles</div>
+                      <div class="text-[11px] text-muted">Enable Visit Case Timeline &amp; scan lightbox per hospital</div>
+                    </div>
+                    <span class="ios-switch" data-interactive data-state="on" data-label="Visit Files & X-Ray"></span>
                   </div>
                   <div class="ios-list-row">
                     <div>
@@ -707,13 +717,6 @@
                       <div class="text-[11px] text-muted">/yourclinic/signup + /portal conflict guard</div>
                     </div>
                     <span class="ios-switch" data-interactive data-state="on" data-label="Online Booking Slots"></span>
-                  </div>
-                  <div class="ios-list-row">
-                    <div>
-                      <div class="text-xs font-bold text-ink">Branch Limits &amp; Module Permissions</div>
-                      <div class="text-[11px] text-muted">Granular page access per clinic workspace</div>
-                    </div>
-                    <span class="ios-switch" data-interactive data-state="on" data-label="Module Permissions"></span>
                   </div>
                 </div>
               </div>
