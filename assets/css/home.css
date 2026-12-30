@@ -415,16 +415,18 @@ body.wx-page {
   background-color: var(--wx-ink);
 }
 
-/* Custom Live Synchronized Caption Pill Overlay */
+/* Centered Fit-Content Bottom Overlay Box Inside Video Screen (No left: 50% / translateX) */
 .wx-video-caption-overlay {
   position: absolute;
-  left: 50%;
-  bottom: 1.35rem;
-  transform: translateX(-50%);
-  max-width: min(88%, 740px);
+  left: 1rem;
+  right: 1rem;
+  bottom: 1.15rem;
+  width: fit-content;
+  max-width: min(92%, 820px);
+  margin: 0 auto;
   padding: 0.55rem 1.25rem;
-  border-radius: 9999px;
-  background-color: rgba(29, 29, 31, 0.92);
+  border-radius: 14px;
+  background-color: rgba(29, 29, 31, 0.9);
   border: 1px solid rgba(237, 233, 254, 0.25);
   color: var(--wx-white);
   font-size: 0.9rem;
@@ -442,10 +444,13 @@ body.wx-page {
 
 @media (max-width: 640px) {
   .wx-video-caption-overlay {
-    bottom: 0.7rem;
+    left: 0.6rem;
+    right: 0.6rem;
+    bottom: 0.65rem;
+    max-width: 100%;
     font-size: 0.72rem;
-    padding: 0.35rem 0.8rem;
-    max-width: 94%;
+    padding: 0.38rem 0.75rem;
+    border-radius: 10px;
   }
 }
 
