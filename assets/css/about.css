@@ -1,43 +1,798 @@
 /* ==========================================================================
-   Crelosia | About Page Apple Design Styles (about.css)
-   All colors resolve through :root dynamic CSS variables.
+   Crelosia | About Page Architectural System (about.css)
+   Zero gradients; solid brand colors only.
    ========================================================================== */
 
-.about-hero {
-  background:
-    radial-gradient(circle at 50% 0%, rgb(var(--c-lilac) / 0.42), transparent 60%),
-    var(--color-surface);
-  border-bottom: 1px solid rgb(var(--c-ink) / 0.08);
+/* 1. Light Monochrome Editorial Hero with Giant Cropped "Crelosia" Sentence-Ending Display Word */
+.wx-ab-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: #F5F3FF;
+  color: var(--wx-ink);
+  padding: 4.5rem 0 10.5rem;
+  border-bottom: 1px solid #DDD6FE;
+  text-align: center;
 }
 
-.about-value-card {
-  background-color: var(--color-surface);
-  border: 1px solid rgb(var(--c-ink) / 0.075);
-  border-radius: 1.5rem;
-  padding: 1.75rem;
-  box-shadow: var(--shadow-soft), inset 0 1px 0 rgb(var(--c-white) / 0.95);
-  transition: transform 260ms var(--ease-soft), border-color 220ms ease, box-shadow 260ms var(--ease-soft);
+@media (min-width: 1024px) {
+  .wx-ab-hero {
+    padding: 5.5rem 0 16.5rem;
+  }
 }
 
-.about-value-card:hover {
-  transform: translateY(-3px);
-  border-color: rgb(var(--c-ink) / 0.14);
-  box-shadow: var(--shadow-card);
+.wx-ab-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  margin: 0 auto;
 }
 
-.about-milestone-dot {
+.wx-ab-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 1.2rem;
+  border-radius: 9999px;
+  background-color: var(--wx-white);
+  border: 1px solid #D8CEEE;
+  color: var(--wx-plum);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wx-ab-h1 {
+  margin-top: 1.5rem;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.45rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  color: var(--wx-ink);
+}
+
+.wx-ab-lead {
+  margin: 1.35rem auto 0;
+  font-size: 1.08rem;
+  line-height: 1.68;
+  color: var(--wx-muted);
+  max-width: 39rem;
+}
+
+.wx-ab-hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* Giant Background Cropped "Crelosia" Display Word Finishing the Sentence Along Bottom Edge */
+.wx-ab-hero-watermark {
+  position: absolute;
+  left: 50%;
+  bottom: -0.09em;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(6.4rem, 23vw, 21.5rem);
+  font-weight: 800;
+  line-height: 0.78;
+  letter-spacing: -0.055em;
+  color: #DDD6FE;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+/* 2. Horizontal Hairline Metrics Strip */
+.wx-ab-metrics-band {
+  background-color: var(--wx-lilac);
+  border-bottom: 1px solid #D8CEEE;
+  padding: 3.5rem 0;
+}
+
+.wx-ab-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+@media (min-width: 900px) {
+  .wx-ab-metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .wx-ab-metric-cell {
+    padding: 0 2rem;
+    border-left: 1px solid #C4B5FD;
+  }
+
+  .wx-ab-metric-cell:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+.wx-ab-metric-val {
+  font-size: 2.35rem;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--wx-plum);
+}
+
+.wx-ab-metric-desc {
+  margin-top: 0.45rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--wx-ink);
+  font-weight: 600;
+}
+
+/* 3. CENTERED 8-CHAPTER WINDING S-CURVE STORY (Single Purple Dot + Dotted -> Bold Solid Line on Scroll) */
+.wx-ab-snake-band {
+  background-color: var(--wx-warm);
+  padding: 6.5rem 0 7rem;
+  border-bottom: 1px solid var(--wx-border);
+}
+
+.wx-snake-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.wx-snake-desktop {
+  display: none;
+}
+
+@media (min-width: 1080px) {
+  .wx-snake-desktop {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 1120px;
+    height: 660px;
+    margin: 4rem auto 0;
+    --s1: 0;
+    --t1: 0;
+    --s2: 0;
+    --t2: 0;
+    --s3: 0;
+  }
+}
+
+.wx-sn-seg {
+  position: absolute;
+  height: 4px;
+  box-sizing: border-box;
+}
+
+.wx-sn-seg--r1 {
+  top: 48px;
+  left: 40px;
+  right: 332px;
+}
+
+.wx-sn-seg--r2 {
+  top: 268px;
+  left: 332px;
+  right: 332px;
+}
+
+.wx-sn-seg--r3 {
+  top: 488px;
+  left: 332px;
+  right: 40px;
+}
+
+.wx-sn-dashed-h {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-top: 3px dashed #C4B5FD;
+  box-sizing: border-box;
+}
+
+.wx-sn-bold-h {
+  position: absolute;
+  top: 0;
+  height: 4px;
+  background-color: var(--wx-plum);
+}
+
+.wx-sn-seg--r1 .wx-sn-bold-h {
+  left: 0;
+  width: calc(var(--s1, 0) * 100%);
+}
+
+.wx-sn-seg--r2 .wx-sn-bold-h {
+  right: 0;
+  width: calc(var(--s2, 0) * 100%);
+}
+
+.wx-sn-seg--r3 .wx-sn-bold-h {
+  left: 0;
+  width: calc(var(--s3, 0) * 100%);
+}
+
+/* Flush 4px Semicircular U-Turns (top/bottom edges share exact 48, 268, 488px bands with straight tracks) */
+.wx-sn-turn {
+  position: absolute;
+  width: 112px;
+  height: 224px;
+  box-sizing: border-box;
+}
+
+.wx-sn-turn--right {
+  top: 48px;
+  right: 220px;
+}
+
+.wx-sn-turn--left {
+  top: 268px;
+  left: 220px;
+}
+
+.wx-sn-turn-dash {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border: 3px dashed #C4B5FD;
+}
+
+.wx-sn-turn--right .wx-sn-turn-dash {
+  border-left: 0;
+  border-radius: 0 112px 112px 0;
+}
+
+.wx-sn-turn--left .wx-sn-turn-dash {
+  border-right: 0;
+  border-radius: 112px 0 0 112px;
+}
+
+.wx-sn-turn-bold {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border: 4px solid var(--wx-plum);
+}
+
+.wx-sn-turn--right .wx-sn-turn-bold {
+  border-left: 0;
+  border-radius: 0 112px 112px 0;
+  clip-path: inset(0 0 calc((1 - var(--t1, 0)) * 100%) 0);
+}
+
+.wx-sn-turn--left .wx-sn-turn-bold {
+  border-right: 0;
+  border-radius: 112px 0 0 112px;
+  clip-path: inset(0 0 calc((1 - var(--t2, 0)) * 100%) 0);
+}
+
+/* Single Clean Solid Purple Dot (Centered exactly on path) */
+.wx-sn-node {
+  position: absolute;
+  z-index: 4;
+}
+
+.wx-sn-dot {
   width: 12px;
   height: 12px;
-  border-radius: 999px;
-  background-color: var(--color-coral);
-  border: 2.5px solid var(--color-surface);
-  box-shadow: 0 0 0 3px rgb(var(--c-coral) / 0.22);
+  border-radius: 50%;
+  background-color: #C4B5FD;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.22s ease, transform 0.22s ease;
 }
 
-.about-team-card {
-  background-color: var(--color-surface);
-  border: 1px solid rgb(var(--c-ink) / 0.075);
-  border-radius: 1.5rem;
-  padding: 1.75rem;
-  box-shadow: var(--shadow-soft), inset 0 1px 0 rgb(var(--c-white) / 0.95);
+.wx-sn-node.is-done .wx-sn-dot {
+  background-color: var(--wx-plum);
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+.wx-sn-card {
+  width: 220px;
+  margin-top: 10px;
+  margin-left: -18px;
+  padding: 0.9rem 1.05rem;
+  border-radius: 18px;
+  background-color: var(--wx-white);
+  border: 1.5px solid var(--wx-border);
+  box-shadow: 0 12px 28px -14px rgba(37, 8, 66, 0.12);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wx-sn-node.is-done .wx-sn-card {
+  border-color: var(--wx-plum);
+  box-shadow: 0 18px 36px -14px rgba(76, 29, 149, 0.22);
+}
+
+.wx-sn-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--wx-muted);
+}
+
+.wx-sn-node.is-done .wx-sn-kicker {
+  color: var(--wx-plum);
+}
+
+.wx-sn-title {
+  margin-top: 0.2rem;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--wx-ink);
+  line-height: 1.25;
+}
+
+.wx-sn-text {
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--wx-muted);
+}
+
+/* Exact Node Center Coordinates Seated Squarely Along Each Track & Curve Apex */
+.wx-sn-node--1 { left: 130px; top: 50px; }
+.wx-sn-node--2 { left: 480px; top: 50px; }
+.wx-sn-node--3 { right: 222px; top: 160px; }
+.wx-sn-node--3 .wx-sn-dot { transform: translate(50%, -50%); }
+.wx-sn-node--3.is-done .wx-sn-dot { transform: translate(50%, -50%) scale(1.2); }
+.wx-sn-node--3 .wx-sn-card {
+  position: absolute;
+  left: 24px;
+  top: -54px;
+  margin-top: 0;
+  margin-left: 0;
+  width: 204px;
+}
+
+.wx-sn-node--4 {
+  left: 50%;
+  top: 270px;
+}
+.wx-sn-node--4 .wx-sn-card {
+  width: 256px;
+  margin-left: -128px;
+  text-align: center;
+}
+
+.wx-sn-node--5 { left: 222px; top: 380px; }
+.wx-sn-node--5 .wx-sn-card {
+  position: absolute;
+  right: 24px;
+  top: -54px;
+  margin-top: 0;
+  margin-left: 0;
+  width: 204px;
+}
+
+.wx-sn-node--6 { left: 375px; top: 490px; }
+.wx-sn-node--7 { left: 640px; top: 490px; }
+.wx-sn-node--8 { left: 905px; top: 490px; }
+
+/* Mobile / Tablet Vertical Dashed->Bold Chapter Spine (< 1080px) */
+.wx-snake-mobile {
+  display: block;
+  position: relative;
+  max-width: 640px;
+  margin: 3rem auto 0;
+  padding-left: 2.15rem;
+  --mob-p: 0;
+}
+
+@media (min-width: 1080px) {
+  .wx-snake-mobile {
+    display: none;
+  }
+}
+
+.wx-mob-rail-dash {
+  position: absolute;
+  left: 11px;
+  top: 12px;
+  bottom: 12px;
+  width: 0;
+  border-left: 3px dashed #C4B5FD;
+}
+
+.wx-mob-rail-bold {
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  width: 4.5px;
+  border-radius: 9999px;
+  background-color: var(--wx-plum);
+  height: calc(var(--mob-p, 0) * (100% - 24px));
+}
+
+.wx-mob-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.wx-mob-item {
+  position: relative;
+  padding: 1rem 1.15rem;
+  border-radius: 18px;
+  background-color: var(--wx-white);
+  border: 1.5px solid var(--wx-border);
+  transition: border-color 0.25s ease;
+}
+
+.wx-mob-item.is-done {
+  border-color: var(--wx-plum);
+}
+
+.wx-mob-dot {
+  position: absolute;
+  left: calc(-2.15rem + 6px);
+  top: 1.2rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #C4B5FD;
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.wx-mob-item.is-done .wx-mob-dot {
+  background-color: var(--wx-plum);
+  transform: scale(1.18);
+}
+
+/* 4. IMAGE 2 INSPIRED FOUNDER LETTER SECTION (No Photo, Clean Cursive Signature) */
+.wx-ab-letter-band {
+  background-color: #F6F5F8;
+  padding: 6rem 0 6.5rem;
+  border-bottom: 1px solid var(--wx-border);
+}
+
+.wx-ab-letter-head {
+  max-width: 900px;
+  margin: 0 auto 2.25rem;
+}
+
+.wx-ab-letter-sheet {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--wx-white);
+  border: 1px solid #E8E3F2;
+  border-radius: 18px;
+  padding: 3rem 2.25rem 2.75rem;
+  box-shadow: 0 28px 64px -24px rgba(37, 8, 66, 0.14);
+  transform: rotate(-0.6deg);
+}
+
+@media (min-width: 768px) {
+  .wx-ab-letter-sheet {
+    padding: 3.75rem 4.25rem 3.25rem;
+  }
+}
+
+.wx-ab-letter-greet {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  color: var(--wx-ink);
+  letter-spacing: -0.03em;
+}
+
+.wx-ab-letter-intro {
+  margin-top: 0.45rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--wx-ink);
+}
+
+.wx-ab-letter-intro span {
+  font-weight: 500;
+  color: var(--wx-muted);
+}
+
+.wx-ab-letter-body {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: #3F3A4D;
+  max-width: 720px;
+}
+
+.wx-ab-letter-sig {
+  margin-top: 2rem;
+  display: block;
+  width: 210px;
+  height: auto;
+}
+
+.wx-ab-letter-foot {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--wx-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.wx-ab-talk-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 9999px;
+  background-color: var(--wx-ink);
+  color: var(--wx-white);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.wx-ab-talk-btn:hover {
+  background-color: var(--wx-plum);
+  transform: translateY(-1px);
+}
+
+.wx-ab-connect-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.wx-ab-connect-lbl {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--wx-muted);
+}
+
+.wx-ab-connect-links {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--wx-ink);
+}
+
+.wx-ab-connect-links a:hover {
+  color: var(--wx-plum);
+  text-decoration: underline;
+}
+
+/* 5 & 6. TWO SEPARATE STACKED CLINICAL SPECIALTY SECTIONS (No Tabs: Row 1 Image Right, Row 2 Image Left) */
+.wx-ab-ev-band {
+  background-color: var(--wx-white);
+  padding: 6rem 0;
+  border-bottom: 1px solid var(--wx-border);
+}
+
+.wx-ab-ev-band.is-tinted {
+  background-color: #F6F5F8;
+}
+
+.wx-ab-ev-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .wx-ab-ev-grid {
+    grid-template-columns: 6fr 6fr;
+    gap: 5rem;
+  }
+
+  .wx-ab-ev-grid.is-img-left .wx-ab-ev-visual {
+    order: -1;
+  }
+}
+
+.wx-ab-ev-list {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.wx-ab-ev-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 0.85rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid #DFD9EE;
+  align-items: start;
+}
+
+.wx-ab-ev-row:last-child {
+  border-bottom: 1px solid #DFD9EE;
+}
+
+.wx-ab-ev-num {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--wx-plum);
+  padding-top: 2px;
+}
+
+.wx-ab-ev-title {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--wx-ink);
+}
+
+.wx-ab-ev-sub {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--wx-muted);
+}
+
+.wx-ab-ev-visual {
+  position: relative;
+}
+
+.wx-ab-ev-frame {
+  border-radius: 26px 128px 26px 26px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  max-height: 500px;
+  width: 100%;
+  background-color: var(--wx-warm);
+  border: 1.5px solid var(--wx-border);
+  box-shadow: 0 28px 60px -22px rgba(37, 8, 66, 0.22);
+}
+
+.wx-ab-ev-grid.is-img-left .wx-ab-ev-frame {
+  border-radius: 128px 26px 26px 26px;
+}
+
+.wx-ab-ev-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wx-ab-ev-circle-badge {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  width: 122px;
+  height: 122px;
+  border-radius: 50%;
+  background-color: var(--wx-lilac);
+  border: 5px solid var(--wx-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem;
+  box-shadow: 0 18px 38px -10px rgba(37, 8, 66, 0.25);
+}
+
+.wx-ab-ev-grid.is-img-left .wx-ab-ev-circle-badge {
+  left: auto;
+  right: 22px;
+}
+
+.wx-ab-ev-circle-big {
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--wx-plum);
+}
+
+.wx-ab-ev-circle-sub {
+  margin-top: 3px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--wx-ink);
+}
+
+@media (max-width: 640px) {
+  .wx-ab-ev-circle-badge {
+    width: 102px;
+    height: 102px;
+    left: 14px;
+    bottom: 14px;
+  }
+
+  .wx-ab-ev-grid.is-img-left .wx-ab-ev-circle-badge {
+    left: auto;
+    right: 14px;
+  }
+
+  .wx-ab-ev-circle-big {
+    font-size: 1.35rem;
+  }
+}
+
+/* 7. IMAGE 1 INSPIRED "WORK WITH US" SOFT PURPLE BAND (Content Only, Zero Images) */
+.wx-ab-work-band {
+  background-color: #B9A7F5;
+  color: var(--wx-ink);
+  padding: 5.5rem 0 6.5rem;
+  border-top: 1px solid #A794EA;
+}
+
+@media (min-width: 1024px) {
+  .wx-ab-work-band {
+    padding: 6.5rem 0 7.5rem;
+  }
+}
+
+.wx-ab-work-cols {
+  margin-top: 3.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  text-align: center;
+}
+
+@media (min-width: 900px) {
+  .wx-ab-work-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3.5rem;
+  }
+}
+
+.wx-ab-work-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wx-ab-work-title {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(1.65rem, 2.3vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--wx-ink);
+}
+
+.wx-ab-work-copy {
+  margin-top: 1rem;
+  max-width: 280px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #291846;
+}
+
+.wx-ab-work-btn {
+  margin-top: 1.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.72rem 1.45rem;
+  border-radius: 9999px;
+  background-color: var(--wx-white);
+  border: 1.5px solid var(--wx-plum);
+  color: var(--wx-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.wx-ab-work-btn:hover {
+  background-color: var(--wx-plum);
+  color: var(--wx-white);
+  transform: translateY(-2px);
 }

@@ -1,186 +1,678 @@
-/* ==========================================================================
-   Crelosia | Features Page Apple Design Styles (features.css)
-   All colors resolve through :root dynamic CSS variables.
+﻿/* ==========================================================================
+   Crelosia | Features Page Styles (assets/css/features.css)
+   1. Orchestrix Hero (White Canvas, Pill Badge, Header Pill CTAs, Exact Animated SVG)
+   2. Vectura Vertical Sticky Showcase (Weighted Lerp Delay + 4 Looping MP4 Clips)
+   3. Dedicated Radiology Suite (Throbbing Anatomical Purple Mesh Heart + Vessel Blood Flow)
+   4. Waymark "Made for your next chapter" 3x2 Connected Portal, Suites, Billing & WhatsApp Grid
+   5. Waymark Operations & Governance Closing Panel + CTA + Home Wave Footer
    ========================================================================== */
 
-.features-hero {
-  background:
-    radial-gradient(circle at 50% 0%, rgb(var(--c-lilac) / 0.45), transparent 60%),
-    var(--color-surface);
-  border-bottom: 1px solid rgb(var(--c-ink) / 0.08);
+.wx-feat-page {
+  background-color: var(--wx-white);
 }
 
-.module-jump-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.48rem 0.98rem;
-  border-radius: var(--radius-pill);
-  background-color: var(--color-surface);
-  border: 1px solid rgb(var(--c-ink) / 0.09);
-  box-shadow: 0 1px 2px rgb(var(--c-ink) / 0.04);
-  color: var(--color-ink);
-  font-size: 0.83rem;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  text-decoration: none;
-  touch-action: manipulation;
-  transition: transform 110ms var(--ease-press), border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+.wx-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-.module-jump-pill:hover {
-  transform: translateY(-1px);
-  border-color: rgb(var(--c-ink) / 0.2);
-  background-color: var(--color-canvas);
-}
-
-.module-jump-pill:active,
-.module-jump-pill.is-pressed {
-  transform: scale(0.96);
-}
-
-.feature-prefix-chip {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.28rem 0.72rem;
-  border-radius: var(--radius-pill);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  background-color: rgb(var(--c-lilac) / 0.75);
-  color: var(--color-primary);
-  border: 1px solid rgb(var(--c-plum) / 0.12);
-}
-
-/* Bento Featured Span */
-.bento-hero-card {
-  background: linear-gradient(160deg, var(--color-surface) 0%, rgb(var(--c-canvas) / 0.75) 100%);
-  border: 1px solid rgb(var(--c-ink) / 0.08);
-  border-radius: 1.75rem;
-  box-shadow: var(--shadow-card), inset 0 1px 0 rgb(var(--c-white) / 0.95);
-}
-
-/* Unified Segmented Tab Deck */
-.feature-tab-deck {
-  background-color: var(--color-surface);
-  border: 1px solid rgb(var(--c-ink) / 0.08);
-  border-radius: 1.75rem;
-  box-shadow: var(--shadow-card), inset 0 1px 0 rgb(var(--c-white) / 0.95);
-  overflow: hidden;
-}
-
-.feature-tab-bar {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 0.28rem;
-  margin: 1rem 1.25rem 0;
-  padding: 0.3rem;
-  border-radius: var(--radius-pill);
-  background-color: rgb(var(--c-ink) / 0.055);
-  border: 1px solid rgb(var(--c-ink) / 0.05);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.feature-tab-bar::-webkit-scrollbar {
-  display: none;
-}
-
-.feature-pill-tab {
-  position: relative;
-  z-index: 1;
-  flex: 1 0 auto;
+.wx-btn-outline {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  white-space: nowrap;
-  padding: 0.65rem 1.25rem;
-  border-radius: var(--radius-pill);
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  background-color: transparent;
-  color: var(--color-muted);
-  border: 0;
-  cursor: pointer;
-  touch-action: manipulation;
-  transition: color 180ms ease, transform 90ms var(--ease-press);
+  padding: 0.82rem 1.65rem;
+  border-radius: 9999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  background-color: var(--wx-white);
+  color: var(--wx-plum);
+  border: 1.5px solid #D8CEEE;
+  text-decoration: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
 }
 
-.feature-pill-tab:hover {
-  color: var(--color-ink);
+.wx-btn-outline:hover {
+  border-color: var(--wx-plum);
+  background-color: #FAF8FF;
+  transform: translateY(-2px);
 }
 
-.feature-pill-tab:active,
-.feature-pill-tab.is-pressed {
-  transform: scale(0.96);
-}
-
-.feature-pill-tab.is-active {
-  color: var(--color-ink);
-}
-
-.feature-tab-bar:not(.has-spring-pill) .feature-pill-tab.is-active {
-  background-color: var(--color-surface);
-  box-shadow: 0 2px 8px rgb(var(--c-ink) / 0.08);
-}
-
-.feature-tab-pane {
-  padding: 2.25rem;
-  animation: fadeSlideUp 300ms var(--ease-soft);
-}
-
-.feature-tab-pane:not(.is-active) {
-  display: none !important;
-}
-
-.feature-tab-pane.is-active {
-  display: grid;
-}
-
-/* Scroll Progress Track Bar */
-.metric-bar-track {
-  height: 8px;
-  border-radius: 999px;
-  background-color: rgb(var(--c-ink) / 0.07);
+/* ---------- 1. ORCHESTRIX HERO ---------- */
+.wx-orch-hero {
+  position: relative;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #EAE2FA;
   overflow: hidden;
 }
 
-.metric-bar-fill {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-coral));
+.wx-orch-rail {
+  position: relative;
+  max-width: 1345px;
+  margin: 0 auto;
+  border-left: 1px solid #EFEAFA;
+  border-right: 1px solid #EFEAFA;
+  min-height: 670px;
+  display: flex;
+  align-items: center;
+  padding: 4.5rem 2rem;
 }
 
-/* Clean Hairline Spec Table */
-.module-spec-table {
+@media (min-width: 1024px) {
+  .wx-orch-rail {
+    min-height: 760px;
+    padding: 5rem 3.5rem;
+  }
+}
+
+.wx-orch-svg-wrap {
+  position: absolute;
+  top: -12%;
+  right: -2%;
+  bottom: -12%;
+  width: 56%;
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+@media (max-width: 959px) {
+  .wx-orch-svg-wrap {
+    width: 100%;
+    right: -14%;
+    opacity: 0.28;
+  }
+}
+
+.wx-orch-svg {
   width: 100%;
-  border-collapse: collapse;
+  max-width: 736px;
+  height: 118%;
+  display: block;
 }
 
-.module-spec-table th,
-.module-spec-table td {
-  padding: 1rem 1.25rem;
-  border-bottom: 1px solid rgb(var(--c-ink) / 0.07);
-  text-align: left;
-  font-size: 0.91rem;
+.wx-orch-svg path[data-base-track] {
+  stroke: #E4DCF7;
+  stroke-width: 2.6;
 }
 
-.module-spec-table thead th {
-  background-color: rgb(var(--c-canvas) / 0.85);
-  color: var(--color-ink);
+.wx-orch-svg path[data-flow="top"] {
+  stroke: #4C1D95;
+  stroke-width: 3;
+  animation: wxArchFlowTop 8.5s linear infinite;
+}
+
+.wx-orch-svg path[data-flow="bot"] {
+  stroke: #7C3AED;
+  stroke-width: 3;
+  animation: wxArchFlowBot 8.5s linear infinite;
+}
+
+@keyframes wxArchFlowTop {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1738; }
+}
+
+@keyframes wxArchFlowBot {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 1738; }
+}
+
+.wx-orch-content {
+  position: relative;
+  z-index: 4;
+  max-width: 660px;
+}
+
+.wx-orch-h1 {
+  margin-top: 1.5rem;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.5rem, 4.7vw, 4.1rem);
   font-weight: 700;
-  font-size: 0.8rem;
-  letter-spacing: 0.02em;
+  line-height: 1.09;
+  letter-spacing: -0.035em;
+  color: #160E26;
+}
+
+.wx-orch-sub {
+  margin-top: 1.35rem;
+  max-width: 575px;
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: #554D69;
+}
+
+.wx-orch-ctas {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+/* ---------- 2. VECTURA-INSPIRED STICKY VIDEO SHOWCASE ---------- */
+.wx-vectura-band {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--wx-border);
+  padding: 6.5rem 0 7.5rem;
+}
+
+.wx-vectura-head-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .wx-vectura-head-grid {
+    grid-template-columns: 1fr 2fr;
+    gap: 2.5rem;
+  }
+}
+
+.wx-vectura-h2 {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.1rem, 3.8vw, 3.35rem);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+  color: #160E26;
+}
+
+.wx-vectura-sub {
+  margin-top: 1.15rem;
+  max-width: 650px;
+  font-size: 1.06rem;
+  line-height: 1.5;
+  color: #474157;
+}
+
+.wx-vectura-body {
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .wx-vectura-body {
+    flex-direction: row;
+    gap: 2.5rem;
+    align-items: flex-start;
+  }
+}
+
+.wx-vectura-rail-wrap {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .wx-vectura-rail-wrap {
+    flex: 1 0 0;
+    position: sticky;
+    top: 160px;
+  }
+}
+
+.wx-vectura-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.wx-vectura-nav-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  font-size: 1.12rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: rgba(29, 29, 31, 0.45);
+  padding: 0.35rem 0;
+  transition: color 0.35s ease;
+}
+
+.wx-vectura-nav-item:hover {
+  color: #4C1D95;
+}
+
+.wx-vectura-nav-arrow {
+  display: inline-block;
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  color: #4C1D95;
+  font-weight: 700;
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+}
+
+.wx-vectura-nav-item.is-active {
+  color: #160E26;
+  font-weight: 700;
+}
+
+.wx-vectura-nav-item.is-active .wx-vectura-nav-arrow {
+  width: 22px;
+  opacity: 1;
+}
+
+.wx-vectura-cards {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+}
+
+@media (min-width: 1024px) {
+  .wx-vectura-cards {
+    flex: 2 0 0;
+    gap: 8.5rem;
+  }
+}
+
+.wx-vectura-card {
+  background-color: #EDE9F7;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #DFD6F3;
+  display: flex;
+  flex-direction: column;
+  transform-origin: center center;
+  will-change: transform, opacity;
+  transition: transform 0.68s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.68s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 1024px) {
+  .wx-vectura-card {
+    min-height: 660px;
+  }
+}
+
+.wx-vectura-media-stage {
+  flex: 1 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .wx-vectura-media-stage {
+    padding: 2.35rem;
+  }
+}
+
+.wx-vectura-video-frame {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #D5CBEB;
+  box-shadow: 0 24px 52px -22px rgba(37, 8, 66, 0.24);
+}
+
+.wx-vectura-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.wx-vectura-desc {
+  background-color: #FAF8FC;
+  border-top: 1px solid #E4DCF4;
+  padding: 1.65rem 1.75rem 2rem;
+}
+
+@media (min-width: 640px) {
+  .wx-vectura-desc {
+    padding: 2rem 2.35rem 2.25rem;
+  }
+}
+
+.wx-vectura-chips {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.wx-vectura-chip {
+  padding: 0.32rem 0.72rem;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: 1px solid #DDD2F4;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #4C1D95;
+}
+
+/* ---------- 3. DEDICATED RADIOLOGY & CARDIAC SUITE (ANATOMICAL THROBBING HEART ONLY) ---------- */
+.wx-heart-rad-band {
+  background-color: #F4F0FA;
+  border-bottom: 1px solid #E4DCF5;
+  padding: 6rem 0;
+  overflow: hidden;
+}
+
+.wx-heart-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .wx-heart-grid {
+    grid-template-columns: 4.5fr 7.5fr;
+    gap: 2.25rem;
+  }
+}
+
+.wx-heart-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heart-beat {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: 0 auto;
+  animation: heartbeat 0.86s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0%, 50%, 100% { transform: scale(1); }
+  18% { transform: scale(1.05); }
+  34% { transform: scale(1.03); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heart-beat { animation: none; }
+}
+
+/* ---------- 4. MERGED WAYMARK 3x2 CONNECTED WORKFLOWS GRID (PORTAL, BOARDING, GROOMING, BILLING, WHATSAPP) ---------- */
+.wx-wm-features-band {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--wx-border);
+  padding: 6.5rem 0 7rem;
+}
+
+.wx-wm-header {
+  max-width: 768px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wx-wm-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+  color: #6B6280;
 }
 
-.module-spec-table tbody tr {
-  transition: background-color 160ms ease;
+.wx-wm-title {
+  margin-top: 1.15rem;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.1rem, 3.6vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #160E26;
 }
 
-.module-spec-table tbody tr:hover {
-  background-color: rgb(var(--c-canvas) / 0.65);
+.wx-wm-title-muted {
+  display: block;
+  color: #7C3AED;
+}
+
+.wx-wm-intro {
+  margin: 1.15rem auto 0;
+  max-width: 640px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #554D69;
+}
+
+.wx-wm-grid {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .wx-wm-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .wx-wm-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.wx-wm-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7DFF5;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wx-wm-card:hover {
+  transform: translateY(-3px);
+  border-color: #C4B5FD;
+  box-shadow: 0 22px 44px -24px rgba(37, 8, 66, 0.16);
+}
+
+.wx-wm-media {
+  position: relative;
+  height: 240px;
+  background-color: #FAF8FC;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wx-wm-gif {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.wx-wm-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 -42px 30px -10px #FFFFFF;
+}
+
+.wx-wm-body {
+  padding: 1.65rem 1.85rem 2rem;
+  flex: 1;
+}
+
+.wx-wm-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7C3AED;
+}
+
+.wx-wm-card-h3 {
+  margin-top: 0.55rem;
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #160E26;
+}
+
+.wx-wm-card-p {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #554D69;
+}
+
+/* ---------- 5. WAYMARK OPERATIONS & GOVERNANCE (TITLE + PARA + 2 BUTTONS) ---------- */
+.wx-waymark-gov-section {
+  background-color: #FAF8FC;
+  padding: 5.5rem 0 4.5rem;
+}
+
+.wx-waymark-panel {
+  position: relative;
+  border-radius: 24px;
+  background-color: #4C1D95;
+  color: #FFFFFF;
+  padding: 5.25rem 1.75rem;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+@media (min-width: 640px) {
+  .wx-waymark-panel {
+    padding: 6rem 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .wx-waymark-panel {
+    padding: 6.5rem 3.5rem;
+  }
+}
+
+.wx-waymark-bg-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wx-waymark-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.wx-waymark-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.wx-waymark-title {
+  margin-top: 1.25rem;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.1rem, 3.6vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+}
+
+.wx-waymark-desc {
+  margin: 1.25rem auto 0;
+  max-width: 580px;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.wx-waymark-actions {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.wx-waymark-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 1.85rem;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: #4C1D95;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.wx-waymark-pill-btn:hover {
+  background-color: #EDE9FE;
+  transform: translateY(-1px);
+}
+
+.wx-waymark-ghost-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 1.75rem;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.wx-waymark-ghost-btn:hover {
+  border-color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- 6. CLEAN CTA STRIP ABOVE WAVE FOOTER ---------- */
+.wx-feat-cta-band {
+  background-color: #FAF8FC;
+  padding: 0 0 4.5rem;
+}
+
+.wx-feat-cta-box {
+  background-color: #FFFFFF;
+  border: 1.5px solid #DDD2F4;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+@media (min-width: 960px) {
+  .wx-feat-cta-box {
+    flex-direction: row;
+    align-items: center;
+    padding: 3rem 3.25rem;
+  }
 }

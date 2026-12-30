@@ -1,41 +1,666 @@
 /* ==========================================================================
-   Crelosia | Book Demo Page Apple Design Styles (book-demo.css)
-   All colors resolve through :root dynamic CSS variables.
+   Crelosia | Book Demo Page Styles (assets/css/book-demo.css)
+   Matches Home, About & Solutions Design System:
+   Zero gradients, zero SVG dependencies, stethoscope-style scroll motion,
+   and clean light-purple big numerals.
    ========================================================================== */
 
-.demo-hero {
-  background:
-    radial-gradient(circle at 50% 0%, rgb(var(--c-lilac) / 0.42), transparent 60%),
-    var(--color-surface);
-  border-bottom: 1px solid rgb(var(--c-ink) / 0.08);
+.wx-demo-page {
+  background-color: var(--wx-white);
+}
+
+.wx-big-num {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.4rem, 3vw, 2.95rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: #D1C1F7;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+/* ---------- 1. HERO WITH FLOATING STETHOSCOPE VISUAL EFFECT ---------- */
+.wx-demo-hero {
+  background-color: #F5F3FF;
+  border-bottom: 1px solid #E5DDF5;
+  padding: 5.5rem 0 5.5rem;
+  overflow: hidden;
+}
+
+.wx-demo-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .wx-demo-hero-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: 4rem;
+  }
+}
+
+.wx-demo-h1 {
+  margin-top: 1.5rem;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  color: var(--wx-ink);
+}
+
+.wx-demo-lead {
+  margin-top: 1.25rem;
+  max-width: 560px;
+  font-size: 1.05rem;
+  line-height: 1.68;
+  color: var(--wx-muted);
+}
+
+.wx-demo-hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.wx-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.75rem;
+  border-radius: 9999px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  background-color: var(--wx-white);
+  color: var(--wx-plum);
+  border: 1.5px solid #D8CEEE;
+  text-decoration: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.wx-btn-outline:hover {
+  border-color: var(--wx-plum);
+  background-color: #FAF8FF;
+}
+
+/* Open Stethoscope Stage (Zero Boxy Photo Frame) */
+.wx-demo-visual-stage {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wx-demo-orbit-outer {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  border: 1px dashed #C4B5FD;
+  background-color: rgba(255, 255, 255, 0.48);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.wx-demo-orbit-inner {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background-color: #EDE9FE;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.wx-demo-steth-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 295px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 28px 40px rgba(76, 29, 149, 0.18));
+  will-change: transform;
+}
+
+/* ---------- 2. WALKTHROUGH AGENDA + INTERACTIVE BOOKING FORM ---------- */
+.wx-demo-form-band {
+  background-color: var(--wx-white);
+  border-bottom: 1px solid var(--wx-border);
+  padding: 6rem 0;
+}
+
+.wx-demo-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .wx-demo-split {
+    grid-template-columns: 5fr 7fr;
+    gap: 3.5rem;
+  }
+}
+
+.wx-demo-sticky {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .wx-demo-sticky {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+.wx-agenda-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.wx-agenda-item {
+  background-color: #FAF9FC;
+  border: 1.5px solid #E5DDF5;
+  border-radius: 20px;
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.wx-agenda-item:hover {
+  border-color: var(--wx-plum);
+  transform: translateY(-2px);
+}
+
+.wx-agenda-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.wx-agenda-tag {
+  display: inline-flex;
+  padding: 0.3rem 0.74rem;
+  border-radius: 10px;
+  background-color: #F3EEFF;
+  color: var(--wx-plum);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.wx-direct-box {
+  background-color: #F5F3FF;
+  border: 1.5px solid #D8CEEE;
+  border-radius: 22px;
+  padding: 1.5rem 1.65rem;
+}
+
+/* Form Window Container */
+.wx-form-shell {
+  background-color: var(--wx-white);
+  border: 1.5px solid #D8CEEE;
+  border-radius: 26px;
+  overflow: visible;
+  box-shadow: 0 24px 52px -22px rgba(37, 8, 66, 0.16);
+}
+
+.wx-form-titlebar {
+  background-color: #F7F5FB;
+  border-bottom: 1px solid #E5DDF5;
+  border-radius: 24px 24px 0 0;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.wx-window-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wx-window-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #D8CEEE;
+}
+
+.wx-window-dots span:first-child {
+  background-color: var(--wx-coral);
+}
+
+.wx-window-dots span:nth-child(2) {
+  background-color: #D97706;
+}
+
+.wx-window-dots span:nth-child(3) {
+  background-color: #0B7A52;
+}
+
+.wx-form-body {
+  padding: 2.15rem;
+}
+
+@media (min-width: 640px) {
+  .wx-form-body {
+    padding: 2.65rem;
+  }
 }
 
 .contact-input {
   width: 100%;
-  padding: 0.78rem 1rem;
-  border-radius: 0.85rem;
-  border: 1px solid rgb(var(--c-ink) / 0.12);
-  background-color: rgb(var(--c-canvas) / 0.65);
-  color: var(--color-ink);
+  padding: 0.82rem 1rem;
+  border-radius: 14px;
+  border: 1.5px solid #E2D9F3;
+  background-color: #FAF9FC;
+  color: var(--wx-ink);
   font-size: 0.94rem;
-  letter-spacing: -0.008em;
-  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  font-weight: 500;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
 }
 
 .contact-input:focus {
   outline: none;
-  border-color: var(--color-primary);
-  background-color: var(--color-surface);
-  box-shadow: 0 0 0 4px rgb(var(--c-plum) / 0.12);
+  border-color: var(--wx-plum);
+  background-color: var(--wx-white);
+  box-shadow: 0 0 0 4px rgba(76, 29, 149, 0.1);
 }
 
-.contact-map-card {
+/* Custom Apple-Inspired Crelosia Select Dropdown */
+.wx-select {
+  position: relative;
+}
+
+.wx-select-trigger {
+  width: 100%;
+  padding: 0.82rem 2.65rem 0.82rem 1rem;
+  border-radius: 14px;
+  border: 1.5px solid #E2D9F3;
+  background-color: #FAF9FC;
+  color: var(--wx-ink);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.wx-select-trigger:hover {
+  border-color: #C4B5FD;
+}
+
+.wx-select.is-open .wx-select-trigger,
+.wx-select-trigger:focus {
+  outline: none;
+  border-color: var(--wx-plum);
+  background-color: var(--wx-white);
+  box-shadow: 0 0 0 4px rgba(76, 29, 149, 0.1);
+}
+
+.wx-select-value {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wx-select-arrow {
+  position: absolute;
+  right: 1.05rem;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--wx-plum);
+  border-bottom: 2px solid var(--wx-plum);
+  transform: translateY(-65%) rotate(45deg);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.wx-select.is-open .wx-select-arrow {
+  transform: translateY(-25%) rotate(225deg);
+}
+
+.wx-select-menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 40;
+  background-color: var(--wx-white);
+  border: 1.5px solid #D8CEEE;
+  border-radius: 18px;
+  padding: 6px;
+  box-shadow: 0 22px 46px -14px rgba(37, 8, 66, 0.2);
+  display: grid;
+  gap: 3px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px) scale(0.98);
+  transform-origin: top center;
+  transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.18s ease;
+}
+
+.wx-select.is-open .wx-select-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.wx-select-option {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--wx-ink);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.wx-select-option:hover {
+  background-color: #F5F3FF;
+  color: var(--wx-plum);
+}
+
+.wx-select-option.is-selected {
+  background-color: var(--wx-plum);
+  color: #FFFFFF;
+}
+
+.wx-select-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 800;
+  opacity: 0;
+  flex-shrink: 0;
+}
+
+.wx-select-option.is-selected .wx-select-check {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+/* ---------- 3. DIRECT CHANNELS & SLA TIERS ---------- */
+.wx-demo-channels-band {
+  background-color: #F7F5FB;
+  border-bottom: 1px solid var(--wx-border);
+  padding: 6rem 0;
+}
+
+.wx-demo-3col {
+  margin-top: 2.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .wx-demo-3col {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.wx-demo-sla-card {
+  background-color: var(--wx-white);
+  border: 1.5px solid #E5DDF5;
+  border-radius: 22px;
+  padding: 1.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.wx-demo-sla-card:hover {
+  border-color: var(--wx-plum);
+  transform: translateY(-2px);
+}
+
+.wx-sla-bar-track {
+  margin-top: 0.85rem;
+  height: 6px;
+  border-radius: 9999px;
+  background-color: #EDE9FE;
+  overflow: hidden;
+}
+
+.wx-sla-bar-fill {
+  height: 100%;
+  width: 100%;
+  background-color: var(--wx-plum);
+  transform-origin: left center;
+  transform: scaleX(0.35);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- 4. PURPLE SHADE BAND ("After You Submit") ---------- */
+.wx-demo-shade-band {
   position: relative;
   overflow: hidden;
-  border-radius: 1.5rem;
-  border: 1px solid rgb(var(--c-ink) / 0.08);
-  box-shadow: var(--shadow-soft), inset 0 1px 0 rgb(var(--c-white) / 0.95);
-  background:
-    radial-gradient(circle at 28% 24%, rgb(var(--c-lilac) / 0.48), transparent 62%),
-    var(--color-surface);
+  background-color: #4C1D95;
+  color: var(--wx-white);
+  padding: 6rem 0;
+}
+
+.wx-demo-shade-top {
+  position: absolute;
+  left: -12%;
+  top: -32%;
+  width: 75%;
+  height: 110%;
+  border-radius: 50%;
+  background-color: #A78BFA;
+  opacity: 0.42;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+
+.wx-demo-shade-glow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 760px;
+  height: 440px;
+  border-radius: 50%;
+  background-color: #7C3AED;
+  opacity: 0.52;
+  filter: blur(110px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+
+.wx-demo-shade-deep {
+  position: absolute;
+  right: -10%;
+  bottom: -28%;
+  width: 68%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #3B0764;
+  opacity: 0.58;
+  filter: blur(110px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wx-demo-flutes {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+  pointer-events: none;
+  z-index: 1;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.wx-demo-slat {
+  border-right: 1px solid rgba(255, 255, 255, 0.045);
+  box-shadow: inset 22px 0 34px -26px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.wx-demo-shade-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.wx-shade-step-card {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 22px;
+  padding: 2rem 1.85rem;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.wx-shade-step-card.is-step-active {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: #FFFFFF;
+  transform: translateY(-4px);
+}
+
+.wx-shade-num {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.wx-shade-step-card.is-step-active .wx-shade-num {
+  color: #FFFFFF;
+}
+
+/* ---------- 5. MINIMAL PREP CHECKLIST STRIP ("Before Your Call") ---------- */
+.wx-demo-prep-band {
+  background-color: var(--wx-white);
+  border-bottom: 1px solid var(--wx-border);
+  padding: 5.5rem 0;
+}
+
+.wx-prep-strip {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid #E5DDF5;
+}
+
+@media (min-width: 720px) {
+  .wx-prep-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .wx-prep-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.wx-prep-item {
+  padding: 2rem 1.5rem 0.5rem;
+  border-bottom: 1px solid #E5DDF5;
+}
+
+@media (min-width: 720px) and (max-width: 1079px) {
+  .wx-prep-item:nth-child(odd) {
+    border-right: 1px solid #E5DDF5;
+    padding-right: 2rem;
+  }
+  .wx-prep-item:nth-child(even) {
+    padding-left: 2rem;
+  }
+  .wx-prep-item:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+}
+
+@media (min-width: 1080px) {
+  .wx-prep-item {
+    border-bottom: 0;
+    border-right: 1px solid #E5DDF5;
+    padding: 2.25rem 1.75rem 0.5rem;
+  }
+  .wx-prep-item:first-child {
+    padding-left: 0;
+  }
+  .wx-prep-item:last-child {
+    border-right: 0;
+    padding-right: 0;
+  }
+}
+
+/* ---------- 6. TECHNICAL & PRE-SALES FAQ + RESOURCE CTA ---------- */
+.wx-demo-faq-band {
+  background-color: #F7F5FB;
+  padding: 6rem 0;
+  border-bottom: 1px solid var(--wx-border);
+}
+
+.wx-demo-cta-band {
+  background-color: var(--wx-white);
+  padding: 5.5rem 0;
+}
+
+.wx-demo-cta-box {
+  background-color: #F5F3FF;
+  border: 1.5px solid #D8CEEE;
+  border-radius: 28px;
+  padding: 2.75rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+@media (min-width: 960px) {
+  .wx-demo-cta-box {
+    flex-direction: row;
+    align-items: center;
+    padding: 3.25rem 3.5rem;
+  }
 }

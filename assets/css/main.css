@@ -74,6 +74,12 @@ html {
   -webkit-tap-highlight-color: transparent;
 }
 
+section[id],
+article[id],
+div[id] {
+  scroll-margin-top: 96px;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);

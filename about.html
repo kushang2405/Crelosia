@@ -4,24 +4,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Crelosia | Veterinary &amp; Human Clinic Management Software</title>
+  <title>About Crelosia | Company Story &amp; Architecture</title>
   <meta name="description"
-    content="Learn how Crelosia builds cloud-based veterinary practice management software and hospital management systems (HMS) for clinics and hospitals in India." />
+    content="The story behind Crelosia Clinic OS: building quiet, fast cloud software for both veterinary hospitals and human medical clinics across India." />
   <meta name="keywords"
-    content="about Crelosia, clinic management software India, veterinary practice management software, hospital management system HMS, Kushang Tanawala, Surat clinic software" />
+    content="about Crelosia, clinic management software India, veterinary hospital software, human OPD clinic software, Kushang Tanawala" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://crelosia.com/about" />
-  <meta property="og:title" content="About Crelosia | Veterinary &amp; Human Clinic Software" />
+  <meta property="og:title" content="About Crelosia | Company Story &amp; Engineering" />
   <meta property="og:description"
-    content="Practical cloud clinic &amp; hospital management software built alongside doctors and hospital teams." />
+    content="Why we are replacing scattered spreadsheets and aggregator portals with one calm clinical operating system." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://crelosia.com/about" />
+  <meta property="og:image" content="https://crelosia.com/assets/images/about-nurse-tablet.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/images/crelosia-icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  </noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -43,65 +49,47 @@
   </script>
   <link rel="stylesheet" href="assets/css/tailwind.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
   <link rel="stylesheet" href="assets/css/about.css" />
   <link rel="stylesheet" href="assets/css/media.css" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZ7N8T1P8F"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-NZ7N8T1P8F');
   </script>
 </head>
 
-<body>
-  <!-- COMMON HEADER -->
-  <header class="site-header">
-    <div class="container-shell site-header-inner">
-      <a href="/" class="brand-lockup">
-        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true">
-          <defs>
-            <linearGradient id="hdr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="var(--color-primary)" />
-              <stop offset="100%" stop-color="var(--color-accent)" />
-            </linearGradient>
-          </defs>
-          <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#hdr-logo-grad)" />
-          <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11"
-            stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-            stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <div>
-          <div class="brand-title">Crelosia</div>
-          <div class="brand-sub">Clinic Platform</div>
-        </div>
+<body class="wx-page">
+  <!-- COMMON SITE HEADER -->
+  <header class="wx-header">
+    <div class="wx-header-inner">
+      <a href="/" class="wx-brand" aria-label="Crelosia Home">
+        <img src="assets/images/crelosia-logo.png" alt="Crelosia Clinic Platform" class="wx-brand-logo-img"
+          width="172" height="46" />
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/" class="nav-link">Home</a>
-        <a href="/features" class="nav-link">Features</a>
-        <a href="/solutions" class="nav-link">Solutions</a>
-        <a href="/about" class="nav-link is-active">About</a>
-        <a href="/book-demo" class="nav-link">Book Demo</a>
+      <nav class="wx-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/features">Features</a>
+        <a href="/solutions">Solutions</a>
+        <a href="/about" class="is-active">About</a>
+        <a href="/book-demo">Book Demo</a>
       </nav>
 
-      <div class="header-actions">
-        <a href="/book-demo" class="btn-primary btn-sm header-desktop-cta">
-          Book Demo
-          <svg class="w-4 h-4 hv-slide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-            <path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-        <button type="button" id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation"
-          aria-expanded="false">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
-          </svg>
-        </button>
+      <div class="wx-header-actions">
+        <a href="https://wa.me/919023918382?text=Hi%20Crelosia%20team%2C%20I%27d%20like%20to%20schedule%20a%20live%20demo%20for%20our%20clinic%2Fhospital."
+          target="_blank" rel="noopener noreferrer"
+          class="text-sm font-bold text-plum hover:underline">WhatsApp Demo</a>
+        <a href="/book-demo" class="wx-pill-cta">Book Free Demo</a>
       </div>
+
+      <button type="button" id="mobile-menu-toggle" class="wx-burger" aria-label="Toggle navigation"
+        aria-expanded="false">
+        &#8801;
+      </button>
     </div>
   </header>
 
@@ -109,25 +97,11 @@
   <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
     <div>
       <div class="offcanvas-header">
-        <a href="/" class="brand-lockup">
-          <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true">
-            <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))" />
-            <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11"
-              stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-              stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          <div>
-            <div class="brand-title">Crelosia</div>
-            <div class="brand-sub">Clinic Platform</div>
-          </div>
+        <a href="/" class="wx-brand" aria-label="Crelosia Home">
+          <img src="assets/images/crelosia-logo.png" alt="Crelosia Clinic Platform" class="wx-brand-logo-img"
+            style="height: 38px;" />
         </a>
-        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
-          </svg>
-        </button>
+        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">&times;</button>
       </div>
       <nav class="offcanvas-nav mt-5" aria-label="Mobile Primary">
         <a href="/" class="nav-link">Home</a>
@@ -144,352 +118,570 @@
   </aside>
 
   <main>
-    <!-- SECTION 1: ABOUT HERO -->
-    <section class="about-hero section-pad">
-      <div class="container-shell split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-6 space-y-6" data-reveal>
-          <span class="section-eyebrow">About Crelosia</span>
-          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-ink">
-            Practical clinic software built for the <span class="text-plum">teams who run care.</span>
+    <!-- 1. LIGHT CENTERED HERO (CORRECT ORDER: PILL -> H1 -> P -> BUTTONS + BOTTOM CRELOSIA WATERMARK) -->
+    <section class="wx-ab-hero">
+      <div class="wx-shell">
+        <div class="wx-ab-hero-inner">
+          <div class="wx-ab-hero-pill">About Our Cloud Clinic OS</div>
+          <h1 class="wx-ab-h1">
+            Calm, fast software built for modern care by <span class="wx-underline-accent">Crelosia</span>
           </h1>
-          <p class="section-subtitle">
-            We build Crelosia as a single cloud platform serving both Veterinary Hospitals and Human Medical Clinics,
-            so doctors, surgeons, nurses, lab technicians, and owners spend less time wrestling with spreadsheets and
-            more time caring for patients.
+          <p class="wx-ab-lead">
+            Helping veterinary hospitals and human medical clinics retire paper registers, scattered billing tools,
+            and marketplace portals under one clinical workspace.
           </p>
-          <div class="hero-cta-row flex flex-wrap gap-3">
-            <a href="#story" class="btn-primary">Read Our Story</a>
-            <a href="/book-demo" class="btn-secondary">Book a Live Demo</a>
+          <div class="wx-ab-hero-actions">
+            <a href="/book-demo" class="btn-primary">Schedule a Walkthrough &rarr;</a>
+            <a href="#story" class="wx-btn-outline">Read Company Story</a>
           </div>
         </div>
-        <div class="lg:col-span-6" data-reveal="right">
-          <div class="illus-frame shadow-card">
-            <div data-illus="clinic-team"></div>
+      </div>
+
+      <div class="wx-ab-hero-watermark" aria-hidden="true">Crelosia</div>
+    </section>
+
+    <!-- 2. FULL-WIDTH HAIRLINE METRICS STRIP -->
+    <section class="wx-ab-metrics-band">
+      <div class="wx-shell">
+        <div class="wx-ab-metrics-grid">
+          <div class="wx-ab-metric-cell">
+            <div class="wx-ab-metric-val">2 Modes</div>
+            <div class="wx-ab-metric-desc">Veterinary Hospitals &amp; Human OPD Clinics inside one platform</div>
+          </div>
+          <div class="wx-ab-metric-cell">
+            <div class="wx-ab-metric-val">18+</div>
+            <div class="wx-ab-metric-desc">Staff role permissions with individual page toggles &amp; GPS check-in</div>
+          </div>
+          <div class="wx-ab-metric-cell">
+            <div class="wx-ab-metric-val">48 hrs</div>
+            <div class="wx-ab-metric-desc">Onboarding from legacy files to live multi-branch operations</div>
+          </div>
+          <div class="wx-ab-metric-cell">
+            <div class="wx-ab-metric-val">0%</div>
+            <div class="wx-ab-metric-desc">Marketplace commissions or competing ads shown to your patients</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: ORIGIN STORY (FULL QUOTE + CONTEXT) -->
-    <section id="story" class="section-pad">
-      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-        <div class="lg:col-span-5 surface-card p-8 flex flex-col justify-between bg-lilac/35" data-reveal="left">
-          <div class="space-y-4">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-coral">Origin Story</span>
-            <h2 class="text-2xl font-extrabold text-ink">Born inside busy exam rooms in Surat.</h2>
-            <p class="text-sm text-muted leading-relaxed">
-              Watching front-desk coordinators juggle paper files, lab printouts, and manual WhatsApp reminders at our
-              very first veterinary hospital partner showed us that clinics needed one unified system built around real
-              shift handoffs.
-            </p>
-          </div>
-          <div class="pt-6 border-t border-line text-xs font-bold text-plum">Surat &bull; Multi-Branch
-            Ready</div>
-        </div>
-        <div class="lg:col-span-7 surface-card p-8 space-y-5" data-reveal="right">
-          <span class="section-eyebrow">Why We Built Crelosia</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Replacing clunky legacy tools with modern clarity.
-          </h2>
-          <p class="text-muted leading-relaxed">
-            Most clinic software felt like accounting software from the 2000s: crowded tables, disconnected pharmacy
-            stock, and zero automation for pathology printouts or WhatsApp follow-ups.
-          </p>
-          <p class="text-muted leading-relaxed">
-            Crelosia unifies 18+ clinical and hospital management modules into one responsive workspace with a
-            Dedicated X-Ray &amp; DICOM Radiology Suite, Pre-Surgery Consent PDFs, automated OCR lab extraction,
-            18+ granular role permissions with Geo-Fenced GPS attendance, and role-based menus for both veterinary
-            clinics and human medical practices.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: CONTRAST BAND (HEX SHIELD PULSE) -->
-    <section class="contrast-band section-pad">
-      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-7 space-y-4" data-reveal="left">
-          <span
-            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 text-white text-xs font-extrabold uppercase tracking-wider border border-white/20">
-            Brand Identity
+    <!-- 3. CENTERED 8-CHAPTER WINDING S-CURVE STORY (Single Purple Dot + Dotted -> Clean Bold Line on Scroll) -->
+    <section class="wx-ab-snake-band" id="story">
+      <div class="wx-shell">
+        <div class="wx-snake-head">
+          <span class="wx-pill-badge">
+            <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+            Company Story &middot; 8 Clinical Chapters
           </span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The Crelosia Hex Shield Pulse.</h2>
-          <p class="text-white/80 text-base leading-relaxed">
-            Our mark combines a structured hexagonal clinical shield (representing protected patient records, data
-            privacy, and dependable architecture) with an energetic coral pulse wave celebrating living care.
+          <h2 class="wx-h2-display mt-5">
+            How every clinic capability connects across <span class="wx-underline-accent">eight chapters</span>
+          </h2>
+          <p class="mt-4 text-base text-muted leading-relaxed">
+            Follow our journey from front-desk bottlenecks to a complete 18+ module operating system. Scroll down as
+            dotted paths lock into clean bold clinical workflows.
           </p>
         </div>
-        <div class="lg:col-span-5 flex justify-center" data-reveal="right">
-          <div class="p-10 rounded-3xl bg-white/10 border border-white/20 backdrop-blur">
-            <svg class="w-40 h-40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-              aria-label="Crelosia Hex Shield Pulse">
-              <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))"
-                stroke="rgb(var(--c-white) / 0.25)" stroke-width="2" />
-              <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))"
-                stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral anim-pulse-svg"
-                stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
+
+        <!-- Desktop 3-Row S-Curve Snake Stage -->
+        <div class="wx-snake-desktop" id="wx-snake-stage">
+          <div class="wx-sn-seg wx-sn-seg--r1">
+            <div class="wx-sn-dashed-h"></div>
+            <div class="wx-sn-bold-h"></div>
+          </div>
+          <div class="wx-sn-turn wx-sn-turn--right">
+            <div class="wx-sn-turn-dash"></div>
+            <div class="wx-sn-turn-bold"></div>
+          </div>
+          <div class="wx-sn-seg wx-sn-seg--r2">
+            <div class="wx-sn-dashed-h"></div>
+            <div class="wx-sn-bold-h"></div>
+          </div>
+          <div class="wx-sn-turn wx-sn-turn--left">
+            <div class="wx-sn-turn-dash"></div>
+            <div class="wx-sn-turn-bold"></div>
+          </div>
+          <div class="wx-sn-seg wx-sn-seg--r3">
+            <div class="wx-sn-dashed-h"></div>
+            <div class="wx-sn-bold-h"></div>
+          </div>
+
+          <article class="wx-sn-node wx-sn-node--1" data-ch="0.06">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 01</div>
+              <h3 class="wx-sn-title">Private Portal &amp; Queue</h3>
+              <p class="wx-sn-text">Replaced paper appointment diaries with /yourclinic/signup slots &amp; live tokens.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--2" data-ch="0.22">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 02</div>
+              <h3 class="wx-sn-title">Vitals &amp; SOAP EMR</h3>
+              <p class="wx-sn-text">Built weight trends, species logs, UHID/ABHA fields, and rapid clinical notes.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--3" data-ch="0.34">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 03</div>
+              <h3 class="wx-sn-title">Allergy Safety Guard</h3>
+              <p class="wx-sn-text">Added instant conflict banners protecting prescriptions against patient allergies.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--4" data-ch="0.50">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 04</div>
+              <h3 class="wx-sn-title">DICOM X-Ray &amp; Smart Screen</h3>
+              <p class="wx-sn-text">Integrated .dcm windowing, Ortho angles, Vet cardiac VHS &amp; AI film screening.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--5" data-ch="0.68">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 05</div>
+              <h3 class="wx-sn-title">AI OCR &amp; Full History PDF</h3>
+              <p class="wx-sn-text">Auto-parsed CBC/BIO lab sheets with one-click branded Patient 360 PDFs.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--6" data-ch="0.79">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 06</div>
+              <h3 class="wx-sn-title">FEFO Stock &amp; Consent PDFs</h3>
+              <p class="wx-sn-text">Expiry batch pharmacy tracking, partial/split tax receipts &amp; surgical indemnity forms.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--7" data-ch="0.89">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 07</div>
+              <h3 class="wx-sn-title">Grooming &amp; Boarding Stays</h3>
+              <p class="wx-sn-text">Day/Week/Month grooming schedules alongside overnight room &amp; feeding/med logs.</p>
+            </div>
+          </article>
+
+          <article class="wx-sn-node wx-sn-node--8" data-ch="0.97">
+            <div class="wx-sn-dot"></div>
+            <div class="wx-sn-card">
+              <div class="wx-sn-kicker">Chapter 08</div>
+              <h3 class="wx-sn-title">WhatsApp, Roles &amp; Branches</h3>
+              <p class="wx-sn-text">6 Meta WhatsApp workflows, 18+ role page toggles, and Geo-Fenced GPS shifts.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mobile / Tablet Responsive 8-Chapter Scroll Rail (< 1080px) -->
+        <div class="wx-snake-mobile" id="wx-mob-snake">
+          <div class="wx-mob-rail-dash" aria-hidden="true"></div>
+          <div class="wx-mob-rail-bold" aria-hidden="true"></div>
+          <div class="wx-mob-list">
+            <article class="wx-mob-item" data-mch="0.06">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 01</div>
+              <h3 class="wx-sn-title">Private Portal &amp; Queue</h3>
+              <p class="wx-sn-text">Replaced paper diaries with /yourclinic/signup slots &amp; live tokens.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.18">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 02</div>
+              <h3 class="wx-sn-title">Vitals &amp; SOAP EMR</h3>
+              <p class="wx-sn-text">Weight trends, species logs, UHID/ABHA fields, and rapid clinical notes.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.31">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 03</div>
+              <h3 class="wx-sn-title">Allergy Safety Guard</h3>
+              <p class="wx-sn-text">Conflict banners protecting prescriptions against patient allergies.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.44">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 04</div>
+              <h3 class="wx-sn-title">DICOM X-Ray &amp; Smart Screen</h3>
+              <p class="wx-sn-text">Built-in .dcm windowing, Ortho angles, Vet VHS &amp; screening.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.58">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 05</div>
+              <h3 class="wx-sn-title">AI OCR &amp; Full History PDF</h3>
+              <p class="wx-sn-text">Auto-parsed CBC/BIO reports with 1-click Patient 360 PDFs.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.72">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 06</div>
+              <h3 class="wx-sn-title">FEFO Stock &amp; Consent PDFs</h3>
+              <p class="wx-sn-text">Expiry batch tracking, split tax payments &amp; surgical indemnity forms.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.85">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 07</div>
+              <h3 class="wx-sn-title">Grooming &amp; Boarding Stays</h3>
+              <p class="wx-sn-text">Day/Week/Month grooming schedules with overnight suite logs.</p>
+            </article>
+            <article class="wx-mob-item" data-mch="0.96">
+              <span class="wx-mob-dot" aria-hidden="true"></span>
+              <div class="wx-sn-kicker">Chapter 08</div>
+              <h3 class="wx-sn-title">WhatsApp, Roles &amp; Branches</h3>
+              <p class="wx-sn-text">6 Meta WhatsApp workflows, 18+ role toggles &amp; Geo-Fenced GPS shifts.</p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: FOUR CORE PRINCIPLES -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div class="max-w-2xl mb-10 space-y-2" data-reveal>
-          <span class="section-eyebrow">Our Principles</span>
-          <h2 class="section-title">Four product standards we refuse to compromise.</h2>
+    <!-- 4. FOUNDER NOTE EDITORIAL LETTER SHEET (No Photo, Clean Kushang Signature) -->
+    <section class="wx-ab-letter-band" id="founder-note">
+      <div class="wx-shell">
+        <div class="wx-ab-letter-head">
+          <div class="text-xs font-extrabold uppercase tracking-widest text-plum">About</div>
+          <h2 class="wx-h2-display mt-2">Who you&rsquo;ll work with.</h2>
+          <p class="mt-2 text-base text-muted">Meet Crelosia&rsquo;s founder &amp; product architect.</p>
         </div>
-        <div class="stats-grid-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="about-value-card" data-reveal>
-            <div class="text-lg font-extrabold text-plum mb-2">Clinical Clarity</div>
-            <p class="text-sm text-muted">Clean typography and calm contrast engineered for busy 12-hour OPD shifts.</p>
+
+        <article class="wx-ab-letter-sheet">
+          <div class="wx-ab-letter-greet">Hello</div>
+          <div class="wx-ab-letter-intro">
+            I&rsquo;m Kushang Tanawala <span>(the builder behind Crelosia)</span>
           </div>
-          <div class="about-value-card" data-reveal data-delay="70">
-            <div class="text-lg font-extrabold text-coral mb-2">Zero Bloat</div>
-            <p class="text-sm text-muted">Role-scoped defaults across 18+ Veterinary &amp; Human roles plus staff-wise
-              page toggles keep teams fast and focused.
+
+          <div class="wx-ab-letter-body">
+            <p>
+              I started Crelosia because too many busy veterinary hospitals and out patient clinics are stuck using slow,
+              crowded software built like 2000s accounting tables. The doctors work hard. The front desk works hard. The
+              tools shouldn&rsquo;t slow them down.
+            </p>
+            <p>
+              Working side by side with practicing vets, surgeons, and OPD teams taught us what actually matters during a
+              12-hour shift: clean SOAP charting, zero-click allergy warnings, a built-in DICOM X-Ray viewer, automatic
+              OCR for lab reports, and clean tax-ready checkouts.
+            </p>
+            <p>
+              Just as important, clinics deserve to own their patient relationships. Every hospital on Crelosia gets its
+              own private online booking link and connects its own official Meta WhatsApp sender, with zero marketplace
+              ads competing next to your brand.
+            </p>
+            <p>
+              Direct product support, 48-hour guided setup, and software built to save doctors time on every visit.
             </p>
           </div>
-          <div class="about-value-card" data-reveal data-delay="140">
-            <div class="text-lg font-extrabold text-plum mb-2">Data Ownership</div>
-            <p class="text-sm text-muted">Your medical histories, lab PDFs, and invoices always remain 100% yours.</p>
+
+          <img src="assets/images/kushang-signature.png" alt="Kushang signature" class="wx-ab-letter-sig" width="210"
+            height="64" />
+
+          <div class="wx-ab-letter-foot">
+            <a href="/book-demo" class="wx-ab-talk-btn">Let&rsquo;s Talk &rarr;</a>
+            <div class="wx-ab-connect-group">
+              <div class="wx-ab-connect-lbl">Let&rsquo;s Connect</div>
+              <div class="wx-ab-connect-links">
+                <a href="https://wa.me/919023918382" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="mailto:kushang24.official@gmail.com">Email</a>
+                <a href="/features">Features</a>
+                <a href="/solutions">Solutions</a>
+              </div>
+            </div>
           </div>
-          <div class="about-value-card" data-reveal data-delay="210">
-            <div class="text-lg font-extrabold text-plum mb-2">Built With Vets</div>
-            <p class="text-sm text-muted">Every dosage shortcut, boarding checklist, and OCR template is vet-reviewed.
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. FIRST SPECIALTY SECTION: DIAGNOSTICS & HUMAN OPD (Content Left + Image Right) -->
+    <section class="wx-ab-ev-band" id="diagnostics-opd">
+      <div class="wx-shell">
+        <div class="wx-ab-ev-grid">
+          <div>
+            <span class="wx-pill-badge">
+              <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+              Diagnostics &amp; Human OPD
+            </span>
+            <h2 class="wx-h2-display mt-5">
+              Precision beside the <span class="wx-underline-accent">consultation desk</span>
+            </h2>
+
+            <div class="wx-ab-ev-list">
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">01</div>
+                <div>
+                  <div class="wx-ab-ev-title">DICOM X-Ray Lightbox</div>
+                  <div class="wx-ab-ev-sub">Built-in .dcm viewer with Bone, Lung, Soft Tissue &amp; Negative Invert windowing modes.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">02</div>
+                <div>
+                  <div class="wx-ab-ev-title">AI Lab OCR Extraction</div>
+                  <div class="wx-ab-ev-sub">Upload scanned CBC or BIO sheets to extract structured lab values and range flags automatically.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">03</div>
+                <div>
+                  <div class="wx-ab-ev-title">UHID, ABHA &amp; Allergy Safety</div>
+                  <div class="wx-ab-ev-sub">Seven-vital clinical records &amp; trends paired with instant medicine allergy banners on every prescription.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">04</div>
+                <div>
+                  <div class="wx-ab-ev-title">Consent PDFs &amp; Split Billing</div>
+                  <div class="wx-ab-ev-sub">Clinic-branded pre-surgery consent forms alongside split invoice checkouts at the front desk.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wx-ab-ev-visual">
+            <div class="wx-ab-ev-frame">
+              <img src="assets/images/about-nurse-tablet.webp"
+                alt="Clinician reviewing diagnostic scans on a tablet beside a patient" loading="lazy" />
+            </div>
+            <div class="wx-ab-ev-circle-badge">
+              <div class="wx-ab-ev-circle-big">18+</div>
+              <div class="wx-ab-ev-circle-sub">modules on one clinical desk</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECOND SPECIALTY SECTION: VETERINARY HOSPITALS (Image Left + Content Right) -->
+    <section class="wx-ab-ev-band is-tinted" id="veterinary-hospitals">
+      <div class="wx-shell">
+        <div class="wx-ab-ev-grid is-img-left">
+          <div>
+            <span class="wx-pill-badge">
+              <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+              Veterinary Hospitals
+            </span>
+            <h2 class="wx-h2-display mt-5">
+              Co-refined with <span class="wx-underline-accent">veterinary teams</span>
+            </h2>
+
+            <div class="wx-ab-ev-list">
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">01</div>
+                <div>
+                  <div class="wx-ab-ev-title">Multi-Pet Parent Accounts</div>
+                  <div class="wx-ab-ev-sub">Manage species, breed weight histories, microchip IDs, and shared family billing cleanly.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">02</div>
+                <div>
+                  <div class="wx-ab-ev-title">Ortho &amp; Cardiac VHS Tools</div>
+                  <div class="wx-ab-ev-sub">On-film fracture rulers, 3-point angle tools, Vet cardiac VHS, and pre/post-op X-ray compares.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">03</div>
+                <div>
+                  <div class="wx-ab-ev-title">Grooming &amp; Boarding Suites</div>
+                  <div class="wx-ab-ev-sub">Day/Week/Month grooming schedules, boarding kennel logs &amp; 1-tap WhatsApp pickup alerts.</div>
+                </div>
+              </div>
+              <div class="wx-ab-ev-row">
+                <div class="wx-ab-ev-num">04</div>
+                <div>
+                  <div class="wx-ab-ev-title">Vaccines &amp; Consent PDFs</div>
+                  <div class="wx-ab-ev-sub">Automated booster recall reminders and clinic-branded surgical indemnity certificates for your practice.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wx-ab-ev-visual">
+            <div class="wx-ab-ev-frame">
+              <img src="assets/images/about-vet-exam.webp"
+                alt="Veterinarian comforting and examining a canine patient in clinic" loading="lazy" />
+            </div>
+            <div class="wx-ab-ev-circle-badge">
+              <div class="wx-ab-ev-circle-big">2x</div>
+              <div class="wx-ab-ev-circle-sub">faster hospital shift handoffs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WORK WITH US BAND (Soft Purple Surface, Content Only, Clean White + Pill CTAs) -->
+    <section class="wx-ab-work-band">
+      <div class="wx-shell">
+        <div>
+          <span class="wx-pill-badge">
+            <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+            Work With Us
+          </span>
+        </div>
+
+        <div class="wx-ab-work-cols">
+          <div class="wx-ab-work-col">
+            <h2 class="wx-ab-work-title">Onboard Your<br />Clinic Desk</h2>
+            <p class="wx-ab-work-copy">
+              Switch within 48 hours with guided role setup, DICOM X-Ray workflows, AI OCR lab parsing, and zero lead
+              leakage on your private /portal link.
             </p>
+            <a href="/book-demo" class="wx-ab-work-btn">Book Live Demo <span>+</span></a>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- SECTION 5: SCROLL-ANIMATED MILESTONES -->
-    <section class="section-pad bg-surface border-y border-line">
-      <div class="container-shell">
-        <div class="max-w-2xl mb-8 space-y-2" data-reveal>
-          <span class="section-eyebrow">Evolution</span>
-          <h2 class="section-title">From a single hospital tool to a multi-branch cloud OS.</h2>
-        </div>
-        <div class="h-1.5 rounded-full bg-line overflow-hidden mb-8 hidden md:block">
-          <div class="h-full bg-gradient-to-r from-plum via-iris to-coral" data-scroll-bar style="--bar-target: 100%;">
-          </div>
-        </div>
-        <div class="bento-grid-3 grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="surface-card p-6" data-reveal>
-            <div class="flex items-center gap-3 mb-3">
-              <span class="about-milestone-dot"></span>
-              <span class="text-xs font-extrabold uppercase tracking-wider text-muted">Phase 01</span>
-            </div>
-            <h3 class="font-extrabold text-ink text-lg">Veterinary EMR &amp; Billing</h3>
-            <p class="text-sm text-muted mt-1">Delivered fast pet &amp; owner profiles, appointments, e-prescription
-              PDFs, and GST invoicing.</p>
-          </div>
-          <div class="surface-card p-6" data-reveal data-delay="90">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="about-milestone-dot"></span>
-              <span class="text-xs font-extrabold uppercase tracking-wider text-muted">Phase 02</span>
-            </div>
-            <h3 class="font-extrabold text-ink text-lg">OCR Labs, Grooming &amp; Boarding</h3>
-            <p class="text-sm text-muted mt-1">Launched optical lab parsing, suite boarding logs, grooming queues, and
-              multi-branch sync.</p>
-          </div>
-          <div class="surface-card p-6" data-reveal data-delay="180">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="about-milestone-dot"></span>
-              <span class="text-xs font-extrabold uppercase tracking-wider text-muted">Phase 03</span>
-            </div>
-            <h3 class="font-extrabold text-ink text-lg">Unified Veterinary &amp; Human Clinic OS</h3>
-            <p class="text-sm text-muted mt-1">Expanded with human medical workflows, Dedicated X-Ray &amp; DICOM
-              Radiology, Pre-Surgery Consent PDFs, Geo-Fenced GPS attendance, Online Patient Portal, and 5 WhatsApp
-              workflows.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 6: PLATFORM CRAFTSMANSHIP -->
-    <section class="section-pad">
-      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-6" data-reveal="left">
-          <div class="illus-frame">
-            <div data-illus="hero-platform"></div>
-          </div>
-        </div>
-        <div class="lg:col-span-6 space-y-5" data-reveal="right">
-          <span class="section-eyebrow">Built for Speed</span>
-          <h2 class="section-title">Fast clinical screens designed for zero waiting-room bottlenecks.</h2>
-          <p class="section-subtitle">
-            Every click (from locating a patient record and printing an e-prescription to scanning a lab sheet and
-            issuing a GST invoice) is tuned for real-world hospital speed across desktops, tablets, and mobile devices.
-          </p>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1.5 rounded-lg bg-surface border border-line text-xs font-bold text-ink">DICOM
-              Radiology Suite</span>
-            <span class="px-3 py-1.5 rounded-lg bg-surface border border-line text-xs font-bold text-ink">Pre-Surgery
-              Consent PDFs</span>
-            <span class="px-3 py-1.5 rounded-lg bg-surface border border-line text-xs font-bold text-ink">Automated Lab
-              OCR</span>
-            <span class="px-3 py-1.5 rounded-lg bg-surface border border-line text-xs font-bold text-ink">Geo-Fenced GPS
-              Attendance</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 7: LEADERSHIP & TEAM -->
-    <section class="section-pad bg-surface border-y border-line">
-      <div class="container-shell">
-        <div class="text-center max-w-2xl mx-auto mb-12 space-y-2" data-reveal>
-          <span class="section-eyebrow">People Behind Crelosia</span>
-          <h2 class="section-title">Founder &amp; Product Architect.</h2>
-        </div>
-        <div class="max-w-md mx-auto">
-          <div class="about-team-card hv-lift text-center" data-reveal>
-            <div
-              class="w-20 h-20 rounded-2xl bg-lilac text-plum font-extrabold text-2xl flex items-center justify-center mx-auto mb-4">
-              KT</div>
-            <h3 class="text-xl font-extrabold text-ink">Kushang Tanawala</h3>
-            <div class="text-xs text-coral font-bold mt-1 uppercase tracking-wider">Founder &amp; Product Architect
-            </div>
-            <p class="text-sm text-muted mt-3 leading-relaxed">Architecting Crelosia Clinic OS, unifying veterinary EMR,
-              human OPD clinics, AI lab OCR, pharmacy inventory, boarding, grooming, and multi-branch clinic operations.
+          <div class="wx-ab-work-col">
+            <h2 class="wx-ab-work-title">Implementation<br />Partnerships</h2>
+            <p class="wx-ab-work-copy">
+              Partner with Crelosia to help veterinary hospitals, diagnostic centers, and out patient clinics modernize EMR,
+              pharmacy batches, and tax billing.
             </p>
+            <a href="/book-demo" class="wx-ab-work-btn">Partner With Us <span>+</span></a>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- SECTION 8: ADVISORY & COMMUNITY -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div class="surface-card p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center" data-reveal>
-          <div class="lg:col-span-7 space-y-3">
-            <span class="section-eyebrow">Clinical Advisory Board</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Co-designed alongside working surgeons, lab
-              technicians &amp; clinic managers.</h2>
-            <p class="text-sm sm:text-base text-muted">Every shortcut, dosage template, and boarding checklist is
-              field-tested inside active animal hospitals before shipping to the platform.</p>
-          </div>
-          <div class="lg:col-span-5 flex flex-wrap gap-3 lg:justify-end">
-            <span class="px-4 py-2 rounded-xl bg-lilac text-plum font-bold text-sm">Hospital Field-Tested</span>
-            <span class="px-4 py-2 rounded-xl bg-coral/15 text-coral font-bold text-sm">Monthly Feature Sprints</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 9: CAREERS & PARTNERS -->
-    <section class="section-pad bg-surface border-t border-line">
-      <div class="container-shell cards-grid-2 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="surface-card p-7 hv-lift" data-reveal>
-          <span class="text-xs font-extrabold uppercase tracking-wider text-plum">Careers</span>
-          <h3 class="text-xl font-extrabold text-ink mt-2">Build healthcare software that feels calm.</h3>
-          <p class="text-sm text-muted mt-2">We welcome product engineers, clinical UI designers, and hospital
-            onboarding specialists.</p>
-          <a href="/book-demo" class="btn-secondary btn-sm mt-5">Reach Out &rarr;</a>
-        </div>
-        <div class="surface-card p-7 hv-lift" data-reveal data-delay="90">
-          <span class="text-xs font-extrabold uppercase tracking-wider text-coral">Implementation Partners</span>
-          <h3 class="text-xl font-extrabold text-ink mt-2">Deploy Crelosia for clinics in your region.</h3>
-          <p class="text-sm text-muted mt-2">Partner with us to help veterinary networks modernize diagnostics,
-            pharmacy, and billing.</p>
-          <a href="/book-demo" class="btn-secondary btn-sm mt-5">Become a Partner &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 10: ABOUT CTA -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div
-          class="brand-gradient-bg rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-card"
-          data-reveal="scale">
-          <div class="space-y-2">
-            <h2 class="text-2xl sm:text-3xl font-extrabold">Want to see Crelosia running live?</h2>
-            <p class="text-white/85 text-sm sm:text-base">Schedule a personal walkthrough with our product team today.
+          <div class="wx-ab-work-col">
+            <h2 class="wx-ab-work-title">Engineering &amp;<br />Product Craft</h2>
+            <p class="wx-ab-work-copy">
+              Collaborate directly with our founding team to design fast, calm interfaces built specifically for Indian
+              doctors, nurses, and staff teams.
             </p>
+            <a href="mailto:kushang24.official@gmail.com" class="wx-ab-work-btn">Email Founder <span>+</span></a>
           </div>
-          <a href="/book-demo"
-            class="px-6 py-3.5 rounded-full bg-white text-ink font-semibold text-sm shadow-soft hover:bg-canvas active:scale-[0.97] transition">Book
-            Live Demo &rarr;</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- COMMON FOOTER -->
-  <footer class="site-footer">
-    <div class="container-shell">
-      <div class="footer-grid">
-        <div>
-          <a href="/" class="brand-lockup mb-4">
-            <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-              <defs>
-                <linearGradient id="ftr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="var(--color-primary)" />
-                  <stop offset="100%" stop-color="var(--color-accent)" />
-                </linearGradient>
-              </defs>
-              <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#ftr-logo-grad)" />
-              <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))"
-                stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-                stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <div>
-              <div class="brand-title">Crelosia</div>
-              <div class="brand-sub">Clinic Platform</div>
-            </div>
-          </a>
-          <p class="text-sm text-muted leading-relaxed max-w-xs">
-            Unified cloud clinic management software for veterinary hospitals, multi-branch care centers, and modern
-            medical practices.
-          </p>
-        </div>
-        <div>
-          <h3 class="footer-heading">Platform</h3>
-          <ul class="footer-links">
-            <li><a href="/" class="footer-link">Home Overview</a></li>
-            <li><a href="/features" class="footer-link">All Features</a></li>
-            <li><a href="/solutions" class="footer-link">Practice Solutions</a></li>
-            <li><a href="/book-demo" class="footer-link">Book a Demo</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="footer-heading">Company</h3>
-          <ul class="footer-links">
-            <li><a href="/about" class="footer-link">About Crelosia</a></li>
-            <li><a href="/about#story" class="footer-link">Our Story</a></li>
-            <li><a href="/book-demo#faq" class="footer-link">Technical FAQ</a></li>
-            <li><a href="sitemap.xml" class="footer-link">Sitemap</a></li>
-          </ul>
-        </div>
-        <div class="footer-col-contact">
-          <h3 class="footer-heading">Flagship Clinic Desk</h3>
-          <ul class="footer-links">
-            <li class="text-sm text-muted">Surat, Gujarat</li>
-            <li><a href="tel:+919023918382" class="footer-link">+91 90239 18382</a></li>
-            <li><a href="mailto:kushang24.official@gmail.com" class="footer-link">kushang24.official@gmail.com</a></li>
-          </ul>
-          <div class="flex items-center gap-2.5 mt-4">
-            <a href="/book-demo" class="social-pill" aria-label="Demo: Book Live Demo">Demo</a>
-            <a href="/about" class="social-pill" aria-label="Team: About Crelosia">Team</a>
-            <a href="/features" class="social-pill" aria-label="Docs: All Features">Docs</a>
+  <!-- COMMON WAVE FOOTER -->
+  <footer class="wx-footer-wave">
+    <div class="wx-shell">
+      <div class="wx-footer-main-grid">
+        <div class="wx-collar-badge-wrap">
+          <div class="wx-collar-ring" aria-hidden="true"></div>
+          <div class="wx-collar-disc">
+            <img src="assets/images/crelosia-logo-white.png" alt="Crelosia" class="wx-collar-logo" />
+            <span class="wx-collar-label">Clinic Support Desk</span>
+            <a href="tel:+919023918382" class="wx-collar-phone">+91 90239 18382</a>
+            <a href="mailto:kushang24.official@gmail.com" class="wx-collar-mail">kushang24.official@gmail.com</a>
+            <div class="wx-collar-addr">India</div>
           </div>
         </div>
+
+        <div class="wx-footer-cols">
+          <div>
+            <div class="wx-footer-col-title">Platform</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/">Overview</a></li>
+              <li><a href="/features">All 18+ Modules</a></li>
+              <li><a href="/features#dicom-emr">DICOM X-Ray Suite</a></li>
+              <li><a href="/features#portal">Patient Portal</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="wx-footer-col-title">Solutions</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/solutions#veterinary">Veterinary Hospitals</a></li>
+              <li><a href="/solutions#human">Human OPD Clinics</a></li>
+              <li><a href="/solutions#branch-oversight">Multi-Branch HQ</a></li>
+              <li><a href="/about">About Crelosia</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="wx-footer-col-title">Support</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/book-demo">Book Free Demo</a></li>
+              <li><a href="https://wa.me/919023918382" target="_blank" rel="noopener noreferrer">WhatsApp Desk</a></li>
+              <li><a href="mailto:kushang24.official@gmail.com">Email Team</a></li>
+              <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="wx-footer-hours-title">Onboarding &amp; Support</div>
+          <div class="wx-footer-hours-row">
+            <span>Guided Setup</span>
+            <strong>Within 48 Hours</strong>
+          </div>
+          <div class="wx-footer-hours-row">
+            <span>Support</span>
+            <strong>WhatsApp &amp; Phone</strong>
+          </div>
+
+          <a href="/book-demo" class="wx-footer-afterhours">
+            <span>Book a 20-minute live tour</span>
+            <strong>+91 90239 18382 &rarr;</strong>
+          </a>
+        </div>
       </div>
-      <div class="footer-bottom text-xs text-muted">
+
+      <div class="wx-footer-bottom-bar">
         <span>&copy; 2026 Crelosia Clinic Platform. All rights reserved.</span>
-        <span>Veterinary &amp; Human Hospital Management OS</span>
+        <span>Veterinary Hospitals &middot; Human Medical Clinics &middot; Built in India</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/illustrations.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      function clamp01(v) {
+        return Math.max(0, Math.min(1, v));
+      }
+
+      function segProgress(p, start, end) {
+        return clamp01((p - start) / (end - start));
+      }
+
+      /* 1. 8-Chapter S-Curve Winding Path: Starts Dotted, Turns Clean Bold Line on Scroll */
+      const snakeStage = document.getElementById('wx-snake-stage');
+      const desktopNodes = Array.from(document.querySelectorAll('#wx-snake-stage .wx-sn-node'));
+      const mobSnake = document.getElementById('wx-mob-snake');
+      const mobItems = Array.from(document.querySelectorAll('#wx-mob-snake .wx-mob-item'));
+
+      function updateSnakeOnScroll() {
+        const vh = window.innerHeight || 900;
+
+        if (snakeStage && window.innerWidth >= 1080) {
+          const rect = snakeStage.getBoundingClientRect();
+          const startY = vh * 0.78;
+          const endY = -rect.height * 0.18;
+          const p = clamp01((startY - rect.top) / (startY - endY));
+
+          snakeStage.style.setProperty('--s1', segProgress(p, 0.00, 0.28).toFixed(3));
+          snakeStage.style.setProperty('--t1', segProgress(p, 0.28, 0.42).toFixed(3));
+          snakeStage.style.setProperty('--s2', segProgress(p, 0.42, 0.62).toFixed(3));
+          snakeStage.style.setProperty('--t2', segProgress(p, 0.62, 0.75).toFixed(3));
+          snakeStage.style.setProperty('--s3', segProgress(p, 0.75, 1.00).toFixed(3));
+
+          desktopNodes.forEach(function (node) {
+            const thresh = parseFloat(node.getAttribute('data-ch') || '0');
+            node.classList.toggle('is-done', p >= thresh);
+          });
+        }
+
+        if (mobSnake && window.innerWidth < 1080) {
+          const rect = mobSnake.getBoundingClientRect();
+          const startY = vh * 0.80;
+          const endY = -rect.height * 0.25;
+          const p = clamp01((startY - rect.top) / (startY - endY));
+          mobSnake.style.setProperty('--mob-p', p.toFixed(3));
+          mobItems.forEach(function (item) {
+            const thresh = parseFloat(item.getAttribute('data-mch') || '0');
+            item.classList.toggle('is-done', p >= thresh);
+          });
+        }
+      }
+
+      function onAboutScroll() {
+        updateSnakeOnScroll();
+      }
+
+      window.addEventListener('scroll', onAboutScroll, { passive: true });
+      window.addEventListener('resize', onAboutScroll, { passive: true });
+      onAboutScroll();
+    })();
+  </script>
 </body>
 
 </html>

@@ -250,16 +250,16 @@
     }, 3600);
   }
 
-  /* ---------- Translucent Header & 1:1 Draggable Mobile Sheet Drawer ---------- */
+  /* ---------- Waymark Floating Pill Scroll Header & 1:1 Draggable Mobile Sheet Drawer ---------- */
   function initHeaderAndScroll() {
-    const header = document.querySelector('.site-header');
+    const header = document.querySelector('.wx-header, .site-header');
     const toggleBtn = document.getElementById('mobile-menu-toggle');
     const closeBtn = document.getElementById('mobile-menu-close');
     const drawer = document.getElementById('mobile-drawer');
     const backdrop = document.getElementById('offcanvas-backdrop');
 
     const onScroll = function () {
-      if (header) header.classList.toggle('is-scrolled', window.scrollY > 10);
+      if (header) header.classList.toggle('is-scrolled', window.scrollY > 18);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });

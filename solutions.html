@@ -20,8 +20,13 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/crelosia-icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  </noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -43,65 +48,47 @@
   </script>
   <link rel="stylesheet" href="assets/css/tailwind.css" />
   <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
   <link rel="stylesheet" href="assets/css/solutions.css" />
   <link rel="stylesheet" href="assets/css/media.css" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZ7N8T1P8F"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-NZ7N8T1P8F');
   </script>
 </head>
 
-<body>
-  <!-- COMMON HEADER -->
-  <header class="site-header">
-    <div class="container-shell site-header-inner">
-      <a href="/" class="brand-lockup">
-        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true">
-          <defs>
-            <linearGradient id="hdr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="var(--color-primary)" />
-              <stop offset="100%" stop-color="var(--color-accent)" />
-            </linearGradient>
-          </defs>
-          <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#hdr-logo-grad)" />
-          <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11"
-            stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-            stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <div>
-          <div class="brand-title">Crelosia</div>
-          <div class="brand-sub">Clinic Platform</div>
-        </div>
+<body class="wx-page wx-sol-page">
+  <!-- COMMON SITE HEADER -->
+  <header class="wx-header">
+    <div class="wx-header-inner">
+      <a href="/" class="wx-brand" aria-label="Crelosia Home">
+        <img src="assets/images/crelosia-logo.png" alt="Crelosia Clinic Platform" class="wx-brand-logo-img"
+          width="172" height="46" />
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/" class="nav-link">Home</a>
-        <a href="/features" class="nav-link">Features</a>
-        <a href="/solutions" class="nav-link is-active">Solutions</a>
-        <a href="/about" class="nav-link">About</a>
-        <a href="/book-demo" class="nav-link">Book Demo</a>
+      <nav class="wx-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/features">Features</a>
+        <a href="/solutions" class="is-active">Solutions</a>
+        <a href="/about">About</a>
+        <a href="/book-demo">Book Demo</a>
       </nav>
 
-      <div class="header-actions">
-        <a href="/book-demo" class="btn-primary btn-sm header-desktop-cta">
-          Book Demo
-          <svg class="w-4 h-4 hv-slide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-            <path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-        <button type="button" id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation"
-          aria-expanded="false">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
-          </svg>
-        </button>
+      <div class="wx-header-actions">
+        <a href="https://wa.me/919023918382?text=Hi%20Crelosia%20team%2C%20I%27d%20like%20to%20schedule%20a%20live%20demo%20for%20our%20clinic%2Fhospital."
+          target="_blank" rel="noopener noreferrer"
+          class="text-sm font-bold text-plum hover:underline">WhatsApp Demo</a>
+        <a href="/book-demo" class="wx-pill-cta">Book Free Demo</a>
       </div>
+
+      <button type="button" id="mobile-menu-toggle" class="wx-burger" aria-label="Toggle navigation"
+        aria-expanded="false">
+        &#8801;
+      </button>
     </div>
   </header>
 
@@ -109,25 +96,11 @@
   <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
     <div>
       <div class="offcanvas-header">
-        <a href="/" class="brand-lockup">
-          <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true">
-            <rect x="4" y="4" width="92" height="92" rx="24" fill="rgb(var(--c-plum))" />
-            <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))" stroke-width="11"
-              stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-              stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          <div>
-            <div class="brand-title">Crelosia</div>
-            <div class="brand-sub">Clinic Platform</div>
-          </div>
+        <a href="/" class="wx-brand" aria-label="Crelosia Home">
+          <img src="assets/images/crelosia-logo.png" alt="Crelosia Clinic Platform" class="wx-brand-logo-img"
+            style="height: 38px;" />
         </a>
-        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
-          </svg>
-        </button>
+        <button type="button" id="mobile-menu-close" class="offcanvas-close-btn" aria-label="Close navigation">&times;</button>
       </div>
       <nav class="offcanvas-nav mt-5" aria-label="Mobile Primary">
         <a href="/" class="nav-link">Home</a>
@@ -144,287 +117,415 @@
   </aside>
 
   <main>
-    <!-- SECTION 1: SOLUTIONS HERO -->
-    <section class="solutions-hero section-pad">
-      <div class="container-shell split-grid-2 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-6 space-y-6" data-reveal>
-          <span class="section-eyebrow">Built For Every Practice Size</span>
-          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-ink">
-            Clinic &amp; hospital software that <span class="text-plum">scales across your branches.</span>
-          </h1>
-          <p class="section-subtitle">
-            Built seamlessly for both Veterinary Hospitals and Human Medical Clinics from a single cloud platform,
-            Crelosia configures cleanly around your 18+ team roles, Geo-Fenced GPS attendance, Dedicated DICOM
-            Radiology Suite, Pre-Surgery Consent PDFs, and Online Patient Portal.
-          </p>
-          <div class="hero-cta-row flex flex-wrap gap-4">
-            <a href="#roles-matrix" class="btn-primary">Explore Role Workspaces</a>
-            <a href="/book-demo" class="btn-secondary">Request Tailored Demo</a>
-          </div>
-        </div>
-        <div class="lg:col-span-6" data-reveal="right">
-          <div class="illus-frame shadow-card">
-            <div data-illus="multi-branch"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 2: 4 PRACTICE TYPES BENTO GRID -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div class="max-w-2xl mb-10 space-y-3" data-reveal>
-          <span class="section-eyebrow">Practice Blueprints</span>
-          <h2 class="section-title">Designed for four core clinic environments.</h2>
-        </div>
-
-        <div class="cards-grid-2 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <article class="surface-card p-8 hv-lift space-y-4" data-reveal>
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-lilac text-plum text-xs font-extrabold">01 &bull; Solo &amp;
-                Boutique Clinics</span>
-              <span class="text-xs font-bold text-muted">48h Setup</span>
-            </div>
-            <h3 class="text-2xl font-extrabold text-ink">Neighborhood Veterinary Clinics</h3>
-            <p class="text-sm text-muted leading-relaxed">Replace paper registers and spreadsheet chaos. Check in
-              patients, track weights &amp; boosters, print digital e-prescriptions, and settle GST invoices in under
-              two minutes per visit.</p>
-            <div class="pt-3 border-t border-line flex flex-wrap gap-2 text-xs font-bold text-ink/80">
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Day / Week / Month Scheduler</span>
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Auto Vaccine &amp; Slot Reminders</span>
-            </div>
-          </article>
-
-          <article class="surface-card p-8 hv-lift space-y-4" data-reveal data-delay="80">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-coral/15 text-coral text-xs font-extrabold">02 &bull; Multi-Branch
-                Hospitals</span>
-              <span class="text-xs font-bold text-muted">Owner Console</span>
-            </div>
-            <h3 class="text-2xl font-extrabold text-ink">Multi-City Animal Hospitals</h3>
-            <p class="text-sm text-muted leading-relaxed">Centralize operations across multiple branches, such as your
-              hub and satellite clinics, with branch limits, consolidated revenue charts, and per-branch
-              staff rosters.</p>
-            <div class="pt-3 border-t border-line flex flex-wrap gap-2 text-xs font-bold text-ink/80">
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Branch Analytics</span>
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Role-Scoped Access</span>
-            </div>
-          </article>
-
-          <article class="surface-card p-8 hv-lift space-y-4" data-reveal>
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-lilac text-plum text-xs font-extrabold">03 &bull; Pet
-                Hospitality</span>
-              <span class="text-xs font-bold text-muted">Suites &amp; Studio</span>
-            </div>
-            <h3 class="text-2xl font-extrabold text-ink">Grooming &amp; Boarding Lounges</h3>
-            <p class="text-sm text-muted leading-relaxed">Manage kennel occupancy, feeding instructions, medicated
-              baths, and coat styling packages right alongside each pet's vaccination &amp; allergy history.</p>
-            <div class="pt-3 border-t border-line flex flex-wrap gap-2 text-xs font-bold text-ink/80">
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Suite Calendar</span>
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">WhatsApp Pickup Ping</span>
-            </div>
-          </article>
-
-          <article class="surface-card p-8 hv-lift space-y-4" data-reveal data-delay="80">
-            <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-lilac text-plum text-xs font-extrabold">04 &bull; Radiology, Pathology &amp; Pharmacy</span>
-              <span class="text-xs font-bold text-muted">DICOM + AI OCR</span>
-            </div>
-            <h3 class="text-2xl font-extrabold text-ink">X-Ray Radiology Suites, Labs &amp; Dispensaries</h3>
-            <p class="text-sm text-muted leading-relaxed">Run Ordered &rarr; X-Ray Taken &rarr; Radiologist Review &rarr;
-              Reported workflows with built-in DICOM (.dcm) Bone/Lung/Soft Tissue windowing, Ortho/Vet VHS measurements,
-              Pre/Post-Op comparison, Smart Radiograph Screening, AI Lab OCR, and expiry-tracked pharmacy stock.
-            </p>
-            <div class="pt-3 border-t border-line flex flex-wrap gap-2 text-xs font-bold text-ink/80">
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">DICOM X-Ray + AI OCR</span>
-              <span class="px-2.5 py-1 rounded-lg bg-canvas border border-line">Radiology &amp; Stock Alerts</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: DUAL MODE COMPARISON TABLE -->
-    <section class="solution-band-tint section-pad">
-      <div class="container-shell">
-        <div class="max-w-2xl mb-8 space-y-2" data-reveal>
-          <span class="section-eyebrow">Dual Clinic Mode</span>
-          <h2 class="section-title">Adaptable for both Veterinary Hospitals &amp; Human OPD Clinics.</h2>
-          <p class="section-subtitle">Crelosia automatically switches terminology, clinical templates, and active
-            modules based on your clinic profile.</p>
-        </div>
-        <div class="surface-card overflow-hidden table-scroll-wrap" data-reveal>
-          <table class="solution-compare-table">
-            <thead>
-              <tr>
-                <th>Platform Dimension</th>
-                <th>Veterinary Hospital Mode</th>
-                <th>Human Specialty Clinic Mode</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="font-bold text-ink">Primary Records</td>
-                <td>Pets linked to Pet Owner households (species, breed, microchip, allergies)</td>
-                <td>UHID &amp; ABHA ID Record Storage with linked household contacts &amp; allergies</td>
-              </tr>
-              <tr>
-                <td class="font-bold text-ink">Clinical Roles (18+)</td>
-                <td>Veterinarian, Surgeon, Veterinary Nurse, Lab Tech, Groomer, Boarding Staff, Manager</td>
-                <td>Doctor, Specialist, Surgeon, Staff Nurse, Lab Tech, Pharmacist, Accountant, Manager</td>
-              </tr>
-              <tr>
-                <td class="font-bold text-ink">Department Modules</td>
-                <td>OPD Scheduler, Visit Files, SOAP EMR, Surgery Consent PDFs, DICOM X-Ray &amp; Vet VHS, AI Lab OCR,
-                  Pharmacy, Grooming &amp; Boarding</td>
-                <td>OPD Scheduler, Visit Files, SOAP EMR, Pre-Surgery Consent PDFs, DICOM X-Ray &amp; Ortho Tools, AI Lab
-                  OCR, Pharmacy &amp; Split Billing</td>
-              </tr>
-              <tr>
-                <td class="font-bold text-ink">Reports, Consent &amp; PDFs</td>
-                <td>Full Pet History PDF, Branded Radiology PDFs, Vet Pre-Surgery Risk &amp; Indemnity PDFs, travel &amp;
-                  vaccine certificates</td>
-                <td>Full Patient History PDF, Branded Radiology PDFs, Human Pre-Surgery Consent &amp; Indemnity PDFs,
-                  OPD fitness certificates</td>
-              </tr>
-              <tr>
-                <td class="font-bold text-ink">Patient Self-Service</td>
-                <td>Clinic-scoped signup (<code>/yourclinic/signup</code>) &amp; Patient Portal (<code>/portal</code>)
-                </td>
-                <td>Hospital-scoped signup (<code>/yourclinic/signup</code>) &amp; Patient Portal (<code>/portal</code>)
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: STICKY MULTI-BRANCH ARCHITECTURE -->
-    <section class="section-pad">
-      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-        <div class="lg:col-span-5 sticky-panel space-y-5" data-reveal="left">
-          <span class="section-eyebrow">Multi-Branch Oversight</span>
-          <h2 class="section-title">Run every hospital branch smoothly from one owner hub.</h2>
-          <p class="section-subtitle">Configure branch-level phone numbers, addresses, active status, and module limits
-            without maintaining separate software accounts.</p>
-          <div class="illus-frame">
-            <div data-illus="analytics-growth"></div>
-          </div>
-        </div>
-        <div class="lg:col-span-7 space-y-5">
-          <div class="surface-card p-7 hv-lift space-y-3" data-reveal>
-            <div class="flex items-center justify-between">
-              <h3 class="text-xl font-extrabold text-ink">Branch-Isolated Daily Operations</h3>
-              <span class="text-xs font-extrabold text-plum">Active</span>
-            </div>
-            <p class="text-sm text-muted">Each branch maintains its own appointment calendar, pharmacy stock ledger, and
-              front-desk billing queue so staff never mix up local walk-ins.</p>
-            <div class="h-2 rounded-full bg-lilac overflow-hidden">
-              <div class="h-full bg-plum rounded-full" data-scroll-bar style="--bar-target: 95%;"></div>
-            </div>
-          </div>
-
-          <div class="surface-card p-7 hv-lift space-y-3" data-reveal>
-            <div class="flex items-center justify-between">
-              <h3 class="text-xl font-extrabold text-ink">Consolidated Clinic Owner Reporting</h3>
-              <span class="text-xs font-extrabold text-coral">Real-Time</span>
-            </div>
-            <p class="text-sm text-muted">Compare revenue, consultation volume, lab throughput, and staff attendance
-              across every active branch on one executive view.</p>
-            <div class="h-2 rounded-full bg-lilac overflow-hidden">
-              <div class="h-full bg-coral rounded-full" data-scroll-bar style="--bar-target: 100%;"></div>
-            </div>
-          </div>
-
-          <div class="surface-card p-7 hv-lift space-y-3" data-reveal>
-            <div class="flex items-center justify-between">
-              <h3 class="text-xl font-extrabold text-ink">Granular 18+ Roles, Consent &amp; GPS Control</h3>
-              <span class="text-xs font-extrabold text-plum">Granular</span>
-            </div>
-            <p class="text-sm text-muted">Assign 18+ Veterinary &amp; Human role defaults or tune a staff-wise custom
-              page toggle panel per team member, enable Geo-Fenced GPS Punch In/Out &amp; Break Tracking across staff
-              and managers, customize Pre-Surgery Consent &amp; Indemnity clauses, configure DICOM Radiology, WhatsApp
-              keys &amp; Online Booking Slots from one Super Admin console.</p>
-            <div class="h-2 rounded-full bg-lilac overflow-hidden">
-              <div class="h-full bg-iris rounded-full" data-scroll-bar style="--bar-target: 90%;"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: CONTRAST BAND (HOSPITALITY + DIAGNOSTICS) -->
-    <section class="contrast-band section-pad">
-      <div class="container-shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-6" data-reveal="left">
-          <div class="mac-app-shell">
-            <div class="mac-titlebar">
-              <div class="ui-window-dots"><span></span><span></span><span></span></div>
-              <span class="text-xs font-semibold text-ink">Grooming &amp; Boarding Studio</span>
-              <span class="px-2 py-0.5 rounded-full bg-emerald/15 text-emerald text-[10px] font-bold">Vaccines
-                Cleared</span>
-            </div>
-            <div class="p-4 sm:p-5 bg-surface text-ink space-y-3">
-              <div class="flex items-center justify-between text-[11px] font-semibold">
-                <div class="inline-flex p-0.5 rounded-full bg-canvas border border-line">
-                  <span class="px-2.5 py-1 rounded-full bg-ink text-white">Day</span>
-                  <span class="px-2.5 py-1 text-muted">Week</span>
-                  <span class="px-2.5 py-1 text-muted">Month</span>
-                </div>
-                <span class="text-muted">Suite Occupancy &bull; Live</span>
-              </div>
-              <div class="ios-list-card">
-                <div class="ios-list-row">
-                  <div>
-                    <div class="text-xs font-bold text-ink">Milo &bull; Spa + Haircut</div>
-                    <div class="text-[11px] text-coral font-semibold">Allergy Banner: Oat Shampoo Only &bull;
-                      Before/After Photos</div>
-                  </div>
-                  <button type="button"
-                    class="px-2.5 py-1 rounded-full bg-emerald text-white text-[10px] font-bold shrink-0"
-                    data-app-toast="WhatsApp Ready for Pickup sent!">Ready for Pickup</button>
-                </div>
-                <div class="ios-list-row">
-                  <div>
-                    <div class="text-xs font-bold text-ink">Luna &bull; Overnight Suite #02</div>
-                    <div class="text-[11px] text-muted">Rabies &amp; DHPPi Verified &bull; Evening Meds Synced</div>
-                  </div>
-                  <span class="px-2.5 py-1 rounded-full bg-lilac text-plum text-[10px] font-bold">Boarded</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="lg:col-span-6 space-y-5" data-reveal="right">
-          <span
-            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 text-white text-xs font-extrabold uppercase tracking-wider border border-white/20">
-            Connected Pet Hospitality
+    <!-- 1. CLEAN LOW-CONTENT HERO -->
+    <section class="wx-sol-hero">
+      <div class="wx-shell">
+        <div class="wx-sol-hero-inner">
+          <span class="wx-pill-badge">
+            <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+            Clinic &amp; Hospital Solutions
           </span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
-            Why keep grooming and boarding separated from medical safety?
-          </h2>
-          <p class="text-white/80 text-base leading-relaxed">
-            When grooming and boarding live inside Crelosia, staff instantly verify active rabies/DHPPi vaccination
-            status, skin sensitivities, and prescribed medications before admitting any pet into a suite.
+          <h1 class="wx-sol-h1">
+            Software built to scale with <span class="wx-underline-accent">every branch</span>
+          </h1>
+          <p class="wx-sol-lead">
+            One unified cloud workspace adapting effortlessly for neighborhood clinics, veterinary hospitals, human OPD
+            centers, and multi-branch teams.
           </p>
-          <a href="/features#boarding"
-            class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-ink font-semibold text-sm shadow-soft hover:bg-canvas active:scale-[0.97] transition">See
-            Boarding &amp; Grooming Tools &rarr;</a>
+          <div class="wx-sol-hero-cta">
+            <a href="/book-demo" class="btn-primary">Book Free Demo &rarr;</a>
+            <a href="#practice-blueprints" class="wx-btn-outline">Explore Solutions</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: INTERACTIVE ROLE WORKSPACE MATRIX -->
-    <section id="roles-matrix" class="section-pad">
-      <div class="container-shell">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10" data-reveal>
-          <div class="space-y-2 max-w-xl">
-            <span class="section-eyebrow">18+ Roles &amp; Staff-Wise Page Toggles</span>
-            <h2 class="section-title">Filter workspaces across Veterinary &amp; Human Medical teams.</h2>
+    <!-- 2. MINIMAL LOW-CONTENT 4-COLUMN STRIP ("Practice Blueprints") -->
+    <section class="wx-sol-b2-band" id="practice-blueprints">
+      <div class="wx-shell">
+        <div class="wx-bp-header">
+          <span class="wx-pill-badge">
+            <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+            Practice Blueprints
+          </span>
+          <h2 class="wx-h2-display mt-5">
+            Four clinical environments on <span class="wx-underline-accent">one codebase</span>
+          </h2>
+          <p class="mt-4 text-base text-muted leading-relaxed">
+            Every clinic setup runs on one fast cloud workspace without extra tools.
+          </p>
+        </div>
+
+        <div class="wx-bp-strip">
+          <article class="wx-bp-item">
+            <div class="wx-bp-top">
+              <span class="wx-bp-tag">48h Setup</span>
+              <span class="wx-big-num">01</span>
+            </div>
+            <h3 class="mt-4 text-lg font-extrabold text-ink">Neighborhood Clinics</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              SOAP notes, vaccine alerts, and split tax checkout from one desk.
+            </p>
+          </article>
+
+          <article class="wx-bp-item">
+            <div class="wx-bp-top">
+              <span class="wx-bp-tag">Multi-HQ</span>
+              <span class="wx-big-num">02</span>
+            </div>
+            <h3 class="mt-4 text-lg font-extrabold text-ink">Multi-City Hospitals</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Isolated branch queues rolled up into 8 branch tabs &amp; 15 owner analytics views.
+            </p>
+          </article>
+
+          <article class="wx-bp-item">
+            <div class="wx-bp-top">
+              <span class="wx-bp-tag">Pet Suites</span>
+              <span class="wx-big-num">03</span>
+            </div>
+            <h3 class="mt-4 text-lg font-extrabold text-ink">Grooming &amp; Boarding</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Kennel stays, allergy flags, and 1-tap WhatsApp pickup pings.
+            </p>
+          </article>
+
+          <article class="wx-bp-item">
+            <div class="wx-bp-top">
+              <span class="wx-bp-tag">DICOM + OCR</span>
+              <span class="wx-big-num">04</span>
+            </div>
+            <h3 class="mt-4 text-lg font-extrabold text-ink">Radiology, Labs &amp; Rx</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              Native X-Ray viewer, AI lab parsing, and FEFO expiry pharmacy stock.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE DUAL-PRACTICE SYNCED LENS ("Dual Clinical Mode") -->
+    <section class="wx-sol-switch-band" id="veterinary">
+      <div class="wx-shell" id="human">
+        <div class="wx-dual-top">
+          <div class="max-w-2xl">
+            <span class="wx-pill-badge">
+              <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+              Dual Clinical Mode
+            </span>
+            <h2 class="wx-h2-display mt-5">
+              Adapts effortlessly between <span class="wx-underline-accent">Veterinary &amp; Human OPD</span>
+            </h2>
           </div>
-          <div class="flex flex-wrap gap-2">
+          <p class="text-sm sm:text-base text-muted leading-relaxed max-w-md">
+            Both clinical setups run from one shared cloud platform. Hover or tap any workflow layer below to compare
+            how records, X-Rays, and consents adapt side by side.
+          </p>
+        </div>
+
+        <div class="wx-dual-grid">
+          <!-- Left: Veterinary Hospital Mode -->
+          <div class="wx-dual-panel">
+            <div class="wx-dual-panel-head">
+              <div class="wx-dual-head-left">
+                <img src="assets/images/real-vet-clinic.webp" alt="Veterinarian examining a pet at clinic"
+                  class="wx-dual-thumb" width="58" height="58" loading="lazy" />
+                <div>
+                  <h3 class="text-lg font-extrabold text-ink">Veterinary Hospitals</h3>
+                  <p class="text-xs text-muted mt-0.5">Companion Animals, Surgery &amp; Hospitality</p>
+                </div>
+              </div>
+              <span class="wx-dual-mode-pill">Vet Mode</span>
+            </div>
+
+            <div class="wx-dual-layers">
+              <button type="button" class="wx-dual-layer is-synced" data-sync-layer="0">
+                <div class="wx-dual-layer-k">
+                  <span>Patient &amp; Household Records</span>
+                  <span class="wx-dual-layer-num">01</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Multi-pet profiles linked to Pet Parent households with species, breed, weight, microchip &amp; allergy flags.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="1">
+                <div class="wx-dual-layer-k">
+                  <span>DICOM X-Ray &amp; Smart OCR</span>
+                  <span class="wx-dual-layer-num">02</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Ordered to Reported .dcm viewer with Vet VHS cardiac &amp; hip angles, Pre vs Post-Op films &amp; AI Lab OCR.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="2">
+                <div class="wx-dual-layer-k">
+                  <span>Staff Roles &amp; Consent PDFs</span>
+                  <span class="wx-dual-layer-num">03</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Veterinarian, Surgeon, Nurse, Lab Tech, Groomer &amp; Boarding roles plus custom Veterinary Surgery Indemnity PDFs.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="3">
+                <div class="wx-dual-layer-k">
+                  <span>Care Queues, Portal &amp; Billing</span>
+                  <span class="wx-dual-layer-num">04</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Grooming studio, overnight boarding stays, /portal booking, Ready Pickup alerts &amp; split tax checkout.
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Human Specialty Clinic Mode -->
+          <div class="wx-dual-panel is-human">
+            <div class="wx-dual-panel-head">
+              <div class="wx-dual-head-left">
+                <img src="assets/images/real-human-opd.webp" alt="Doctor reviewing medical records with a patient"
+                  class="wx-dual-thumb" width="58" height="58" loading="lazy" />
+                <div>
+                  <h3 class="text-lg font-extrabold text-ink">Human Specialty Clinics</h3>
+                  <p class="text-xs text-muted mt-0.5">Outpatient OPD, Diagnostics &amp; Pharmacy</p>
+                </div>
+              </div>
+              <span class="wx-dual-mode-pill">Human OPD</span>
+            </div>
+
+            <div class="wx-dual-layers">
+              <button type="button" class="wx-dual-layer is-synced" data-sync-layer="0">
+                <div class="wx-dual-layer-k">
+                  <span>UHID &amp; ABHA Identity Records</span>
+                  <span class="wx-dual-layer-num">01</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  UHID &amp; ABHA ID patient profiles with family contacts, 7-vital OPD records &amp; medicine allergy prescription locks.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="1">
+                <div class="wx-dual-layer-k">
+                  <span>DICOM X-Ray &amp; Smart OCR</span>
+                  <span class="wx-dual-layer-num">02</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Bone, Chest/Lung &amp; Invert DICOM windowing, 3-pt Ortho ruler &amp; Smart Screening findings with CBC/BIO OCR.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="2">
+                <div class="wx-dual-layer-k">
+                  <span>Staff Roles &amp; Consent PDFs</span>
+                  <span class="wx-dual-layer-num">03</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Doctor, Specialist, Surgeon, Nurse, Lab Tech, Pharmacist &amp; Accountant access plus Human Pre-Op Consent PDFs.
+                </div>
+              </button>
+
+              <button type="button" class="wx-dual-layer" data-sync-layer="3">
+                <div class="wx-dual-layer-k">
+                  <span>Care Queues, Portal &amp; Billing</span>
+                  <span class="wx-dual-layer-num">04</span>
+                </div>
+                <div class="wx-dual-layer-v">
+                  Private /yourclinic/signup links, online /portal tokens, Meta WhatsApp PDF delivery &amp; FEFO pharmacy billing.
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MEOWLY-INSPIRED SCROLL SLIDER ("Multi-Branch & Hospitality") -->
+    <section class="wx-mw-band" id="branch-oversight">
+      <div class="wx-shell">
+        <div class="wx-mw-top">
+          <div class="max-w-xl">
+            <span class="wx-pill-badge">
+              <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+              Multi-Branch &amp; Hospitality
+            </span>
+            <h2 class="wx-h2-display mt-5">
+              From single-desk ops to <span class="wx-underline-accent">multi-branch control</span>
+            </h2>
+          </div>
+
+          <div class="wx-mw-top-right">
+            <p class="text-sm sm:text-base text-muted leading-relaxed">
+              Four operational pillars connecting isolated branch desks, real-time owner analytics, GPS shift tracking,
+              and connected pet grooming &amp; boarding safety. Scroll through to explore every module.
+            </p>
+            <div class="wx-mw-prog-row">
+              <span class="wx-mw-prog-num" id="wx-mw-step-num">01</span>
+              <div class="wx-mw-prog-track"><div class="wx-mw-prog-fill" id="wx-mw-prog-fill"></div></div>
+              <span class="wx-mw-prog-num" style="color: var(--wx-muted);">04</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="wx-mw-scroll-track" id="wx-mw-scroll-track">
+          <div class="wx-mw-pin">
+            <div class="wx-mw-rail">
+              <span class="wx-mw-chip is-active" data-mw-chip="0"><span class="wx-mw-chip-dot"></span>01 Branch Ledgers</span>
+              <div class="wx-mw-rail-line"><div class="wx-mw-rail-fill" data-mw-fill="0"></div></div>
+              <span class="wx-mw-chip" data-mw-chip="1"><span class="wx-mw-chip-dot"></span>02 HQ Telemetry</span>
+              <div class="wx-mw-rail-line"><div class="wx-mw-rail-fill" data-mw-fill="1"></div></div>
+              <span class="wx-mw-chip" data-mw-chip="2"><span class="wx-mw-chip-dot"></span>03 GPS &amp; Super Admin</span>
+              <div class="wx-mw-rail-line"><div class="wx-mw-rail-fill" data-mw-fill="2"></div></div>
+              <span class="wx-mw-chip" data-mw-chip="3"><span class="wx-mw-chip-dot"></span>04 Pet Hospitality</span>
+            </div>
+
+            <div class="wx-mw-viewport">
+              <div class="wx-mw-track" id="wx-mw-track">
+                <!-- Card 01 -->
+                <article class="wx-mw-card is-card-active">
+                  <div class="wx-mw-card-head">
+                    <span class="wx-mw-badge-box">Branch Desk</span>
+                    <span class="wx-big-num">01</span>
+                  </div>
+                  <div class="wx-mw-visual-stage">
+                    <img src="assets/images/mw-branch-ops.png" alt="Branch isolated hospital operations 3D emblem"
+                      class="wx-mw-visual-img" data-mw-visual="0" width="130" height="130" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="text-xl font-extrabold text-ink">Branch-Isolated Daily Operations</h3>
+                    <p class="mt-2 text-sm text-muted leading-relaxed">
+                      Every clinic branch keeps its own clean schedule, inventory stock, and walk-in desk so teams at
+                      one center never overwrite another branch&rsquo;s daily queue.
+                    </p>
+                    <ul class="wx-mw-list">
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Separate OPD slots, Portal links &amp; local walk-in desks</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Branch-scoped FEFO pharmacy batches &amp; expiry alerts</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Cash/Online split invoices, Estimates &amp; branch Tax billing</span></li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- Card 02 -->
+                <article class="wx-mw-card">
+                  <div class="wx-mw-card-head">
+                    <span class="wx-mw-badge-box">HQ Telemetry</span>
+                    <span class="wx-big-num">02</span>
+                  </div>
+                  <div class="wx-mw-visual-stage">
+                    <img src="assets/images/mw-hq-telemetry.png" alt="Consolidated multi-branch telemetry 3D analytics bars"
+                      class="wx-mw-visual-img" data-mw-visual="1" width="130" height="130" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="text-xl font-extrabold text-ink">Consolidated Multi-Branch Telemetry</h3>
+                    <p class="mt-2 text-sm text-muted leading-relaxed">
+                      Owners monitor revenue, visit throughput, diagnostic volume, and pharmacy collections across all
+                      branches from a single live 15-view headquarters console.
+                    </p>
+                    <ul class="wx-mw-list">
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Compare revenue &amp; tax collections across branches side by side</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Track DICOM X-Ray &amp; AI Lab OCR turnaround speed</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Spot top doctors, services &amp; dispensing trends fast</span></li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- Card 03 -->
+                <article class="wx-mw-card">
+                  <div class="wx-mw-card-head">
+                    <span class="wx-mw-badge-box">Staff &amp; GPS</span>
+                    <span class="wx-big-num">03</span>
+                  </div>
+                  <div class="wx-mw-visual-stage">
+                    <img src="assets/images/mw-gps-admin.png" alt="Geo-fenced GPS shift verification and Super Admin security 3D emblem"
+                      class="wx-mw-visual-img" data-mw-visual="2" width="130" height="130" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="text-xl font-extrabold text-ink">GPS Attendance &amp; Super Admin</h3>
+                    <p class="mt-2 text-sm text-muted leading-relaxed">
+                      Enforce strict governance across every shift and clinic page with 18+ built-in role defaults,
+                      staff-wise page toggles, and geo-fenced shift punches.
+                    </p>
+                    <ul class="wx-mw-list">
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Geo-Fenced GPS Punch In/Out &amp; break audit logs</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Granular per-staff module &amp; page toggle panel</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Custom consent clauses &amp; Meta WhatsApp Cloud keys</span></li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- Card 04 (Consistent Clean White Card) -->
+                <article class="wx-mw-card" id="hospitality">
+                  <div class="wx-mw-card-head">
+                    <span class="wx-mw-badge-box">Pet Suites</span>
+                    <span class="wx-big-num">04</span>
+                  </div>
+                  <div class="wx-mw-visual-stage">
+                    <img src="assets/images/mw-pet-hospitality.png" alt="Connected pet grooming and boarding 3D paw badge"
+                      class="wx-mw-visual-img" data-mw-visual="3" width="130" height="130" loading="lazy" />
+                  </div>
+                  <div>
+                    <h3 class="text-xl font-extrabold text-ink">Connected Pet Grooming &amp; Boarding</h3>
+                    <p class="mt-2 text-sm text-muted leading-relaxed">
+                      Manage Day/Week/Month grooming studios and overnight boarding rooms directly linked to active pet
+                      medical profiles and pickup alerts.
+                    </p>
+                    <ul class="wx-mw-list">
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Allergy precautions &amp; before/after coat photos in Grooming</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>Rooms &amp; cages occupancy, feeding/med logs &amp; daily stay photos</span></li>
+                      <li class="wx-mw-list-item"><span class="wx-mw-dot"></span><span>1-tap Ready for Pickup WhatsApp alerts once sessions finish</span></li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. B2BASE-INSPIRED PURPLE SHADE 48-HOUR LAUNCH ROADMAP (Placed above 18+ Roles, Title & Para Only + Scroll Scale) -->
+    <section class="wx-b2-launch-band" id="launch-roadmap">
+      <div class="wx-b2-shade-top" id="wx-b2-shade-top" aria-hidden="true"></div>
+      <div class="wx-b2-glow" id="wx-b2-glow" aria-hidden="true"></div>
+      <div class="wx-b2-shade-deep" aria-hidden="true"></div>
+      <div class="wx-b2-flutes" id="wx-b2-flutes" aria-hidden="true">
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+        <div class="wx-b2-slat"></div><div class="wx-b2-slat"></div><div class="wx-b2-slat"></div>
+      </div>
+
+      <div class="wx-b2-content">
+        <h2 class="wx-b2-title">48-Hour Launch Roadmap</h2>
+        <p class="wx-b2-para">
+          Go live across your hospital branches within 48 hours without pausing OPD hours. From clinic branding,
+          18+ role invitations, and consent templates to Meta WhatsApp alerts, we handle setup end to end.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. LIGHT ROLE WORKSPACES & GOVERNANCE SECTION (NO DARK BACKGROUND) -->
+    <section class="wx-sol-roles-band" id="roles-matrix">
+      <div class="wx-shell">
+        <div class="wx-sol-roles-head">
+          <div class="max-w-2xl">
+            <span class="wx-pill-badge">
+              <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+              18+ Roles &amp; Page Toggles
+            </span>
+            <h2 class="wx-h2-display mt-5">
+              Workspaces scoped cleanly for <span class="wx-underline-accent">every role</span>
+            </h2>
+            <p class="mt-4 text-base text-muted leading-relaxed">
+              Assign Veterinary &amp; Human medical role defaults, flip custom staff-wise page toggles, and keep every
+              desk fast without clutter.
+            </p>
+          </div>
+
+          <div class="wx-sol-filter-bar">
             <button type="button" class="role-filter-btn is-active" data-role-filter="all">All Roles</button>
             <button type="button" class="role-filter-btn" data-role-filter="clinical">Clinical</button>
             <button type="button" class="role-filter-btn" data-role-filter="operations">Operations</button>
@@ -432,236 +533,418 @@
           </div>
         </div>
 
-        <div class="bento-grid-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="management">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-plum">Owner, Branch Manager &amp; Accountant</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Clinic Admin, Branch Manager &amp; Finance</h3>
-            <p class="text-sm text-muted mt-2">Configure 18+ Veterinary &amp; Human role defaults, customize staff-wise
-              page toggle permissions per user, monitor Geo-Fenced GPS Punch In/Out &amp; Breaks, and audit GST billing.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="clinical">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-coral">Doctor, Vet, Surgeon &amp; Specialist</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Doctors, Veterinarians, Surgeons &amp; Specialists</h3>
-            <p class="text-sm text-muted mt-2">Log Visit Files &amp; 7-vital charts, generate customizable Pre-Surgery
-              Consent &amp; Indemnity PDFs, run Ortho/Cardiac &amp; Vet VHS X-Ray measurements, compare Pre vs Post-Op
-              films, and export History &amp; Radiology PDFs.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="clinical">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-plum">Radiology, Lab Tech &amp; Nurse</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Radiology, Lab Tech &amp; Nursing Team</h3>
-            <p class="text-sm text-muted mt-2">Track X-Ray orders (AP, PA, VD, DV, Lateral, Oblique, kVp/mAs), view
-              DICOM (.dcm) Bone/Lung/Soft Tissue windowing, trigger Smart Screening drafts, run AI Lab OCR &amp; share
-              branded PDFs on WhatsApp.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="operations">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-plum">Front Desk</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Receptionist</h3>
-            <p class="text-sm text-muted mt-2">Register pet parents or share your clinic signup link, manage
-              Day/Week/Month slots &amp; Patient Portal bookings, and settle split-payment invoices.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="operations">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-coral">Pharmacy &amp; Stock</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Pharmacist &amp; Inventory</h3>
-            <p class="text-sm text-muted mt-2">Dispense prescriptions, monitor expiry batches, and restock supplies
-              before thresholds dip.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift role-card-item" data-role-group="operations">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-plum">Pet Care</span>
-            <h3 class="text-lg font-extrabold text-ink mt-1">Groomer &amp; Boarding Staff</h3>
-            <p class="text-sm text-muted mt-2">Run Grooming Day/Week/Month calendars with live allergy alerts, manage
-              boarding suites, upload before/after photos, and send WhatsApp Ready for Pickup notices.</p>
-          </div>
+        <div class="wx-sol-roles-grid">
+          <article class="role-card-item" data-role-group="management">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Owner &amp; Finance</span>
+                <span class="wx-big-num">01</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Clinic Admin &amp; Finance</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Assign role defaults across Owner, Branch Manager, and Accountant desks, toggle staff pages, track GPS
+                shifts, and audit split invoice revenue.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">HQ Governance &amp; Audit</span>
+            </div>
+          </article>
+
+          <article class="role-card-item" data-role-group="clinical">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Doctors &amp; Vets</span>
+                <span class="wx-big-num">02</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Doctors &amp; Surgeons</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                For Veterinarians, Doctors, Surgeons, and Specialists logging 7-vital SOAP notes, Consent PDFs,
+                Ortho/Vet VHS X-Ray angles, and Pre vs Post-Op films.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">Clinical EMR + Surgery</span>
+            </div>
+          </article>
+
+          <article class="role-card-item" data-role-group="clinical">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Radiology &amp; Lab</span>
+                <span class="wx-big-num">03</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Diagnostics &amp; Nursing Team</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                For Radiologists, Lab Techs, and Nurses running DICOM Bone/Lung/Invert windowing, Smart Film Screening,
+                AI Lab OCR parsing, and WhatsApp report PDFs.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">DICOM + AI Lab OCR</span>
+            </div>
+          </article>
+
+          <article class="role-card-item" data-role-group="operations">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Front Desk</span>
+                <span class="wx-big-num">04</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Reception &amp; Queue Desk</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Register patients, share your /yourclinic/signup onboarding link, manage Day/Week/Month bookings, and
+                settle multi-mode split invoices cleanly.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">Portal &amp; Split Billing</span>
+            </div>
+          </article>
+
+          <article class="role-card-item" data-role-group="operations">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Pharmacy &amp; Stock</span>
+                <span class="wx-big-num">05</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Pharmacist &amp; Inventory</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Dispense verified e-prescriptions, enforce FEFO expiry batch order, and receive automatic reorder alerts
+                before essential stock dips.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">FEFO Expiry Dispensary</span>
+            </div>
+          </article>
+
+          <article class="role-card-item" data-role-group="operations">
+            <div>
+              <div class="wx-role-top">
+                <span class="wx-role-tag-box">Pet Care</span>
+                <span class="wx-big-num">06</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-ink mt-4">Groomer &amp; Boarding Staff</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Run grooming schedules with allergy alerts, track overnight suites with daily feeding/med logs, save
+                before/after coat photos, and send Ready for Pickup WhatsApp alerts.
+              </p>
+            </div>
+            <div class="wx-role-footer">
+              <span class="wx-role-check-dot" aria-hidden="true">&#10003;</span>
+              <span class="wx-role-scope-text">Hospitality &amp; Pickup Pings</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 7: SCROLL-ANIMATED 48-HOUR TIMELINE -->
-    <section class="solution-band-tint section-pad">
-      <div class="container-shell">
-        <div class="text-center max-w-2xl mx-auto space-y-3 mb-10" data-reveal>
-          <span class="section-eyebrow">48-Hour Launch Roadmap</span>
-          <h2 class="section-title">How clinics go live without pausing OPD hours.</h2>
+    <!-- 7. IN-LINE SCROLL-ACTIVE TRUST LEDGER ("Support & Security") -->
+    <section class="wx-sol-sectors-band" id="support-security">
+      <div class="wx-shell">
+        <div class="max-w-3xl">
+          <span class="wx-pill-badge">
+            <img src="assets/images/crelosia-pill-icon.png" alt="" class="wx-pill-icon" />
+            Support &amp; Security
+          </span>
+          <h2 class="wx-h2-display mt-5">
+            Dependable migration and <span class="wx-underline-accent">data protection</span>
+          </h2>
         </div>
 
-        <div class="h-1.5 rounded-full bg-line overflow-hidden mb-8 hidden lg:block">
-          <div class="h-full bg-gradient-to-r from-plum via-iris to-coral" data-scroll-bar style="--bar-target: 100%;">
-          </div>
-        </div>
+        <div class="wx-sec-staircase" id="wx-sec-staircase">
+          <article class="wx-sec-row is-accent is-scroll-active">
+            <div class="wx-sec-ord-wrap">
+              <div class="wx-big-num">01</div>
+              <span class="wx-sec-cat">Setup</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-ink">Guided Workspace Setup &amp; Exports</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">
+                Configure branches, pharmacy batches, diagnostic test masters, consent clauses, and hospital letterheads
+                cleanly while exporting filtered Analytics views to CSV anytime.
+              </p>
+            </div>
+            <div class="wx-sec-deliverable">
+              <span class="wx-sec-badge-pill">Zero OPD Downtime</span>
+              <div class="mt-2 text-xs text-muted font-semibold">15-View CSV Analytics Export</div>
+            </div>
+          </article>
 
-        <div class="stats-grid-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="surface-card p-6" data-reveal data-delay="0">
-            <div class="timeline-step-badge mb-4">01</div>
-            <h3 class="font-extrabold text-ink mb-1">Clinic &amp; Branch Setup</h3>
-            <p class="text-xs text-muted leading-relaxed">Configure your hospital branding, letterheads, billing rules,
-              and branch directory.</p>
-          </div>
-          <div class="surface-card p-6" data-reveal data-delay="80">
-            <div class="timeline-step-badge mb-4">02</div>
-            <h3 class="font-extrabold text-ink mb-1">Staff &amp; Role Invites</h3>
-            <p class="text-xs text-muted leading-relaxed">Add doctors, surgeons, nurses, lab techs, and receptionists
-              with scoped permissions.</p>
-          </div>
-          <div class="surface-card p-6" data-reveal data-delay="160">
-            <div class="timeline-step-badge mb-4">03</div>
-            <h3 class="font-extrabold text-ink mb-1">Catalog &amp; Data Import</h3>
-            <p class="text-xs text-muted leading-relaxed">Import existing patient profiles, pharmacy medicine lists, and
-              diagnostic lab templates.</p>
-          </div>
-          <div class="surface-card p-6" data-reveal data-delay="240">
-            <div class="timeline-step-badge mb-4">04</div>
-            <h3 class="font-extrabold text-ink mb-1">Go Live &amp; WhatsApp</h3>
-            <p class="text-xs text-muted leading-relaxed">Connect automated WhatsApp reminders and launch smooth daily
-              clinic operations.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+          <article class="wx-sec-row is-lilac">
+            <div class="wx-sec-ord-wrap">
+              <div class="wx-big-num">02</div>
+              <span class="wx-sec-cat">Security</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-ink">Hospital Isolation &amp; Role Control</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">
+                Every SOAP note, DICOM X-Ray annotation, consent PDF, and billing record stays isolated per hospital
+                with JWT login security and granular staff page toggles.
+              </p>
+            </div>
+            <div class="wx-sec-deliverable">
+              <span class="wx-sec-badge-pill">Role-Scoped Access</span>
+              <div class="mt-2 text-xs text-muted font-semibold">JWT Auth &amp; Staff Toggles</div>
+            </div>
+          </article>
 
-    <!-- SECTION 8: SECURITY & RELIABILITY -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div class="max-w-2xl mb-10 space-y-2" data-reveal>
-          <span class="section-eyebrow">Security &amp; Reliability</span>
-          <h2 class="section-title">Dependable data protection designed for healthcare teams.</h2>
-        </div>
-        <div class="cards-grid-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="surface-card p-6 hv-lift" data-reveal>
-            <div class="font-extrabold text-plum mb-1">18+ Roles &amp; Page Toggles</div>
-            <p class="text-xs text-muted">Assign Vet &amp; Medical role defaults plus a staff-wise custom page toggle
-              panel controlling exact module access per user.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift" data-reveal data-delay="60">
-            <div class="font-extrabold text-coral mb-1">Encrypted Medical Records</div>
-            <p class="text-xs text-muted">Every prescription, pathology report, and billing entry is stored safely with
-              automatic cloud backups.</p>
-          </div>
-          <div class="surface-card p-6 hv-lift" data-reveal data-delay="120">
-            <div class="font-extrabold text-plum mb-1">Custom Department Controls</div>
-            <p class="text-xs text-muted">Enable or hide individual clinic departments cleanly as your practice grows.
-            </p>
-          </div>
-          <div class="surface-card p-6 hv-lift" data-reveal data-delay="180">
-            <div class="font-extrabold text-plum mb-1">Fast Multi-Device Access</div>
-            <p class="text-xs text-muted">Works seamlessly across reception desktops, doctor tablets, and mobile
-              browsers with zero heavy installs.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 9: TRAINING & ONGOING SUPPORT -->
-    <section class="solution-band-tint section-pad">
-      <div class="container-shell cards-grid-2 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="surface-card p-8 hv-lift space-y-3" data-reveal>
-          <span class="text-xs font-extrabold uppercase tracking-wider text-plum">White-Glove Migration</span>
-          <h3 class="text-2xl font-extrabold text-ink">Seamless Transition From Paper or Legacy Tools</h3>
-          <p class="text-sm text-muted leading-relaxed">Our onboarding specialists help import your patient histories,
-            medicine catalogs, lab test masters, and hospital letterheads, without disrupting OPD hours.</p>
-        </div>
-        <div class="surface-card p-8 hv-lift space-y-3" data-reveal data-delay="90">
-          <span class="text-xs font-extrabold uppercase tracking-wider text-coral">Human Support Team</span>
-          <h3 class="text-2xl font-extrabold text-ink">Live Staff Training &amp; Priority Assistance</h3>
-          <p class="text-sm text-muted leading-relaxed">Hands-on onboarding sessions for doctors, receptionists, lab
-            technicians, and pharmacists, plus quick WhatsApp &amp; phone support whenever your clinic needs help.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 10: SOLUTIONS CTA -->
-    <section class="section-pad">
-      <div class="container-shell">
-        <div
-          class="brand-gradient-bg rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 shadow-card"
-          data-reveal="scale">
-          <div class="space-y-2 max-w-2xl">
-            <h2 class="text-2xl sm:text-3xl font-extrabold">Want a custom walkthrough for your clinic structure?</h2>
-            <p class="text-white/85 text-sm sm:text-base">Book a 20-minute session tailored to your branch count, team
-              roles, and daily caseload.</p>
-          </div>
-          <div class="flex flex-wrap gap-3">
-            <a href="/book-demo"
-              class="px-6 py-3.5 rounded-full bg-white text-ink font-semibold text-sm shadow-soft hover:bg-canvas active:scale-[0.97] transition">Book
-              Guided Demo &rarr;</a>
-            <a href="/features"
-              class="px-6 py-3.5 rounded-full bg-white/12 backdrop-blur-md text-white border border-white/25 font-semibold text-sm hover:bg-white/20 active:scale-[0.97] transition">Explore
-              Modules</a>
-          </div>
+          <article class="wx-sec-row is-accent">
+            <div class="wx-sec-ord-wrap">
+              <div class="wx-big-num">03</div>
+              <span class="wx-sec-cat">Training</span>
+            </div>
+            <div>
+              <h3 class="text-xl font-extrabold text-ink">Live Team Onboarding</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">
+                Hands-on role walkthroughs for veterinarians, doctors, receptionists, lab technicians, and pharmacists
+                paired with responsive WhatsApp and phone guidance as your clinic scales.
+              </p>
+            </div>
+            <div class="wx-sec-deliverable">
+              <span class="wx-sec-badge-pill">48h Team Launch</span>
+              <div class="mt-2 text-xs text-muted font-semibold">Direct WhatsApp &amp; Phone Support</div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- COMMON FOOTER -->
-  <footer class="site-footer">
-    <div class="container-shell">
-      <div class="footer-grid">
-        <div>
-          <a href="/" class="brand-lockup mb-4">
-            <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true">
-              <defs>
-                <linearGradient id="ftr-logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="var(--color-primary)" />
-                  <stop offset="100%" stop-color="var(--color-accent)" />
-                </linearGradient>
-              </defs>
-              <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#ftr-logo-grad)" />
-              <path d="M 69 32 L 50 21 L 25 35.5 L 25 64.5 L 50 79 L 69 68" stroke="rgb(var(--c-white))"
-                stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M 39 50 L 46.5 50 L 51 39 L 57 61 L 61.5 50 L 75 50" class="svg-stroke-coral" stroke-width="6.5"
-                stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <div>
-              <div class="brand-title">Crelosia</div>
-              <div class="brand-sub">Clinic Platform</div>
-            </div>
-          </a>
-          <p class="text-sm text-muted leading-relaxed max-w-xs">
-            Unified cloud clinic management software for veterinary hospitals, multi-branch care centers, and modern
-            medical practices.
-          </p>
-        </div>
-        <div>
-          <h3 class="footer-heading">Platform</h3>
-          <ul class="footer-links">
-            <li><a href="/" class="footer-link">Home Overview</a></li>
-            <li><a href="/features" class="footer-link">All Features</a></li>
-            <li><a href="/solutions" class="footer-link">Practice Solutions</a></li>
-            <li><a href="/book-demo" class="footer-link">Book a Demo</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="footer-heading">Company</h3>
-          <ul class="footer-links">
-            <li><a href="/about" class="footer-link">About Crelosia</a></li>
-            <li><a href="/about#story" class="footer-link">Our Story</a></li>
-            <li><a href="/book-demo#faq" class="footer-link">Technical FAQ</a></li>
-            <li><a href="sitemap.xml" class="footer-link">Sitemap</a></li>
-          </ul>
-        </div>
-        <div class="footer-col-contact">
-          <h3 class="footer-heading">Flagship Clinic Desk</h3>
-          <ul class="footer-links">
-            <li class="text-sm text-muted">Surat, Gujarat</li>
-            <li><a href="tel:+919023918382" class="footer-link">+91 90239 18382</a></li>
-            <li><a href="mailto:kushang24.official@gmail.com" class="footer-link">kushang24.official@gmail.com</a></li>
-          </ul>
-          <div class="flex items-center gap-2.5 mt-4">
-            <a href="/book-demo" class="social-pill" aria-label="Demo: Book Live Demo">Demo</a>
-            <a href="/about" class="social-pill" aria-label="Team: About Crelosia">Team</a>
-            <a href="/features" class="social-pill" aria-label="Docs: All Features">Docs</a>
+  <!-- COMMON WAVE FOOTER -->
+  <footer class="wx-footer-wave">
+    <div class="wx-shell">
+      <div class="wx-footer-main-grid">
+        <div class="wx-collar-badge-wrap">
+          <div class="wx-collar-ring" aria-hidden="true"></div>
+          <div class="wx-collar-disc">
+            <img src="assets/images/crelosia-logo-white.png" alt="Crelosia" class="wx-collar-logo" />
+            <span class="wx-collar-label">Clinic Support Desk</span>
+            <a href="tel:+919023918382" class="wx-collar-phone">+91 90239 18382</a>
+            <a href="mailto:kushang24.official@gmail.com" class="wx-collar-mail">kushang24.official@gmail.com</a>
+            <div class="wx-collar-addr">India</div>
           </div>
         </div>
+
+        <div class="wx-footer-cols">
+          <div>
+            <div class="wx-footer-col-title">Platform</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/">Overview</a></li>
+              <li><a href="/features">All 18+ Modules</a></li>
+              <li><a href="/features#dicom-emr">DICOM X-Ray Suite</a></li>
+              <li><a href="/features#portal">Patient Portal</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="wx-footer-col-title">Solutions</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/solutions#veterinary">Veterinary Hospitals</a></li>
+              <li><a href="/solutions#human">Human OPD Clinics</a></li>
+              <li><a href="/solutions#branch-oversight">Multi-Branch HQ</a></li>
+              <li><a href="/about">About Crelosia</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="wx-footer-col-title">Support</div>
+            <ul class="wx-footer-col-links">
+              <li><a href="/book-demo">Book Free Demo</a></li>
+              <li><a href="https://wa.me/919023918382" target="_blank" rel="noopener noreferrer">WhatsApp Desk</a></li>
+              <li><a href="mailto:kushang24.official@gmail.com">Email Team</a></li>
+              <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="wx-footer-hours-title">Onboarding &amp; Support</div>
+          <div class="wx-footer-hours-row">
+            <span>Guided Setup</span>
+            <strong>Within 48 Hours</strong>
+          </div>
+          <div class="wx-footer-hours-row">
+            <span>Support</span>
+            <strong>WhatsApp &amp; Phone</strong>
+          </div>
+
+          <a href="/book-demo" class="wx-footer-afterhours">
+            <span>Book a 20-minute live tour</span>
+            <strong>+91 90239 18382 &rarr;</strong>
+          </a>
+        </div>
       </div>
-      <div class="footer-bottom text-xs text-muted">
+
+      <div class="wx-footer-bottom-bar">
         <span>&copy; 2026 Crelosia Clinic Platform. All rights reserved.</span>
-        <span>Veterinary &amp; Human Hospital Management OS</span>
+        <span>Veterinary Hospitals &middot; Human Medical Clinics &middot; Built in India</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/illustrations.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      function clamp01(v) {
+        return Math.max(0, Math.min(1, v));
+      }
+
+      /* 1. Scroll-Active Card Spotlight on Support & Security (#support-security) */
+      const secRows = Array.from(document.querySelectorAll('.wx-sec-row'));
+
+      /* 2. Interactive Synced Dual-Clinical Mode Layer Comparator */
+      const dualLayers = Array.from(document.querySelectorAll('[data-sync-layer]'));
+      dualLayers.forEach(function (layer) {
+        function syncLayer() {
+          const targetIdx = layer.getAttribute('data-sync-layer');
+          dualLayers.forEach(function (el) {
+            el.classList.toggle('is-synced', el.getAttribute('data-sync-layer') === targetIdx);
+          });
+        }
+        layer.addEventListener('click', syncLayer);
+        layer.addEventListener('mouseenter', syncLayer);
+      });
+
+      /* 3. Meowly-Inspired Scroll-Scrubbed Horizontal Card Slider (#branch-oversight) */
+      const mwTrackWrap = document.getElementById('wx-mw-scroll-track');
+      const mwTrack = document.getElementById('wx-mw-track');
+      const mwViewport = mwTrack ? mwTrack.parentElement : null;
+      const mwProgFill = document.getElementById('wx-mw-prog-fill');
+      const mwStepNum = document.getElementById('wx-mw-step-num');
+      const mwChips = Array.from(document.querySelectorAll('[data-mw-chip]'));
+      const mwFills = Array.from(document.querySelectorAll('[data-mw-fill]'));
+      const mwCards = Array.from(document.querySelectorAll('.wx-mw-card'));
+      const mwVisuals = Array.from(document.querySelectorAll('.wx-mw-visual-img'));
+
+      /* 4. B2Base-Inspired Purple Shade + Subtle Glass Scale (#launch-roadmap) */
+      const b2Band = document.getElementById('launch-roadmap');
+      const b2Flutes = document.getElementById('wx-b2-flutes');
+      const b2Glow = document.getElementById('wx-b2-glow');
+      const b2ShadeTop = document.getElementById('wx-b2-shade-top');
+
+      function updateScrollEffects() {
+        const vh = window.innerHeight || 900;
+
+        // A. Meowly Scroll Slider + Stethoscope-style visual rotation/float per card
+        if (mwTrackWrap && mwTrack && mwViewport) {
+          if (window.innerWidth >= 1024) {
+            const rect = mwTrackWrap.getBoundingClientRect();
+            const scrollable = Math.max(1, rect.height - 680);
+            const scrolled = -rect.top + 84;
+            const p = clamp01(scrolled / scrollable);
+
+            const maxTravel = Math.max(0, mwTrack.scrollWidth - mwViewport.clientWidth);
+            mwTrack.style.transform = 'translate3d(' + (-p * maxTravel).toFixed(1) + 'px, 0, 0)';
+
+            if (mwProgFill) {
+              mwProgFill.style.transform = 'scaleX(' + (0.25 + p * 0.75).toFixed(3) + ')';
+            }
+            const activeStep = Math.min(4, Math.floor(p * 3.999) + 1);
+            if (mwStepNum) {
+              mwStepNum.textContent = '0' + activeStep;
+            }
+            mwChips.forEach(function (ch, idx) {
+              ch.classList.toggle('is-active', p >= idx * 0.30);
+            });
+            mwFills.forEach(function (fl, idx) {
+              const seg = clamp01((p - idx * 0.333) / 0.333);
+              fl.style.transform = 'scaleX(' + seg.toFixed(3) + ')';
+            });
+            const activeCardIdx = Math.min(mwCards.length - 1, Math.round(p * (mwCards.length - 1)));
+            mwCards.forEach(function (card, idx) {
+              card.classList.toggle('is-card-active', idx === activeCardIdx);
+            });
+            mwVisuals.forEach(function (img, idx) {
+              const focus = p * 3;
+              const dist = idx - focus;
+              const focusWeight = Math.max(0, 1 - Math.abs(dist));
+              const shiftX = dist * 26;
+              const liftY = -focusWeight * 10;
+              const scl = 0.88 + focusWeight * 0.22;
+              img.style.transform =
+                'translate3d(' + shiftX.toFixed(1) + 'px, ' + liftY.toFixed(1) + 'px, 0) scale(' + scl.toFixed(3) + ')';
+              img.style.opacity = (0.72 + focusWeight * 0.28).toFixed(2);
+            });
+          } else {
+            mwTrack.style.transform = '';
+            const focusMobY = vh * 0.5;
+            let bestMobIdx = 0;
+            let bestMobDist = Infinity;
+            mwCards.forEach(function (card, idx) {
+              const cr = card.getBoundingClientRect();
+              const d = Math.abs(cr.top + cr.height * 0.5 - focusMobY);
+              if (d < bestMobDist) {
+                bestMobDist = d;
+                bestMobIdx = idx;
+              }
+            });
+            mwCards.forEach(function (card, idx) {
+              card.classList.toggle('is-card-active', idx === bestMobIdx);
+            });
+            mwVisuals.forEach(function (img) {
+              const rImg = img.getBoundingClientRect();
+              const pm = clamp01((vh - rImg.top) / (vh + rImg.height));
+              const focusM = Math.sin(pm * Math.PI);
+              const shiftX = (0.5 - pm) * 20;
+              const liftY = -focusM * 8;
+              const scl = 0.90 + focusM * 0.14;
+              img.style.transform =
+                'translate3d(' + shiftX.toFixed(1) + 'px, ' + liftY.toFixed(1) + 'px, 0) scale(' + scl.toFixed(3) + ')';
+              img.style.opacity = (0.80 + focusM * 0.20).toFixed(2);
+            });
+          }
+        }
+
+        // B. B2Base Vertical Glass Scale & Purple Shade Drift on Scroll
+        if (b2Band && b2Flutes) {
+          const r2 = b2Band.getBoundingClientRect();
+          const p2 = clamp01((vh - r2.top) / (vh + r2.height));
+          const scaleX = 1 + p2 * 0.16;
+          b2Flutes.style.transform = 'translate3d(0, 0, 0) scale3d(' + scaleX.toFixed(4) + ', 1, 1)';
+          if (b2Glow) {
+            const gx = -50 + (p2 - 0.5) * 16;
+            const gy = -50 + (p2 - 0.5) * 12;
+            b2Glow.style.transform = 'translate(' + gx.toFixed(1) + '%, ' + gy.toFixed(1) + '%)';
+          }
+          if (b2ShadeTop) {
+            const sx = (p2 - 0.5) * 48;
+            const sy = (p2 - 0.5) * 28;
+            b2ShadeTop.style.transform = 'translate(' + sx.toFixed(1) + 'px, ' + sy.toFixed(1) + 'px)';
+          }
+        }
+
+        // C. Scroll-Active Highlighting on Stepped Trust Ledger (#support-security)
+        if (secRows.length) {
+          const focusY = vh * 0.52;
+          let activeIdx = 0;
+          let bestDist = Infinity;
+          secRows.forEach(function (row, idx) {
+            const rr = row.getBoundingClientRect();
+            const center = rr.top + rr.height * 0.5;
+            const d = Math.abs(center - focusY);
+            if (d < bestDist) {
+              bestDist = d;
+              activeIdx = idx;
+            }
+          });
+          secRows.forEach(function (row, idx) {
+            row.classList.toggle('is-scroll-active', idx === activeIdx);
+          });
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollEffects, { passive: true });
+      window.addEventListener('resize', updateScrollEffects, { passive: true });
+      updateScrollEffects();
+    })();
+  </script>
 </body>
 
 </html>
